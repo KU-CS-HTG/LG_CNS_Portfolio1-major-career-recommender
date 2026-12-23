@@ -1,0 +1,11 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# 공개하지 않는 자료: 고용24 공고 원문과 그것으로 만든 결과
+private/
+
+# 교육부 원본 엑셀 (약 64MB)
+*.xlsx
