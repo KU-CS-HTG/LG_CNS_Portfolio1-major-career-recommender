@@ -1,0 +1,6 @@
+openpyxl
+pandas
+pyyaml
+python-dotenv
+requests
+pytest
