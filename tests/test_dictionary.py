@@ -76,3 +76,19 @@ def test_example_jobs_are_usable():
     for job in jobs:
         assert "(가상)" in job["회사"]
         assert line_skills(job), job["직무"]
+
+
+@pytest.mark.parametrize("term, skills", [
+    ("사전 감사 점검", []),                             # 품질 Audit 이지 회계감사가 아니다
+    ("품질 감사", ["Quality Management"]),
+    ("내부 감사", ["Accounting"]),
+    ("서버 구축", ["Operating Systems"]),
+    ("VMWare", ["Cloud"]),
+    ("공정품질 관리", ["Quality Management"]),           # Process Engineering 의 상위는 화학공학이다
+    ("공정 개선", ["Process Engineering"]),
+    ("의료기기 생산", []),                              # 만드는 일이지 생산을 관리하는 일이 아니다
+    ("생산 업무", []),
+    ("생산계획 수립", ["Production Management"]),
+])
+def test_mistakes_found_in_real_postings(term, skills):
+    assert from_posting(term) == skills
