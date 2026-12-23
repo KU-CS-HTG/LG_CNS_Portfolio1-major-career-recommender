@@ -92,3 +92,8 @@ def test_example_jobs_are_usable():
 ])
 def test_mistakes_found_in_real_postings(term, skills):
     assert from_posting(term) == skills
+
+
+def test_courses_the_llm_missed():
+    found = from_courses(["인공지능", "인공지능윤리교육", "소비자행동론"])
+    assert found == {"Machine Learning": ["인공지능"], "Marketing": ["소비자행동론"]}
