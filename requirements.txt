@@ -1,6 +1,8 @@
+openai
 openpyxl
 pandas
-pyyaml
-python-dotenv
-requests
+pydantic
 pytest
+python-dotenv
+pyyaml
+requests
