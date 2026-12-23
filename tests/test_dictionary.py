@@ -97,3 +97,12 @@ def test_mistakes_found_in_real_postings(term, skills):
 def test_courses_the_llm_missed():
     found = from_courses(["인공지능", "인공지능윤리교육", "소비자행동론"])
     assert found == {"Machine Learning": ["인공지능"], "Marketing": ["소비자행동론"]}
+
+
+def test_mistakes_found_in_the_first_full_graph():
+    assert from_posting("관광학") == ["Hospitality"]                        # '관광학' 안의 '광학'
+    assert from_posting("네트워크 장비 점검") == ["Network"]
+    assert from_posting("설비 점검") == ["Facility Maintenance"]
+    assert accepted("Law", ["보건의료법규", "민법총칙"]) == ["민법총칙"]
+    assert accepted("Economics", ["한국사회경제사", "경제지리학", "국제정치경제", "미시경제학"]) == ["미시경제학"]
+    assert accepted("Mechanical Engineering", ["재료역학", "구조역학", "열역학"]) == ["열역학"]
