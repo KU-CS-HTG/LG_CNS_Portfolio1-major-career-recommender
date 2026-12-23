@@ -1,0 +1,923 @@
+{
+ "간호학|0|b531e13daa": {
+  "skills": []
+ },
+ "간호학|1|0f1cfccaf3": {
+  "skills": []
+ },
+ "간호학|2|396a8204ca": {
+  "skills": []
+ },
+ "경영학|0|71bbd4ec79": {
+  "skills": [
+   {
+    "skill": "Management",
+    "courses": [
+     "경영학원론"
+    ]
+   },
+   {
+    "skill": "Marketing",
+    "courses": [
+     "마케팅원론",
+     "서비스마케팅"
+    ]
+   },
+   {
+    "skill": "Finance",
+    "courses": [
+     "재무관리",
+     "투자론"
+    ]
+   },
+   {
+    "skill": "Human Resources",
+    "courses": [
+     "인적자원관리"
+    ]
+   },
+   {
+    "skill": "Accounting",
+    "courses": [
+     "회계원리",
+     "재무회계",
+     "관리회계"
+    ]
+   }
+  ]
+ },
+ "경영학|1|f58e39347b": {
+  "skills": [
+   {
+    "skill": "Business Strategy",
+    "courses": [
+     "경영전략"
+    ]
+   },
+   {
+    "skill": "Accounting",
+    "courses": [
+     "원가회계",
+     "세무회계",
+     "중급회계"
+    ]
+   },
+   {
+    "skill": "Economics",
+    "courses": [
+     "경제학원론"
+    ]
+   },
+   {
+    "skill": "Production Management",
+    "courses": [
+     "생산운영관리",
+     "서비스운영관리"
+    ]
+   },
+   {
+    "skill": "Optimization",
+    "courses": [
+     "경영과학"
+    ]
+   },
+   {
+    "skill": "Marketing",
+    "courses": [
+     "마케팅조사론"
+    ]
+   },
+   {
+    "skill": "Quality Management",
+    "courses": [
+     "품질경영"
+    ]
+   },
+   {
+    "skill": "Statistics",
+    "courses": [
+     "경영통계학"
+    ]
+   }
+  ]
+ },
+ "경영학|2|d414768f0a": {
+  "skills": [
+   {
+    "skill": "Statistics",
+    "courses": [
+     "경영통계"
+    ]
+   },
+   {
+    "skill": "Marketing",
+    "courses": [
+     "마케팅관리",
+     "국제마케팅",
+     "마케팅전략",
+     "소비자행동"
+    ]
+   },
+   {
+    "skill": "Finance",
+    "courses": [
+     "기업재무"
+    ]
+   },
+   {
+    "skill": "Accounting",
+    "courses": [
+     "회계감사"
+    ]
+   },
+   {
+    "skill": "International Trade",
+    "courses": [
+     "국제경영학",
+     "국제마케팅"
+    ]
+   },
+   {
+    "skill": "Business Strategy",
+    "courses": [
+     "마케팅전략"
+    ]
+   }
+  ]
+ },
+ "국어국문학|0|2cf5ab664a": {
+  "skills": []
+ },
+ "국어국문학|1|c698a4f095": {
+  "skills": []
+ },
+ "컴퓨터공학|0|59d873509f": {
+  "skills": [
+   {
+    "skill": "Software Engineering",
+    "courses": [
+     "소프트웨어공학"
+    ]
+   },
+   {
+    "skill": "Operating Systems",
+    "courses": [
+     "운영체제"
+    ]
+   },
+   {
+    "skill": "Computer Architecture",
+    "courses": [
+     "컴퓨터구조"
+    ]
+   },
+   {
+    "skill": "Network",
+    "courses": [
+     "컴퓨터네트워크"
+    ]
+   },
+   {
+    "skill": "Database",
+    "courses": [
+     "데이터베이스"
+    ]
+   },
+   {
+    "skill": "Algorithm",
+    "courses": [
+     "알고리즘"
+    ]
+   },
+   {
+    "skill": "Data Structure",
+    "courses": [
+     "자료구조"
+    ]
+   },
+   {
+    "skill": "Programming",
+    "courses": [
+     "웹프로그래밍",
+     "모바일프로그래밍"
+    ]
+   }
+  ]
+ },
+ "컴퓨터공학|1|86030a446d": {
+  "skills": [
+   {
+    "skill": "Programming",
+    "courses": [
+     "객체지향프로그래밍",
+     "시스템프로그래밍",
+     "프로그래밍언어론"
+    ]
+   },
+   {
+    "skill": "Network",
+    "courses": [
+     "데이터통신"
+    ]
+   },
+   {
+    "skill": "Computer Vision",
+    "courses": [
+     "컴퓨터비전"
+    ]
+   },
+   {
+    "skill": "Cloud",
+    "courses": [
+     "클라우드컴퓨팅"
+    ]
+   },
+   {
+    "skill": "Machine Learning",
+    "courses": [
+     "기계학습"
+    ]
+   },
+   {
+    "skill": "Java",
+    "courses": [
+     "자바프로그래밍"
+    ]
+   },
+   {
+    "skill": "Computer Architecture",
+    "courses": [
+     "논리회로"
+    ]
+   }
+  ]
+ },
+ "컴퓨터공학|2|6c6443148d": {
+  "skills": [
+   {
+    "skill": "Network",
+    "courses": [
+     "네트워크프로그래밍"
+    ]
+   },
+   {
+    "skill": "Security",
+    "courses": [
+     "정보보안"
+    ]
+   },
+   {
+    "skill": "C",
+    "courses": [
+     "C프로그래밍"
+    ]
+   },
+   {
+    "skill": "Data Analysis",
+    "courses": [
+     "데이터마이닝"
+    ]
+   },
+   {
+    "skill": "Computer Vision",
+    "courses": [
+     "영상처리"
+    ]
+   }
+  ]
+ },
+ "통계학|0|db18fc7ec2": {
+  "skills": [
+   {
+    "skill": "Statistics",
+    "courses": [
+     "수리통계학",
+     "회귀분석",
+     "시계열분석",
+     "다변량분석",
+     "실험계획법",
+     "표본조사",
+     "범주형자료분석",
+     "통계학입문",
+     "확률론"
+    ]
+   },
+   {
+    "skill": "Programming",
+    "courses": [
+     "통계프로그래밍"
+    ]
+   },
+   {
+    "skill": "Data Analysis",
+    "courses": [
+     "회귀분석",
+     "시계열분석",
+     "다변량분석",
+     "범주형자료분석",
+     "데이터마이닝"
+    ]
+   }
+  ]
+ },
+ "통계학|1|d456139f2f": {
+  "skills": [
+   {
+    "skill": "Data Analysis",
+    "courses": [
+     "탐색적자료분석·시각화"
+    ]
+   },
+   {
+    "skill": "Statistics",
+    "courses": [
+     "베이즈통계",
+     "비모수통계",
+     "바이오통계",
+     "통계수학",
+     "금융통계"
+    ]
+   },
+   {
+    "skill": "Quality Management",
+    "courses": [
+     "품질관리"
+    ]
+   },
+   {
+    "skill": "Finance",
+    "courses": [
+     "금융통계"
+    ]
+   },
+   {
+    "skill": "Machine Learning",
+    "courses": [
+     "머신러닝"
+    ]
+   }
+  ]
+ },
+ "전기공학|0|59b53cdb60": {
+  "skills": [
+   {
+    "skill": "Electrical Engineering",
+    "courses": [
+     "전기기기1",
+     "회로이론1",
+     "전자회로",
+     "전자기학1",
+     "전력전자",
+     "전력전자공학"
+    ]
+   },
+   {
+    "skill": "Power Systems",
+    "courses": [
+     "전력공학"
+    ]
+   },
+   {
+    "skill": "Control Engineering",
+    "courses": [
+     "제어공학"
+    ]
+   },
+   {
+    "skill": "Energy Engineering",
+    "courses": [
+     "신재생에너지공학"
+    ]
+   },
+   {
+    "skill": "Signal Processing",
+    "courses": [
+     "신호및시스템"
+    ]
+   }
+  ]
+ },
+ "전기공학|1|63d1e5da67": {
+  "skills": [
+   {
+    "skill": "Semiconductor",
+    "courses": [
+     "반도체공학"
+    ]
+   },
+   {
+    "skill": "Power Systems",
+    "courses": [
+     "전력시스템공학"
+    ]
+   },
+   {
+    "skill": "Control Engineering",
+    "courses": [
+     "자동제어"
+    ]
+   },
+   {
+    "skill": "Numerical Analysis",
+    "courses": [
+     "수치해석"
+    ]
+   }
+  ]
+ },
+ "물리학|0|71e284dccd": {
+  "skills": [
+   {
+    "skill": "Semiconductor",
+    "courses": [
+     "반도체물리학"
+    ]
+   },
+   {
+    "skill": "Optics",
+    "courses": [
+     "광학",
+     "광학실험"
+    ]
+   }
+  ]
+ },
+ "물리학|1|0622adcc5c": {
+  "skills": [
+   {
+    "skill": "Optics",
+    "courses": [
+     "현대광학"
+    ]
+   }
+  ]
+ },
+ "물리학|2|63412a492f": {
+  "skills": []
+ },
+ "기계공학|0|42522070ea": {
+  "skills": [
+   {
+    "skill": "Mechanical Engineering",
+    "courses": [
+     "동역학",
+     "유체역학",
+     "열역학",
+     "열전달",
+     "기계요소설계",
+     "정역학",
+     "고체역학",
+     "기계공작법",
+     "기계공학실험",
+     "기구학",
+     "로봇공학"
+    ]
+   },
+   {
+    "skill": "Mechanical Design",
+    "courses": [
+     "기계요소설계"
+    ]
+   },
+   {
+    "skill": "Numerical Analysis",
+    "courses": [
+     "수치해석"
+    ]
+   },
+   {
+    "skill": "Robotics",
+    "courses": [
+     "로봇공학"
+    ]
+   }
+  ]
+ },
+ "기계공학|1|3d9333c0a1": {
+  "skills": [
+   {
+    "skill": "Mechanical Engineering",
+    "courses": [
+     "응용유체역학",
+     "기계진동학",
+     "응용열역학",
+     "유체기계",
+     "자동차공학",
+     "재료역학",
+     "기계재료",
+     "응용고체역학"
+    ]
+   },
+   {
+    "skill": "Control Engineering",
+    "courses": [
+     "자동제어"
+    ]
+   }
+  ]
+ },
+ "기계공학|2|a32d3f99e1": {
+  "skills": [
+   {
+    "skill": "Mechanical Design",
+    "courses": [
+     "기계설계",
+     "최적설계",
+     "창의적공학설계"
+    ]
+   },
+   {
+    "skill": "Electrical Engineering",
+    "courses": [
+     "전기전자공학"
+    ]
+   },
+   {
+    "skill": "Control Engineering",
+    "courses": [
+     "제어공학"
+    ]
+   },
+   {
+    "skill": "Materials Engineering",
+    "courses": [
+     "기계재료학"
+    ]
+   },
+   {
+    "skill": "Optimization",
+    "courses": [
+     "최적설계"
+    ]
+   },
+   {
+    "skill": "Simulation",
+    "courses": [
+     "유한요소법"
+    ]
+   }
+  ]
+ },
+ "산업경영공학|0|831db16b9c": {
+  "skills": [
+   {
+    "skill": "Optimization",
+    "courses": [
+     "경영과학"
+    ]
+   },
+   {
+    "skill": "Simulation",
+    "courses": [
+     "시뮬레이션"
+    ]
+   },
+   {
+    "skill": "Data Analysis",
+    "courses": [
+     "데이터마이닝"
+    ]
+   },
+   {
+    "skill": "Production Management",
+    "courses": [
+     "생산관리"
+    ]
+   },
+   {
+    "skill": "Quality Management",
+    "courses": [
+     "품질경영"
+    ]
+   },
+   {
+    "skill": "Finance",
+    "courses": [
+     "금융공학"
+    ]
+   }
+  ]
+ },
+ "산업경영공학|1|07d4132576": {
+  "skills": [
+   {
+    "skill": "Manufacturing",
+    "courses": [
+     "제조공학"
+    ]
+   },
+   {
+    "skill": "Quality Management",
+    "courses": [
+     "품질관리",
+     "통계적품질관리"
+    ]
+   },
+   {
+    "skill": "Statistics",
+    "courses": [
+     "공학통계",
+     "통계적품질관리"
+    ]
+   },
+   {
+    "skill": "Data Analysis",
+    "courses": [
+     "데이터사이언스"
+    ]
+   },
+   {
+    "skill": "Supply Chain Management",
+    "courses": [
+     "SCM",
+     "공급사슬관리"
+    ]
+   },
+   {
+    "skill": "Deep Learning",
+    "courses": [
+     "딥러닝"
+    ]
+   },
+   {
+    "skill": "Production Management",
+    "courses": [
+     "생산운영관리"
+    ]
+   }
+  ]
+ },
+ "산업경영공학|2|52bc45e36a": {
+  "skills": [
+   {
+    "skill": "Manufacturing",
+    "courses": [
+     "스마트제조"
+    ]
+   },
+   {
+    "skill": "Machine Learning",
+    "courses": [
+     "인공지능"
+    ]
+   },
+   {
+    "skill": "Quality Management",
+    "courses": [
+     "품질공학"
+    ]
+   },
+   {
+    "skill": "Project Management",
+    "courses": [
+     "프로젝트관리"
+    ]
+   }
+  ]
+ },
+ "한국어교육학|0|c828114770": {
+  "skills": []
+ },
+ "한국어교육학|1|3192ab3c9c": {
+  "skills": []
+ },
+ "한국어교육학|2|2c687b39c6": {
+  "skills": []
+ },
+ "영어영문학|0|2ad3b31dfb": {
+  "skills": []
+ },
+ "영어영문학|1|a1600bb51f": {
+  "skills": []
+ },
+ "성악|0|54a0117f17": {
+  "skills": []
+ },
+ "성악|1|7c7879fcd1": {
+  "skills": []
+ },
+ "성악|2|8c3b404a40": {
+  "skills": []
+ },
+ "시각디자인학|0|35eb8cefd2": {
+  "skills": [
+   {
+    "skill": "Graphic Design",
+    "courses": [
+     "편집디자인",
+     "일러스트레이션",
+     "패키지디자인1",
+     "광고디자인",
+     "그래픽디자인",
+     "브랜드디자인",
+     "에디토리얼디자인1"
+    ]
+   },
+   {
+    "skill": "Media Content",
+    "courses": [
+     "모션그래픽스",
+     "모션그래픽",
+     "영상디자인1"
+    ]
+   }
+  ]
+ },
+ "시각디자인학|1|dab2e4f83f": {
+  "skills": [
+   {
+    "skill": "Design",
+    "courses": [
+     "캐릭터디자인",
+     "아이덴티티디자인",
+     "웹디자인",
+     "커뮤니케이션디자인(1)"
+    ]
+   },
+   {
+    "skill": "Graphic Design",
+    "courses": [
+     "컴퓨터그래픽"
+    ]
+   }
+  ]
+ },
+ "화학공학|0|b965cc926c": {
+  "skills": [
+   {
+    "skill": "Chemical Engineering",
+    "courses": [
+     "화공열역학",
+     "반응공학",
+     "화공양론",
+     "분리공정",
+     "열및물질전달",
+     "화학공학실험"
+    ]
+   },
+   {
+    "skill": "Control Engineering",
+    "courses": [
+     "공정제어"
+    ]
+   },
+   {
+    "skill": "Polymer Engineering",
+    "courses": [
+     "고분자공학"
+    ]
+   },
+   {
+    "skill": "Energy Engineering",
+    "courses": [
+     "에너지공학"
+    ]
+   }
+  ]
+ },
+ "화학공학|1|0bf4d16a63": {
+  "skills": [
+   {
+    "skill": "Chemical Engineering",
+    "courses": [
+     "화학공학입문",
+     "환경화학공학",
+     "화공기초실험",
+     "촉매공학"
+    ]
+   },
+   {
+    "skill": "Polymer Engineering",
+    "courses": [
+     "고분자화학"
+    ]
+   },
+   {
+    "skill": "Electrochemistry",
+    "courses": [
+     "전기화학공학"
+    ]
+   }
+  ]
+ },
+ "화학공학|2|f09928ce8f": {
+  "skills": [
+   {
+    "skill": "Chemical Engineering",
+    "courses": [
+     "무기공업화학",
+     "열전달",
+     "이동현상",
+     "화공수학",
+     "물질전달"
+    ]
+   },
+   {
+    "skill": "Polymer Engineering",
+    "courses": [
+     "고분자물성"
+    ]
+   },
+   {
+    "skill": "Electrochemistry",
+    "courses": [
+     "전기화학"
+    ]
+   }
+  ]
+ },
+ "환경공학|0|8caa9ac59d": {
+  "skills": []
+ },
+ "환경공학|1|060b63a0ac": {
+  "skills": [
+   {
+    "skill": "Chemical Engineering",
+    "courses": [
+     "폐수처리공학",
+     "환경반응공학"
+    ]
+   },
+   {
+    "skill": "Statistics",
+    "courses": [
+     "환경통계학"
+    ]
+   },
+   {
+    "skill": "Energy Engineering",
+    "courses": [
+     "환경에너지공학"
+    ]
+   }
+  ]
+ },
+ "사회복지학|0|b7a2f3453d": {
+  "skills": []
+ },
+ "사회복지학|1|842ad37535": {
+  "skills": []
+ },
+ "사회복지학|2|1491ab7686": {
+  "skills": []
+ },
+ "사회복지학|3|df0fb4eb70": {
+  "skills": []
+ },
+ "신소재공학|0|4ffc14f9ff": {
+  "skills": [
+   {
+    "skill": "Semiconductor",
+    "courses": [
+     "반도체공정",
+     "반도체공학"
+    ]
+   },
+   {
+    "skill": "Materials Engineering",
+    "courses": [
+     "재료열역학",
+     "재료과학",
+     "재료상변태",
+     "금속재료",
+     "박막공학",
+     "재료강도학"
+    ]
+   },
+   {
+    "skill": "Ceramics",
+    "courses": [
+     "세라믹재료"
+    ]
+   }
+  ]
+ },
+ "신소재공학|1|6722d08121": {
+  "skills": [
+   {
+    "skill": "Semiconductor",
+    "courses": [
+     "반도체재료"
+    ]
+   },
+   {
+    "skill": "Display",
+    "courses": [
+     "디스플레이공학"
+    ]
+   },
+   {
+    "skill": "Ceramics",
+    "courses": [
+     "세라믹공정"
+    ]
+   },
+   {
+    "skill": "Electrochemistry",
+    "courses": [
+     "재료전기화학"
+    ]
+   }
+  ]
+ }
+}
