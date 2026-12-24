@@ -38,3 +38,16 @@ def test_saved_table():
     assert len(size) == 128 and size.max() <= 60
     assert (t["전체대학"] >= 10).all() and (t["대학수"] <= t["전체대학"]).all()
     assert (DATA / "비슷한_학과.csv").exists()
+
+
+def test_standard_majors_are_reproduced_from_the_department_list():
+    import pandas as pd
+
+    from src.collect import courses as c
+    d = pd.read_csv(c.DATA / "대학별_학과.csv")
+    d["name"] = c.major_names(d["학과명"])
+    d = d[(d["과목수"] >= c.MIN_COURSES) & ~d["name"].str.match(c.NOT_MAJOR)]
+    schools = d.groupby("name")["학교명"].nunique()
+    schools = schools[schools >= c.MIN_SCHOOLS]
+    merged = c.merged_names(pd.read_csv(c.DATA / "비슷한_학과.csv"), schools)
+    assert {merged.get(x, x) for x in schools.index} == set(pd.read_csv(c.OUTPUT)["표준학과"])
