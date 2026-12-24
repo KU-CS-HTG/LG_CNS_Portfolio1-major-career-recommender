@@ -15,7 +15,7 @@ def test_same_course_has_same_key(name):
 
 
 def test_common_courses_at_the_cutoff_are_all_or_nothing():
-    # 5곳이 여는 과목 19개와 2곳만 여는 과목 3개. 20번째 자리를 3개가 다투므로 모두 뺀다
+    # 5곳이 개설한 과목 19개와 2곳만 개설한 과목 3개. 20번째 자리를 3개가 다투므로 모두 뺀다
     rows = [(f"대학{s}", f"과목{c:02d}") for c in range(19) for s in range(5)]
     rows += [(f"대학{s}", f"드문과목{c}") for c in range(3) for s in range(2)]
     rows += [(f"대학{s}", "교양") for s in range(5, 20)]

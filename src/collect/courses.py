@@ -7,7 +7,7 @@
 한두 대학의 특징이 아니라 그 전공이면 대체로 배우는 것을 뽑는다.
   1. 학과 이름의 표기를 통일하고, 10곳 이상의 대학에 있는 학과만 남긴다. 이것을 표준학과라고 부른다.
   2. 과목이 거의 같은 학과는 합친다. 합칠지는 과목이 겹치는 정도를 재서 정했다 (data/비슷한_학과.csv).
-  3. 그 학과가 있는 대학의 20% 이상이 여는 과목을 고른다.
+  3. 그 학과가 있는 대학의 20% 이상이 개설한 과목을 고른다.
 """
 from __future__ import annotations
 
@@ -70,7 +70,7 @@ def merged_names(pairs: pd.DataFrame, schools: pd.Series) -> dict[str, str]:
 
 
 def common(g: pd.DataFrame) -> pd.DataFrame:
-    """한 학과의 공통 과목. 20% 이상이 여는 과목이 모자라면 많이 여는 순으로 20개까지 채운다."""
+    """한 학과의 공통 과목. 20% 이상이 개설한 과목이 모자라면 많은 대학이 개설한 순으로 20개까지 채운다."""
     total = g["학교명"].nunique()
     t = g.groupby("key").agg(대학수=("학교명", "nunique"), 과목명=("과목", lambda s: s.mode().iloc[0])).reset_index()
     t = t[t["대학수"] >= 2].sort_values(["대학수", "key"], ascending=[False, True])
