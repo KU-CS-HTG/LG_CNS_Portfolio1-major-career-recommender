@@ -7,7 +7,7 @@
 한두 대학의 특징이 아니라 그 전공이면 대체로 배우는 것을 뽑는다.
   1. 학과 이름의 표기를 통일하고, 10곳 이상의 대학에 있는 학과만 남긴다. 이것을 표준학과라고 부른다.
   2. 과목이 거의 같은 학과는 합친다. 합칠지는 과목이 겹치는 정도를 재서 정했다 (data/비슷한_학과.csv).
-  3. 10곳 이상의 대학이 개설한 과목을 고른다. 20개가 안 되면 3곳 이상이 개설한 과목으로 20개까지 채운다.
+  3. 3곳 이상이 개설한 과목 중 그 학과가 있는 대학의 20% 이상이 개설한 것을 고른다. 20개가 안 되면 20개까지 채운다.
 """
 from __future__ import annotations
 
@@ -21,7 +21,7 @@ DATA = Path(__file__).resolve().parents[2] / "data"
 OUTPUT = DATA / "학과별_공통과목.csv"
 MIN_SCHOOLS = 10                          # 이 수 이상의 대학에 있는 학과만 쓴다
 MIN_COURSES = 10                          # 과목이 이보다 적은 학과는 자료가 덜 입력된 것으로 본다
-ALWAYS, MIN_COMMON, FILL = 10, 3, 20      # 10곳 이상이 개설한 과목은 모두. 모자라면 3곳 이상인 과목으로 20개까지
+MIN_COMMON, MIN_RATIO, FILL = 3, 0.2, 20  # 3곳 이상이 개설한 과목만. 20% 이상이면 모두 쓰고, 모자라면 20개까지 채운다
 
 NOT_MAJOR = r"^(기타모집단위|자유전공|자율전공|교양|교직)"
 NOT_COURSE = (r"인턴|현장실습|연구학점|세미나|캡스톤|capstone|졸업|채플|멘토링|진로(?:설계|탐색|상담과?취업)|"
@@ -70,13 +70,14 @@ def merged_names(pairs: pd.DataFrame, schools: pd.Series) -> dict[str, str]:
 
 
 def common(g: pd.DataFrame) -> pd.DataFrame:
-    """한 학과의 공통 과목. 10곳 이상이 개설한 과목은 모두 남기고, 20개가 안 되면 3곳 이상이 개설한 과목으로 20개까지 채운다."""
+    """한 학과의 공통 과목. 3곳 이상이 개설한 과목 중 20% 이상이 개설한 것은 모두 남기고, 20개가 안 되면 20개까지 채운다."""
+    total = g["학교명"].nunique()
     t = g.groupby("key").agg(대학수=("학교명", "nunique"), 과목명=("과목", lambda s: s.mode().iloc[0])).reset_index()
     t = t[t["대학수"] >= MIN_COMMON].sort_values(["대학수", "key"], ascending=[False, True])
-    keep = t["대학수"] >= ALWAYS
+    keep = t["대학수"] >= MIN_RATIO * total
     if keep.sum() < FILL:                                      # 대학 수가 같은 과목이 20번째에 걸치면 모두 뺀다.
         keep |= t["대학수"] > (t["대학수"].iloc[FILL] if len(t) > FILL else 0)       # 일부만 넣으면 가나다순으로 뽑힌다
-    return t[keep].assign(전체대학=g["학교명"].nunique())
+    return t[keep].assign(전체대학=total)
 
 
 def build(raw: pd.DataFrame, pairs: pd.DataFrame) -> pd.DataFrame:

@@ -20,9 +20,9 @@ def table(total, courses):
     return pd.DataFrame(rows, columns=["학교명", "과목"]).assign(key=lambda d: d["과목"])
 
 
-def test_courses_in_ten_schools_are_all_kept():
-    got = common(table(50, {f"과목{c:02d}": 10 for c in range(30)} | {"아홉 곳": 9}))["과목명"]
-    assert len(got) == 31 and "아홉 곳" not in set(got)                  # 20개를 넘어도 자르지 않는다
+def test_every_course_over_a_fifth_is_kept():
+    got = common(table(50, {f"과목{c:02d}": 10 for c in range(80)} | {"아홉 곳": 9}))["과목명"]
+    assert len(got) == 81 and "아홉 곳" not in set(got)                  # 과목이 많아도 자르지 않는다
 
 
 def test_two_schools_are_not_enough():
@@ -51,7 +51,7 @@ def test_saved_table():
     assert t["표준학과"].nunique() == 128
     assert (t["전체대학"] >= 10).all() and (t["대학수"] <= t["전체대학"]).all()
     assert (t["대학수"] >= 3).all()
-    assert (t[t["대학수"] < 10]["표준학과"].map(t.groupby("표준학과").size()) <= 20).all()      # 채운 학과는 20개까지
+    assert (t[t["대학수"] < 0.2 * t["전체대학"]]["표준학과"].map(t.groupby("표준학과").size()) <= 20).all()      # 채운 학과는 20개까지
 
 
 def test_standard_majors_are_reproduced_from_the_department_list():
