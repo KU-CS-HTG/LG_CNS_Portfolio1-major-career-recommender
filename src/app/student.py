@@ -6,7 +6,8 @@ import re
 from pydantic import BaseModel, Field
 
 from src import llm
-from src.skills.dictionary import from_student
+from src.extract.jobs import TOOLS
+from src.skills.dictionary import from_student, load
 
 # 3번 질문의 선택지와, 그쪽 전공이 기르는 역량
 LEANS = {
@@ -74,7 +75,9 @@ def to_skills(words: dict, text: str) -> dict:
 
     hated = {s for w in said("dislikes") for s in from_student(w)}
     likes, activities = said("likes"), said("activities")
-    skills = [s for w in likes + activities for s in from_student(w) if s not in hated]
+    tools = [t for t in TOOLS if load()[t].posting.search(text)]            # "파이썬으로 게임을 만들었어" 에서 LLM이 파이썬을 빠뜨리기도 한다
+    skills = [s for w in likes + activities for s in from_student(w)] + tools
+    skills = [s for s in skills if s not in hated]
     return {"skills": list(dict.fromkeys(skills)), "missed": [w for w in likes if not from_student(w)], "words": words}
 
 

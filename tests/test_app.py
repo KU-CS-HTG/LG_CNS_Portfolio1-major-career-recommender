@@ -47,6 +47,13 @@ def test_shortened_words_are_accepted():
     assert student.to_skills(words, text)["skills"] == ["Accounting", "Fashion"]
 
 
+def test_tool_the_llm_missed_is_read_from_the_answer():
+    words = {"likes": ["게임"], "activities": ["간단한 게임"], "dislikes": []}
+    assert student.to_skills(words, "게임\n파이썬으로 간단한 게임을 만들어 봤어")["skills"] == ["Python"]
+    words = {"likes": ["게임"], "activities": [], "dislikes": ["파이썬"]}
+    assert student.to_skills(words, "게임은 좋은데 파이썬은 싫어")["skills"] == []
+
+
 def test_disliked_field_is_removed_even_if_llm_also_lists_it_as_liked():
     words = {"likes": ["기계", "패션"], "activities": [], "dislikes": ["기계"]}
     assert student.to_skills(words, "기계는 싫고 패션이 좋아")["skills"] == ["Fashion"]
