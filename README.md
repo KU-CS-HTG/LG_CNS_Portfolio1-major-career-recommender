@@ -38,6 +38,7 @@ python -m src.skills.check       # 역량 사전 점검
 python -m src.extract.majors sample   # 5개 학과만 먼저 확인
 python -m src.extract.majors score    # 정답표와 비교
 python -m src.graph.build             # 전체를 뽑고 그래프 만들기
+python -m src.graph.build why 통계학과  # 추천 이유를 과목과 공고 구절로 보기
 ```
 
 고용24 공고를 받으려면 `.env`에 [오픈API](https://www.work24.go.kr) 인증키 `WORK24_API_KEY`를 적고 `python -m src.collect.work24`를 실행합니다.

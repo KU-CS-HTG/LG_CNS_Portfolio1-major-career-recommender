@@ -1,6 +1,7 @@
 """전공과 직무를 한 그래프로 합친다.
 
 실행:  python -m src.graph.build
+       python -m src.graph.build why 통계학과 법학과     # 1위 직무가 나온 이유를 과목과 공고 구절로 보기
 출력:  data/그래프_예시.json      예시 공고로 만든 공개용 그래프
        private/그래프.json        고용24 공고로 만든 그래프 (받아 둔 공고가 있을 때만)
 과목과 공고의 역량을 아직 뽑지 않았으면 여기서 뽑는다.
@@ -8,6 +9,7 @@
 from __future__ import annotations
 
 import json
+import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 
@@ -61,6 +63,23 @@ def report(graph: Graph) -> None:
         print("  요구하는 회사가 없음: " + (", ".join(s for s in load() if not firms[s]) or "없음"))
 
 
+def why(names: list[str]) -> None:
+    """만들어 둔 그래프에서 전공의 1위 신입 직무와 그 근거를 보여 준다."""
+    path = next((p for p in (OUTPUT["고용24"], OUTPUT["예시"]) if p.exists()), None)
+    if path is None:
+        raise SystemExit("그래프가 없습니다. python -m src.graph.build 를 먼저 실행하세요.")
+    graph = Graph.read(path)
+    for name in names:
+        best = graph.rank_jobs(name)[:1] if name in graph.majors else []
+        if not best:
+            print(f"\n■ {name}: 이어지는 신입 직무가 없습니다")
+        for b in best:
+            print(f"\n■ {name} → {b['job']['company']} {b['job']['role']} ({b['score']:.2f})")
+            for skill, by in b["matched"].items():
+                phrase = b["job"]["requires"].get(skill) or b["job"]["prefers"].get(skill)
+                print(f"  {skill} | 공고: {phrase} | 과목: {', '.join(graph.majors[name][by][:5])}")
+
+
 def title(job: dict) -> str:
     return f"{job['company']} {job['role'][:25]}"
 
@@ -80,4 +99,9 @@ def main() -> None:
 
 
 if __name__ == "__main__":
-    main()
+    if sys.argv[1:2] == ["why"] and sys.argv[2:]:
+        why(sys.argv[2:])
+    elif not sys.argv[1:]:
+        main()
+    else:
+        raise SystemExit(__doc__)

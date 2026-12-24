@@ -82,3 +82,11 @@ def test_build_and_report(tmp_path, monkeypatch, capsys):
     saved = json.loads((tmp_path / "data" / "그래프.json").read_text(encoding="utf-8"))
     assert saved["jobs"][0]["requires"] == {"Statistics": "구절"}
     assert "이어지는 신입 직무가 없는 전공 2개: 컴퓨터공학과, 부동산학과" in capsys.readouterr().out
+
+
+def test_why(tmp_path, monkeypatch, capsys):
+    build.save(graph([job("통계 담당", ["Statistics"])]).data, tmp_path / "g.json")
+    monkeypatch.setattr(build, "OUTPUT", {"예시": tmp_path / "g.json", "고용24": tmp_path / "없음.json"})
+    build.why(["통계학과", "국어국문학과"])
+    out = capsys.readouterr().out
+    assert "Statistics | 공고: 구절 | 과목: 가, 나, 다" in out and "국어국문학과: 이어지는 신입 직무가 없습니다" in out
