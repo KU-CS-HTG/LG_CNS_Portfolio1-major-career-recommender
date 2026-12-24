@@ -54,6 +54,14 @@ def pick_courses(develops: dict[str, list[str]], first: set[str], then: set[str]
     return [{"name": c, "skills": [korean(s) for s in skills[c]]} for c in picked]
 
 
+def group_by_posting(matched: dict[str, str], evidence: dict[str, str], develops: dict[str, list[str]]) -> list[dict]:
+    """공고의 한 구절이 "Python, JAVA, C++ …" 처럼 여러 역량의 근거일 때 구절을 한 번만 보여 준다. 전공에서 그대로 배우는 것부터."""
+    groups: dict[str, list[dict]] = {}
+    for s, by in sorted(matched.items(), key=lambda x: x[0] != x[1]):
+        groups.setdefault(evidence[s], []).append({"skill": korean(s), "from": korean(by) if s != by else "", "courses": develops[by][:3]})
+    return [{"posting": p, "skills": skills} for p, skills in groups.items()]
+
+
 def job_card(found: dict, develops: dict[str, list[str]]) -> dict:
     job = found["job"]
     evidence = {**job["prefers"], **job["requires"]}
@@ -61,8 +69,7 @@ def job_card(found: dict, develops: dict[str, list[str]]) -> dict:
     return {"company": job["company"], "role": job["role"], "career": job["career"], "url": job["url"],
             "seen": re.sub(r"^(\d{4})(\d\d)(\d\d)$", r"\1-\2-\3", job["seen"]),
             "score": round(found["score"], 2), "weak": found["score"] < WEAK,
-            "learn": [{"skill": korean(s), "from": korean(by) if s != by else "", "posting": evidence[s], "courses": develops[by][:3]}
-                      for s, by in found["matched"].items()],
+            "learn": group_by_posting(found["matched"], evidence, develops),
             "prepare": [{"skill": korean(s), "posting": evidence[s]} for s in lacking if not MAJOR.search(evidence[s])],
             "wants": list(dict.fromkeys(evidence[s] for s in lacking if MAJOR.search(evidence[s])))}
 

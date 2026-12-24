@@ -27,8 +27,9 @@ def show(r: dict) -> str:
     for i, j in enumerate(r["jobs"]):
         out.append(("\n■ 직무\n" if i == 0 else "\n  다음 후보\n" if i == 1 else "") + f"  {j['company']} | {j['role']} | {j['career']} ({j['score']:.2f})")
         if i == 0:
-            out += [f"    ✓ {x['skill']}" + (f" (전공에서는 {x['from']}까지)" if x["from"] else "") + f" | 공고: {x['posting']} | 과목: {', '.join(x['courses'])}"
-                    for x in j["learn"]]
+            for g in j["learn"]:
+                out.append(f"    공고: {g['posting']}")
+                out += [f"      ✓ {x['skill']}" + (f" (전공에서는 {x['from']}까지)" if x["from"] else "") + f" ← {', '.join(x['courses'])}" for x in g["skills"]]
             out += [f"    ○ 따로 준비: {x['skill']} | 공고: {x['posting']}" for x in j["prepare"]]
             out += [f"    · 공고가 찾는 전공: {x}" for x in j["wants"]]
         if j["url"]:

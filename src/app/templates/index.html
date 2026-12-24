@@ -22,7 +22,7 @@ button:disabled { opacity:.55; cursor:default }
 :focus-visible { outline:3px solid #8ab4e3; outline-offset:2px }
 .row { display:flex; justify-content:space-between; gap:12px; align-items:baseline } .score { color:var(--soft); font-size:14px; white-space:nowrap }
 .top { border-color:var(--main); border-width:2px }
-ul { list-style:none; margin:10px 0 0; padding:0 } li { padding:7px 0; border-top:1px solid var(--line) } li b { margin-right:6px }
+ul { list-style:none; margin:10px 0 0; padding:0 } li { padding:7px 0; border-top:1px solid var(--line) } li b { margin-right:6px } li .soft + div { margin-top:4px }
 .tag { display:inline-block; background:var(--tint); color:var(--main); border-radius:6px; padding:2px 9px; margin:3px 5px 3px 0; font-size:14px }
 summary { cursor:pointer } details[open] summary { margin-bottom:10px }
 .sub { margin-top:14px; font-weight:600; font-size:15px } a { color:var(--main) } [hidden] { display:none !important }
@@ -55,15 +55,15 @@ const boxes = [...document.querySelectorAll("[name=lean]")];
 boxes.forEach(b => b.onchange = () => { const full = boxes.filter(x => x.checked).length >= 2; boxes.forEach(x => x.disabled = full && !x.checked); });
 
 function shortCard(j) {
-  const d = jobCard(j, false), box = el("details", "card"), names = j.learn.map(x => x.skill).join(", ");
+  const d = jobCard(j, false), box = el("details", "card"), names = j.learn.flatMap(g => g.skills.map(x => x.skill)).join(", ");
   d.className = ""; d.firstChild.remove();
   box.append(el("summary", "", el("b", "", `${j.company} · ${j.role}`), el("span", "score", ` 겹치는 정도 ${j.score.toFixed(2)}`), el("div", "soft", `전공에서 배우는 것: ${names}`)), d);
   return box;
 }
 function jobCard(j, first) {
   const c = el("div", "card" + (first ? " top" : ""), el("div", "row", el("h3", "", `${j.company} · ${j.role}`), el("span", "score", `겹치는 정도 ${j.score.toFixed(2)}`)), el("p", "soft", j.career));
-  c.append(el("p", "sub", "전공에서 배우는 것"), el("ul", "", ...j.learn.map(x => el("li", "", el("b", "", x.skill), x.from ? el("span", "soft", `(전공에서는 더 넓은 ${x.from}까지) `) : null,
-    el("div", "soft", `공고: ${x.posting}`), el("div", "soft", `과목: ${x.courses.join(", ")}`)))));
+  c.append(el("p", "sub", "전공에서 배우는 것"), el("ul", "", ...j.learn.map(g => el("li", "", el("div", "soft", `공고: ${g.posting}`),
+    ...g.skills.map(x => el("div", "", el("b", "", x.skill), el("span", "soft", (x.from ? `전공에서는 더 넓은 ${x.from}까지 · ` : "") + x.courses.join(", "))))))));
   if (j.prepare.length) c.append(el("p", "sub", "따로 준비할 것"), el("ul", "", ...j.prepare.map(x => el("li", "", el("b", "", x.skill), el("div", "soft", `공고: ${x.posting}`)))));
   if (j.wants.length) c.append(el("p", "sub", "공고가 찾는 전공"), ...j.wants.map(t => el("p", "soft", t)));
   if (/^https?:\/\//.test(j.url)) { const a = el("a", "", "공고 보기"); a.href = j.url; a.target = "_blank"; a.rel = "noopener noreferrer"; c.append(el("p", "soft", a, ` ${j.seen}에 받은 공고라 지금은 닫혔을 수 있습니다.`)); }

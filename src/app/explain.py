@@ -48,8 +48,10 @@ def facts(r: dict) -> str:
     if r["jobs"]:
         job = r["jobs"][0]
         lines.append(f"추천 직무: {job['company']} {job['role']}")
-        lines += [f"- 공고의 '{x['posting']}' ← {', '.join(x['courses'])}" + (f" (더 넓은 분야인 {x['from']}까지만 배운다)" if x["from"] else "")
-                  for x in job["learn"]]
+        learned = [x for g in job["learn"] for x in g["skills"]]
+        lines += [f"- 전공에서 배우는 것: {x['skill']} ← {', '.join(x['courses'])}" for x in learned if not x["from"]]
+        for wide in dict.fromkeys(x["from"] for x in learned if x["from"]):
+            lines.append(f"- 전공에서는 {wide}까지 배우고, 따로 익힐 것: {', '.join(x['skill'] for x in learned if x['from'] == wide)}")
         lines += [f"- 따로 준비할 것: {x['skill']} (공고: {x['posting']})" for x in job["prepare"]]
         lines += [f"- 공고가 찾는 전공: {x}" for x in job["wants"]]
     return "[추천 결과]\n" + "\n".join(lines) + "".join(f"\n[주의] {c}" for c in cautions(r))

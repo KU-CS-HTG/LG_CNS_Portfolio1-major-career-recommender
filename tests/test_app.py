@@ -84,6 +84,16 @@ def test_job_that_asks_for_python_counts_as_programming(graph):
     assert recommend(graph, ["Programming"])["no_jobs"] == []
 
 
+def test_one_phrase_is_shown_once(graph):
+    phrase = "Python, JAVA, Vue.JS"
+    job = {"id": "x", "company": "", "role": "", "career": "신입", "url": "", "seen": "20261222", "prefers": {},
+           "requires": {"C++": phrase, "Java": phrase, "Programming": phrase}}
+    r = recommend(Graph({**graph.data, "jobs": [job]}), ["Programming"])
+    [group] = r["jobs"][0]["learn"]
+    assert group["posting"] == phrase and len(group["skills"]) == 3 and group["skills"][-1]["from"] == "프로그래밍"
+    assert "따로 익힐 것: C++" in explain.facts(r) and r["jobs"][0]["seen"] == "2026-12-22"
+
+
 def test_topic_marker():
     assert [explain.topic(w)[-1] for w in ("게임", "컴퓨터")] == ["은", "는"]
 
@@ -114,7 +124,7 @@ def test_interest_is_not_left_out_of_the_courses():
 def test_everything_shown_has_evidence(graph):
     r = recommend(graph, ["Data Analysis", "Statistics"], [1])
     assert r["majors"][0]["name"] == "통계학과" and len(r["courses"]) == 3 and 1 <= len(r["jobs"]) <= 3
-    assert all(x["posting"] and x["courses"] for j in r["jobs"] for x in j["learn"])
+    assert all(g["posting"] and x["courses"] for j in r["jobs"] for g in j["learn"] for x in g["skills"])
     assert "통계학과" in explain.facts(r)
 
 

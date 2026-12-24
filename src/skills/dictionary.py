@@ -103,6 +103,8 @@ def korean(skill: str) -> str:
     """화면에 보여 줄 이름. 한글로 된 같은 표현이 있으면 그것을 쓴다."""
     if skill in ("C", "SQL", "Git", "PLC"):         # 한글 표현이 뜻이 다르거나 더 어렵다 (SQL 의 '오라클')
         return skill
+    if skill == "React":                             # Vue 도 같은 역량으로 본다. 공고에 없는 이름만 보이면 헷갈린다
+        return "React·Vue"
     return next((w for w in load()[skill].same if re.search("[가-힣]", w)), skill)
 
 
