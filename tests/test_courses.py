@@ -28,8 +28,7 @@ def test_build_keeps_only_majors_in_ten_schools():
         return [(f"대학{s}", major, f"{major} 과목 {c}번째") for s in range(schools) for c in range(12)]
     raw = pd.DataFrame(rows("수산학과", 10) + rows("천문학과", 9), columns=["학교명", "학부·과(전공)명", "교육과정"])
     pairs = pd.DataFrame(columns=["이름", "상대", "결정"])
-    statistics = pd.DataFrame({"과목명": ["수리통계학"], "대학수": [38], "전체대학": [39]})
-    assert set(build(raw, pairs, statistics)["표준학과"]) == {"수산학", "통계학"}
+    assert set(build(raw, pairs)["표준학과"]) == {"수산학"}
 
 
 def test_saved_table():

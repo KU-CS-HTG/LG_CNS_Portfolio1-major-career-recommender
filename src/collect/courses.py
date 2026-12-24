@@ -8,7 +8,6 @@
   1. 학과 이름의 표기를 맞추고, 10곳 이상의 대학에 있는 학과만 남긴다. 이것을 표준학과라고 부른다.
   2. 과목이 거의 같은 학과는 합친다. 합칠지는 과목이 겹치는 정도를 재서 정했다 (data/비슷한_학과.csv).
   3. 그 학과가 있는 대학의 20% 이상이 여는 과목을 고른다.
-통계학과는 대학마다 과목 이름이 크게 달라, 키워드와 대응표로 따로 묶은 data/통계학_과목.csv 를 쓴다.
 """
 from __future__ import annotations
 
@@ -83,7 +82,7 @@ def common(g: pd.DataFrame) -> pd.DataFrame:
     return t.head(min(n, MAX_KEEP)).assign(전체대학=total)
 
 
-def build(raw: pd.DataFrame, pairs: pd.DataFrame, statistics: pd.DataFrame) -> pd.DataFrame:
+def build(raw: pd.DataFrame, pairs: pd.DataFrame) -> pd.DataFrame:
     raw = raw.rename(columns={"학부·과(전공)명": "학과", "교육과정": "과목"})[["학교명", "학과", "과목"]].dropna(subset=["과목"])
     raw = raw[raw.groupby(["학교명", "학과"])["과목"].transform("nunique") >= MIN_COURSES]
     raw = raw.assign(name=major_names(raw["학과"]), 과목=raw["과목"].map(course_name))
@@ -94,12 +93,12 @@ def build(raw: pd.DataFrame, pairs: pd.DataFrame, statistics: pd.DataFrame) -> p
     schools = schools[schools >= MIN_SCHOOLS]
     raw = raw[raw["name"].isin(schools.index)]
     raw = raw.assign(표준학과=raw["name"].replace(merged_names(pairs, schools)))
-    out = [common(g).assign(표준학과=major) for major, g in raw.groupby("표준학과") if major != "통계학"]
-    return pd.concat([*out, statistics.assign(표준학과="통계학")])[["표준학과", "과목명", "대학수", "전체대학"]]
+    out = [common(g).assign(표준학과=major) for major, g in raw.groupby("표준학과")]
+    return pd.concat(out)[["표준학과", "과목명", "대학수", "전체대학"]]
 
 
 def main(path: str) -> None:
-    out = build(read(path), pd.read_csv(DATA / "비슷한_학과.csv"), pd.read_csv(DATA / "통계학_과목.csv"))
+    out = build(read(path), pd.read_csv(DATA / "비슷한_학과.csv"))
     out.to_csv(OUTPUT, index=False, encoding="utf-8-sig")
     per = out.groupby("표준학과").size()
     print(f"표준학과 {len(per)}개, 학과당 과목 {per.min()}~{per.max()}개 (중앙값 {int(per.median())}개) → {OUTPUT.name}")
