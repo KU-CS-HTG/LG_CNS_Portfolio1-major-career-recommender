@@ -15,7 +15,7 @@ from src.skills.dictionary import accepted, from_courses, from_posting, from_stu
     ("JavaScript", ["JavaScript"]),                   # Java 가 아니다
     ("데이터 품질", []),                               # 제품의 품질을 관리하는 일이 아니다
     ("산업안전기사", ["Occupational Safety"]),          # '안전기사' 안의 '전기' 를 전기공학으로 보지 않는다
-    ("유전자 실험", []),                               # '유전자' 안의 '전자' 를 전자공학으로 보지 않는다
+    ("유전자 실험", ["Life Science"]),                               # '유전자' 안의 '전자' 를 전자공학으로 보지 않는다
     ("성실한 분", []),
 ])
 def test_from_posting(term, skills):
@@ -106,3 +106,19 @@ def test_mistakes_found_in_the_first_full_graph():
     assert accepted("Law", ["보건의료법규", "민법총칙"]) == ["민법총칙"]
     assert accepted("Economics", ["한국사회경제사", "경제지리학", "국제정치경제", "미시경제학"]) == ["미시경제학"]
     assert accepted("Mechanical Engineering", ["재료역학", "구조역학", "열역학"]) == ["열역학"]
+
+
+@pytest.mark.parametrize("term, skills", [
+    ("토목공학", ["Construction"]), ("행정법", ["Law"]), ("상법", ["Law"]), ("방법", []),
+    ("유전자 실험", ["Life Science"]), ("생명공학", ["Life Science"]), ("급여 관리", ["Human Resources"]),
+    ("재료역학", ["Mechanical Engineering"]), ("장비 점검", []), ("서버 개발", ["Software Engineering"]),
+])
+def test_words_the_llm_actually_used(term, skills):
+    assert from_posting(term) == skills
+
+
+def test_wrong_courses_in_the_llm_answers():
+    assert accepted("Food Science", ["동물사료영양학", "식품위생학"]) == ["식품위생학"]
+    assert accepted("Numerical Analysis", ["공업수학", "수치해석"]) == ["수치해석"]
+    assert accepted("Mechanical Design", ["피난및내화설계", "최적설계"]) == ["최적설계"]
+    assert accepted("Real Estate", ["주거관리"]) == []
