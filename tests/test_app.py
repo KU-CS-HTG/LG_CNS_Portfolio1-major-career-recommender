@@ -63,6 +63,31 @@ def test_read_leans():
     assert student.read_leans("①, 3번이랑 5") == [1, 3] and student.read_leans("") == []
 
 
+def test_every_choice_we_offer_is_in_the_dictionary():
+    offered = student.ASK_AGAIN.split("?")[1].replace("/", ",").replace("·", ",").split(",")
+    offered += [w for h in student.HINTS for w in h.removeprefix("예:").split(",")]
+    assert [w for w in offered if not student.from_student(w.strip())] == []
+
+
+def test_computer_words_of_students():
+    assert all(student.from_student(w) == ["Programming"] for w in ("컴퓨터", "정보", "정보 과목"))
+    assert student.from_student("환경 정보") == [] and student.from_student("정보보안") == ["Security"]
+
+
+def test_lean_that_does_not_fit_the_major_is_told(graph):
+    r = recommend(graph, ["Data Analysis"], [2])
+    assert r["majors"][0]["name"] == "통계학과" and any("끌린다고 한 일" in c for c in explain.cautions(r))
+    assert not any("끌린다고 한 일" in c for c in explain.cautions(recommend(graph, ["Data Analysis"], [1])))
+
+
+def test_job_that_asks_for_python_counts_as_programming(graph):
+    assert recommend(graph, ["Programming"])["no_jobs"] == []
+
+
+def test_topic_marker():
+    assert [explain.topic(w)[-1] for w in ("게임", "컴퓨터")] == ["은", "는"]
+
+
 def test_ask_again_only_once(graph, monkeypatch):
     use(monkeypatch)
     assert service.answer(graph, "모르겠어", "", "3")["ask_again"]

@@ -17,7 +17,7 @@ Programming:
   공고: '프로그래밍|프로그래밍 언어|\bC/C\b|JSP|ASP\.Net|Objective-C|PRO-C|HTML|\bCSS\b|Powershell|FastAPI'
   과목: '프로그래밍'
   인정과목: '프로그래밍|코딩|소프트웨어|SW|임베디드|파이썬|자바'
-  학생: [코딩]
+  학생: [코딩, 컴퓨터, 정보, 정보 과목, 정보 수업, 정보 시간, 소프트웨어, 프로그램]
 
 Python:
   상위: Programming
@@ -74,7 +74,7 @@ Software Engineering:
   같은표현: [소프트웨어공학, 소프트웨어 공학]
   공고: '(S/W|SW|소프트웨어|애플리케이션|Application|플랫폼|웹|시스템 및 서비스|IT시스템|서버|백엔드|Back-end).*(개발|연구|설계|현대화)|컴퓨터공학|요구사항 (분석|정의)|시스템 분석'
   과목: '소프트웨어 ?공학'
-  학생: [앱 만들기, 게임 만들기]
+  학생: [앱 만들기, 앱 개발, 게임 만들기, 게임 개발]
 
 React:
   상위: Software Engineering

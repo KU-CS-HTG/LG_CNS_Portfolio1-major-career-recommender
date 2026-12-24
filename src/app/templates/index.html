@@ -71,8 +71,7 @@ function jobCard(j, first) {
 }
 function show(r) {
   const out = $("result"); out.replaceChildren(...r.cautions.map(t => el("p", "note", t)));
-  $("again").hidden = !r.ask_again; $("again-text").textContent = r.ask_again;
-  if (r.ask_again) { $("more").focus(); return; }
+  if (r.ask_again) { $("again").hidden = false; $("again-text").textContent = r.ask_again; $("more").value = ""; $("more").focus(); return; }
   if (!r.majors.length) { out.append(el("p", "card", "추천할 수 있는 전공을 찾지 못했습니다. 관심 분야를 바꿔서 다시 해 보세요.")); return; }
   out.append(el("h2", "", "관심사에서 찾은 역량"), el("div", "", ...r.skills.map(s => el("span", "tag", s))), el("h2", "", "추천 전공"));
   r.majors.forEach((m, i) => out.append(el("div", "card" + (i ? "" : " top"), el("div", "row", el("h3", "", `${i + 1}. ${m.name}`), el("span", "score", `관심사를 채우는 정도 ${m.score.toFixed(2)}`)),
@@ -89,6 +88,7 @@ function show(r) {
 async function send(event, again) {
   event.preventDefault();
   const buttons = document.querySelectorAll("button"), body = {interest: $("interest").value, activity: $("activity").value, lean: boxes.filter(b => b.checked).map(b => b.value).join(",")};
+  if (!again) $("again").hidden = true;        // 되물은 답은 결과와 함께 화면에 남겨 둔다
   if (again) body.again = $("more").value;
   buttons.forEach(b => b.disabled = true); $("result").replaceChildren(el("p", "card", "답을 읽고 있습니다…"));
   try { const res = await fetch("/api/recommend", {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify(body)}), r = await res.json(); if (!res.ok) throw Error(r.error); show(r); }

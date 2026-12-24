@@ -10,6 +10,7 @@ from pathlib import Path
 import yaml
 
 PATH = Path(__file__).with_name("역량사전.yaml")
+WHOLE_ONLY = {"정보"}      # 학생이 이 말만 했을 때 과목 이름으로 본다. "환경 정보" 는 컴퓨터가 아니다
 FIELDS = {"상위", "같은표현", "공고", "과목", "인정과목", "학생"}
 
 
@@ -95,7 +96,7 @@ def from_student(word: str) -> list[str]:
     if found := from_posting(word):
         return found
     # '축제 포스터 만들기' 안의 '포스터'. 한 글자는 '방법' 안의 '법' 처럼 엉뚱하게 맞으므로 뺀다
-    return _without_parents(s for w, s in _student().items() if len(w) >= 2 and w in _key(word))
+    return _without_parents(s for w, s in _student().items() if len(w) >= 2 and w not in WHOLE_ONLY and w in _key(word))
 
 
 def korean(skill: str) -> str:

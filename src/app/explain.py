@@ -13,11 +13,19 @@ SYSTEM = """고등학생에게 전공·직무 추천 결과를 설명한다.
 5. 쉬운 말과 존댓말로 4~6문장. 제목, 목록, 이모지는 쓰지 않는다."""
 
 
+def topic(word: str) -> str:
+    """받침에 맞는 조사: '게임'은, '컴퓨터'는"""
+    code = ord(word[-1]) - ord("가")
+    return f"'{word}'" + ("은(는)" if not 0 <= code < 11172 else "은" if code % 28 else "는")
+
+
 def cautions(r: dict) -> list[str]:
     """화면과 설명에 함께 쓰는 알림."""
-    out = [f"'{m['word']}'은(는) 지금 가진 자료로 역량을 이을 수 없어 추천에 넣지 못했습니다."
+    out = [f"{topic(m['word'])} 지금 가진 자료로 역량을 이을 수 없어 추천에 넣지 못했습니다."
            + (f" 이름이 비슷한 전공: {', '.join(m['majors'])}" if m["majors"] else "") for m in r["missed"]]
     if r["majors"]:
+        if not r["fits_lean"]:
+            out.append(f"{r['majors'][0]['name']}에는 끌린다고 한 일({', '.join(r['leans'])})과 관련된 과목이 적습니다.")
         if not r["jobs"]:
             out.append("이 전공과 이어지는 공고가 없습니다.")
         elif not r["entry"]:
@@ -31,7 +39,9 @@ def cautions(r: dict) -> list[str]:
 
 def facts(r: dict) -> str:
     top, lines = r["majors"][0], []
-    lines.append(f"학생의 관심사: {', '.join(r['skills'])}" + (f" / 끌리는 일: {', '.join(r['leans'])}" if r["leans"] else ""))
+    lines.append(f"학생의 관심사: {', '.join(r['skills'])}")
+    if r["leans"] and r["fits_lean"]:
+        lines.append(f"학생이 끌린다고 한 일: {', '.join(r['leans'])} (추천 전공에 관련 과목이 있다)")
     lines.append(f"추천 전공: {top['name']}")
     lines += [f"- 이 전공은 {m['skill']}을(를) {', '.join(m['courses'])} 과목에서 배운다" for m in top["matched"]]
     lines.append("들을 과목: " + ", ".join(c["name"] for c in r["courses"]))
