@@ -32,13 +32,22 @@ def rank_majors(graph: Graph, skills: list[str], leans: list[int]) -> list[dict]
 
 
 def pick_courses(develops: dict[str, list[str]], first: set[str], then: set[str]) -> list[dict]:
-    """first 의 역량을 여러 개 기르는 과목부터. 같으면 then 의 역량을 기르는 과목부터."""
+    """first(직무와 이어진 역량)를 여러 개 기르는 과목부터. 같으면 then(학생의 관심)을 기르는 과목부터.
+
+    그렇게 고른 과목에 빠진 관심 역량이 있으면 마지막 하나를 그 역량의 과목으로 바꾼다.
+    인공지능에 관심 있는 학생에게 프로그래밍 과목만 3개 보여 주지 않기 위해서다.
+    """
     skills: dict[str, list[str]] = {}
     for skill, courses in develops.items():
         for c in courses:
             skills.setdefault(c, []).append(skill)
     order = sorted(skills, key=lambda c: (-len(first & set(skills[c])), -len(then & set(skills[c]))))
-    return [{"name": c, "skills": [korean(s) for s in skills[c]]} for c in order[:SHOWN]]
+    picked = order[:SHOWN]
+    for s in develops:
+        if s in then and len(picked) == SHOWN and not any(s in skills[c] for c in picked):
+            picked[-1] = next(c for c in order if s in skills[c])
+            break
+    return [{"name": c, "skills": [korean(s) for s in skills[c]]} for c in picked]
 
 
 def job_card(found: dict, develops: dict[str, list[str]]) -> dict:

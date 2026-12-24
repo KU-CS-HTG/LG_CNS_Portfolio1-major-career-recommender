@@ -52,23 +52,30 @@ DONT_KNOW = re.compile(r"모르|모름|딱히|없(어|음|다|습니다|는)|아
 
 
 def read(interest: str, activity: str) -> dict:
-    """{"skills": 관심 역량, "missed": 사전에 없는 관심 분야}"""
+    """{"skills": 관심 역량, "missed": 사전에 없는 관심 분야, "words": LLM이 옮겨 적은 그대로}"""
     if not (interest.strip() or activity.strip()):
-        return {"skills": [], "missed": []}
+        return {"skills": [], "missed": [], "words": {}}
     words = llm.ask(SYSTEM, f"[관심 분야] {interest.strip() or '(없음)'}\n[과목·활동] {activity.strip() or '(없음)'}", Words)
     return to_skills(words, interest + "\n" + activity)
 
 
-def to_skills(words: dict, text: str) -> dict:
+def is_said(phrase: str, text: str) -> bool:
+    """학생이 한 말인가. '회계를 맡아서 장부를 정리' 를 '회계 장부 정리' 로, '옷을 만들어' 를 '옷 만들기' 로 줄인 것은 인정한다."""
     text = re.sub(r"\s", "", text)
+    parts = phrase.split()
+    written = [p for p in parts if p in text]
+    return bool(written) and all(p in text or (len(p) > 2 and p.endswith("기") and p[:-1] in text) for p in parts)
 
-    def said(kind: str) -> list[str]:                 # 학생이 쓰지 않은 말은 LLM이 지어낸 것이므로 버린다
-        return [w.strip() for w in dict.fromkeys(words[kind]) if w.strip() and re.sub(r"\s", "", w) in text and not DONT_KNOW.search(w)]
+
+def to_skills(words: dict, text: str) -> dict:
+    """학생이 쓰지 않은 말은 LLM이 지어낸 것이므로 버린다."""
+    def said(kind: str) -> list[str]:
+        return [w.strip() for w in dict.fromkeys(words[kind]) if is_said(w, text) and not DONT_KNOW.search(w)]
 
     hated = {s for w in said("dislikes") for s in from_student(w)}
     likes, activities = said("likes"), said("activities")
     skills = [s for w in likes + activities for s in from_student(w) if s not in hated]
-    return {"skills": list(dict.fromkeys(skills)), "missed": [w for w in likes if not from_student(w)]}
+    return {"skills": list(dict.fromkeys(skills)), "missed": [w for w in likes if not from_student(w)], "words": words}
 
 
 def read_leans(answer: str) -> list[int]:

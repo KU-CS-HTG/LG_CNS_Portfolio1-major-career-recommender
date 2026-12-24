@@ -35,7 +35,16 @@ def test_check_students(case, graph, monkeypatch):
 
 def test_words_the_student_did_not_say_are_dropped():
     words = {"likes": ["기계", "반도체"], "activities": [], "dislikes": []}
-    assert student.to_skills(words, "기계가 좋아") == {"skills": ["Mechanical Engineering"], "missed": []}
+    assert student.to_skills(words, "기계가 좋아") | {"words": {}} == {"skills": ["Mechanical Engineering"], "missed": [], "words": {}}
+
+
+def test_shortened_words_are_accepted():
+    text = "동아리 회계를 맡아서 장부를 정리했어. 옷을 직접 만들어 봤어"
+    assert student.is_said("회계 장부 정리", text) and student.is_said("옷 만들기", text)
+    assert student.from_student("장부 정리") == ["Accounting"]
+    assert not student.is_said("회계 자격증", text) and not student.is_said("빵 만들기", text) and not student.is_said("", text)
+    words = {"likes": [], "activities": ["회계 장부 정리", "옷 만들기"], "dislikes": []}
+    assert student.to_skills(words, text)["skills"] == ["Accounting", "Fashion"]
 
 
 def test_disliked_field_is_removed_even_if_llm_also_lists_it_as_liked():
@@ -63,6 +72,11 @@ def test_lean_changes_only_close_majors(graph):
 def test_courses_that_teach_many_shared_skills_come_first():
     develops = {"Statistics": ["통계", "금융통계"], "Finance": ["금융통계"], "Law": ["민법"]}
     assert [c["name"] for c in pick_courses(develops, {"Statistics", "Finance"}, set())] == ["금융통계", "통계", "민법"]
+
+
+def test_interest_is_not_left_out_of_the_courses():
+    develops = {"Programming": ["웹", "앱", "파이썬"], "Machine Learning": ["머신러닝", "강화학습"]}
+    assert [c["name"] for c in pick_courses(develops, {"Programming"}, {"Machine Learning"})] == ["웹", "앱", "머신러닝"]
 
 
 def test_everything_shown_has_evidence(graph):

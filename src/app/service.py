@@ -11,6 +11,7 @@ def answer(graph: Graph, interest: str, activity: str, lean: str, again: str | N
     """again: 되물은 질문의 답. 이미 한 번 물었으면 더 묻지 않는다."""
     read = student.read("\n".join(x for x in (interest, again) if x), activity)
     result = recommend(graph, read["skills"], student.read_leans(lean), read["missed"])
+    result["words"] = read["words"]
     result["cautions"] = cautions(result)
     result["ask_again"] = student.ASK_AGAIN if not result["majors"] and again is None else ""
     return result

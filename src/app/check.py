@@ -43,6 +43,8 @@ def main(example: bool) -> None:
         passed += not wrong
         print(f"\n{'✗' if wrong else '✓'} {case['id']}. {case['설명']}\n  답: {' / '.join(case['답'])}")
         print(f"  역량: {', '.join(r['skills']) or '없음'}" + (f" | 못 이은 말: {', '.join(m['word'] for m in r['missed'])}" if r["missed"] else ""))
+        if wrong:
+            print(f"  LLM이 옮겨 적은 말: {r['words']}")
         if r["ask_again"]:
             print("  한 번 더 물음")
         if r["majors"]:
