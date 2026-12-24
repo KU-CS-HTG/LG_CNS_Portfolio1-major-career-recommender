@@ -6621,5 +6621,88 @@
  },
  "회화학|1|590c7df5c6": {
   "skills": []
+ },
+ "가정교육|2|bb15681b59": {
+  "skills": [
+   {
+    "skill": "Food Science",
+    "courses": [
+     "식품학"
+    ]
+   },
+   {
+    "skill": "Fashion",
+    "courses": [
+     "의복디자인과구성"
+    ]
+   }
+  ]
+ },
+ "반려동물산업학|1|c1293eee98": {
+  "skills": []
+ },
+ "수산생명의학|2|9cf39ed312": {
+  "skills": [
+   {
+    "skill": "Life Science",
+    "courses": [
+     "해양생물학"
+    ]
+   }
+  ]
+ },
+ "수의학|3|dfcb21d1dc": {
+  "skills": []
+ },
+ "스포츠재활학|2|3b28e5b09f": {
+  "skills": []
+ },
+ "의학|5|3ccd5207f1": {
+  "skills": [
+   {
+    "skill": "Statistics",
+    "courses": [
+     "의학통계"
+    ]
+   }
+  ]
+ },
+ "의학|6|5c1ce685d3": {
+  "skills": []
+ },
+ "한의학|5|19587ba48d": {
+  "skills": []
+ },
+ "항공운항학|1|66481ca081": {
+  "skills": []
+ },
+ "항공정비학|1|dcca6813b1": {
+  "skills": [
+   {
+    "skill": "Mechanical Engineering",
+    "courses": [
+     "재료역학",
+     "공업역학"
+    ]
+   },
+   {
+    "skill": "Electrical Engineering",
+    "courses": [
+     "항공기전기계통"
+    ]
+   },
+   {
+    "skill": "Control Engineering",
+    "courses": [
+     "항공제어공학"
+    ]
+   },
+   {
+    "skill": "Telecommunications",
+    "courses": [
+     "항공통신항법2"
+    ]
+   }
+  ]
  }
 }
