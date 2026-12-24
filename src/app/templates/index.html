@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>전공·직무 추천</title>
+<style>
+:root { --ink:#1c2430; --soft:#5d6876; --line:#dde2e8; --bg:#f6f7f9; --card:#fff; --main:#1f5fa8; --tint:#eaf1f9; --warn:#fff6df; --warn-ink:#6b4e00 }
+* { box-sizing:border-box }
+body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.65 "Pretendard","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif; word-break:keep-all; overflow-wrap:anywhere }
+main { max-width:760px; margin:0 auto; padding:32px 16px 64px }
+h1 { font-size:26px; margin:0 0 4px } h2 { font-size:18px; margin:28px 0 10px } h3 { font-size:17px; margin:0 }
+p { margin:0 } .soft { color:var(--soft); font-size:14px }
+.card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:18px; margin-top:10px }
+.note { background:var(--warn); color:var(--warn-ink); border-radius:10px; padding:10px 14px; margin-top:10px; font-size:15px }
+label, legend { font-weight:600; padding:0 } fieldset { border:0; padding:0; margin:22px 0 0 }
+textarea { width:100%; margin-top:6px; padding:10px 12px; border:1px solid #aeb7c2; border-radius:8px; font:inherit; resize:vertical }
+.field + .field { margin-top:20px }
+.lean { display:flex; gap:10px; align-items:center; font-weight:400; padding:7px 0; cursor:pointer } .lean input { width:18px; height:18px; flex:none }
+button { margin-top:18px; padding:11px 22px; border:0; border-radius:8px; background:var(--main); color:#fff; font:inherit; font-weight:600; cursor:pointer }
+button:disabled { opacity:.55; cursor:default }
+:focus-visible { outline:3px solid #8ab4e3; outline-offset:2px }
+.row { display:flex; justify-content:space-between; gap:12px; align-items:baseline } .score { color:var(--soft); font-size:14px; white-space:nowrap }
+.top { border-color:var(--main); border-width:2px }
+ul { list-style:none; margin:10px 0 0; padding:0 } li { padding:7px 0; border-top:1px solid var(--line) } li b { margin-right:6px }
+.tag { display:inline-block; background:var(--tint); color:var(--main); border-radius:6px; padding:2px 9px; margin:3px 5px 3px 0; font-size:14px }
+summary { cursor:pointer } details[open] summary { margin-bottom:10px }
+.sub { margin-top:14px; font-weight:600; font-size:15px } a { color:var(--main) } [hidden] { display:none !important }
+</style>
+</head>
+<body>
+<main>
+  <h1>전공·직무 추천</h1>
+  <p class="soft">질문 3개에 답하면 전공, 들을 과목, 신입 직무를 근거와 함께 보여 줍니다.</p>
+  {% if source == "예시" %}<p class="note">직무는 직접 쓴 가상의 예시 공고입니다. 실제 회사나 공고가 아닙니다.</p>{% endif %}
+  <form id="form" class="card">
+    <div class="field"><label for="interest">1. {{ questions[0] }}</label><p class="soft">{{ hints[0] }}</p>
+      <textarea id="interest" rows="2" maxlength="{{ max_length }}"></textarea></div>
+    <div class="field"><label for="activity">2. {{ questions[1] }}</label><p class="soft">{{ hints[1] }}</p>
+      <textarea id="activity" rows="2" maxlength="{{ max_length }}"></textarea></div>
+    <fieldset><legend>3. {{ questions[2] }}</legend>
+      {% for n, text in leans.items() %}<label class="lean"><input type="checkbox" name="lean" value="{{ n }}">{{ text }}</label>{% endfor %}</fieldset>
+    <button>추천 받기</button>
+  </form>
+  <form id="again" class="card" hidden>
+    <label for="more" id="again-text"></label><textarea id="more" rows="2" maxlength="{{ max_length }}"></textarea><button>다시 추천 받기</button>
+  </form>
+  <section id="result" aria-live="polite"></section>
+  <p class="soft" style="margin-top:32px">자료: {{ credit | join(" / ") }}</p>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+function el(tag, cls, ...kids) { const n = document.createElement(tag); if (cls) n.className = cls; n.append(...kids.filter(k => k !== null)); return n; }
+const boxes = [...document.querySelectorAll("[name=lean]")];
+boxes.forEach(b => b.onchange = () => { const full = boxes.filter(x => x.checked).length >= 2; boxes.forEach(x => x.disabled = full && !x.checked); });
+
+function shortCard(j) {
+  const d = jobCard(j, false), box = el("details", "card"), names = j.learn.map(x => x.skill).join(", ");
+  d.className = ""; d.firstChild.remove();
+  box.append(el("summary", "", el("b", "", `${j.company} · ${j.role}`), el("span", "score", ` 겹치는 정도 ${j.score.toFixed(2)}`), el("div", "soft", `전공에서 배우는 것: ${names}`)), d);
+  return box;
+}
+function jobCard(j, first) {
+  const c = el("div", "card" + (first ? " top" : ""), el("div", "row", el("h3", "", `${j.company} · ${j.role}`), el("span", "score", `겹치는 정도 ${j.score.toFixed(2)}`)), el("p", "soft", j.career));
+  c.append(el("p", "sub", "전공에서 배우는 것"), el("ul", "", ...j.learn.map(x => el("li", "", el("b", "", x.skill), x.from ? el("span", "soft", `(전공에서는 더 넓은 ${x.from}까지) `) : null,
+    el("div", "soft", `공고: ${x.posting}`), el("div", "soft", `과목: ${x.courses.join(", ")}`)))));
+  if (j.prepare.length) c.append(el("p", "sub", "따로 준비할 것"), el("ul", "", ...j.prepare.map(x => el("li", "", el("b", "", x.skill), el("div", "soft", `공고: ${x.posting}`)))));
+  if (j.wants.length) c.append(el("p", "sub", "공고가 찾는 전공"), ...j.wants.map(t => el("p", "soft", t)));
+  if (/^https?:\/\//.test(j.url)) { const a = el("a", "", "공고 보기"); a.href = j.url; a.target = "_blank"; a.rel = "noopener noreferrer"; c.append(el("p", "soft", a, ` ${j.seen}에 받은 공고라 지금은 닫혔을 수 있습니다.`)); }
+  return c;
+}
+function show(r) {
+  const out = $("result"); out.replaceChildren(...r.cautions.map(t => el("p", "note", t)));
+  $("again").hidden = !r.ask_again; $("again-text").textContent = r.ask_again;
+  if (r.ask_again) { $("more").focus(); return; }
+  if (!r.majors.length) { out.append(el("p", "card", "추천할 수 있는 전공을 찾지 못했습니다. 관심 분야를 바꿔서 다시 해 보세요.")); return; }
+  out.append(el("h2", "", "관심사에서 찾은 역량"), el("div", "", ...r.skills.map(s => el("span", "tag", s))), el("h2", "", "추천 전공"));
+  r.majors.forEach((m, i) => out.append(el("div", "card" + (i ? "" : " top"), el("div", "row", el("h3", "", `${i + 1}. ${m.name}`), el("span", "score", `관심사를 채우는 정도 ${m.score.toFixed(2)}`)),
+    el("ul", "", ...m.matched.map(x => el("li", "", el("b", "", x.skill), el("span", "soft", x.courses.join(", ") + (x.count > 3 ? ` 외 ${x.count - 3}과목` : ""))))))));
+  out.append(el("h2", "", `${r.majors[0].name}에서 들을 과목`), el("div", "card", ...r.courses.map(c => el("p", "", el("b", "", c.name + " "), el("span", "soft", c.skills.join(", "))))));
+  if (r.jobs.length) {
+    out.append(el("h2", "", r.entry ? "이어지는 신입 직무" : "이어지는 직무"), jobCard(r.jobs[0], true));
+    if (r.jobs.length > 1) out.append(el("h2", "", "다음 후보"), ...r.jobs.slice(1).map(shortCard));
+  }
+  const p = el("p", "", "설명을 쓰는 중입니다…"); out.append(el("h2", "", "설명"), el("div", "card", p, el("p", "soft", "이 문단은 AI가 위의 결과를 풀어 쓴 것입니다.")));
+  fetch(`/api/explain/${r.id}`).then(x => x.json()).then(x => p.textContent = x.text || x.error).catch(() => p.textContent = "설명을 불러오지 못했습니다.");
+  out.scrollIntoView({behavior: "smooth"});
+}
+async function send(event, again) {
+  event.preventDefault();
+  const buttons = document.querySelectorAll("button"), body = {interest: $("interest").value, activity: $("activity").value, lean: boxes.filter(b => b.checked).map(b => b.value).join(",")};
+  if (again) body.again = $("more").value;
+  buttons.forEach(b => b.disabled = true); $("result").replaceChildren(el("p", "card", "답을 읽고 있습니다…"));
+  try { const res = await fetch("/api/recommend", {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify(body)}), r = await res.json(); if (!res.ok) throw Error(r.error); show(r); }
+  catch (e) { $("result").replaceChildren(el("p", "note", e.message || "서버에 연결하지 못했습니다.")); }
+  finally { buttons.forEach(b => b.disabled = false); }
+}
+$("form").onsubmit = e => send(e, false); $("again").onsubmit = e => send(e, true);
+</script>
+</body>
+</html>

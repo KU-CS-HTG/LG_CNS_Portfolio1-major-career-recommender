@@ -40,6 +40,13 @@ def ask(system: str, user: str, schema: type[BaseModel]) -> dict:
     return parsed.model_dump()
 
 
+def write(system: str, user: str) -> str:
+    """글을 받는다."""
+    res = client().chat.completions.create(
+        model=MODEL, **OPTIONS, messages=[{"role": "system", "content": system}, {"role": "user", "content": user}])
+    return (res.choices[0].message.content or "").strip()
+
+
 def ask_all(questions: dict[str, str], system: str, schema: type[BaseModel], path: Path) -> dict[str, dict]:
     """{이름: 질문} → {이름: 답}. 답은 path 에 저장해 두고, 이미 받은 것은 다시 묻지 않는다.
 

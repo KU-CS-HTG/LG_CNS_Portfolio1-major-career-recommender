@@ -90,8 +90,19 @@ def from_posting(term: str) -> list[str]:
 
 def from_student(word: str) -> list[str]:
     """학생이 말한 관심사 하나 → 역량. 학생의 말에 없으면 공고와 같은 방법으로 찾는다."""
-    exact = _student().get(_key(word))
-    return [exact] if exact else from_posting(word)
+    if exact := _student().get(_key(word)):
+        return [exact]
+    if found := from_posting(word):
+        return found
+    # '축제 포스터 만들기' 안의 '포스터'. 한 글자는 '방법' 안의 '법' 처럼 엉뚱하게 맞으므로 뺀다
+    return _without_parents(s for w, s in _student().items() if len(w) >= 2 and w in _key(word))
+
+
+def korean(skill: str) -> str:
+    """화면에 보여 줄 이름. 한글로 된 같은 표현이 있으면 그것을 쓴다."""
+    if skill in ("C", "SQL", "Git", "PLC"):         # 한글 표현이 뜻이 다르거나 더 어렵다 (SQL 의 '오라클')
+        return skill
+    return next((w for w in load()[skill].same if re.search("[가-힣]", w)), skill)
 
 
 def from_courses(courses: list[str]) -> dict[str, list[str]]:
