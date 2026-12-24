@@ -1,0 +1,1360 @@
+{
+ "예시-01|1dbdd13524": {
+  "items": [
+   {
+    "evidence": "쇼핑몰 서버 기능을 개발합니다",
+    "kind": "업무",
+    "name": "서버 개발",
+    "preferred": false
+   },
+   {
+    "evidence": "데이터베이스를 설계하고",
+    "kind": "업무",
+    "name": "데이터베이스 설계",
+    "preferred": false
+   },
+   {
+    "evidence": "느린 조회를 고칩니다",
+    "kind": "업무",
+    "name": "조회 성능 개선",
+    "preferred": false
+   },
+   {
+    "evidence": "Java 또는 Python으로 프로그램을 만들어 본 분",
+    "kind": "도구",
+    "name": "Java",
+    "preferred": false
+   },
+   {
+    "evidence": "Java 또는 Python으로 프로그램을 만들어 본 분",
+    "kind": "도구",
+    "name": "Python",
+    "preferred": false
+   },
+   {
+    "evidence": "자료구조와 알고리즘의 기초를 아는 분",
+    "kind": "지식",
+    "name": "자료구조",
+    "preferred": false
+   },
+   {
+    "evidence": "자료구조와 알고리즘의 기초를 아는 분",
+    "kind": "지식",
+    "name": "알고리즘",
+    "preferred": false
+   },
+   {
+    "evidence": "AWS에 서비스를 올려 본 경험",
+    "kind": "도구",
+    "name": "AWS",
+    "preferred": true
+   },
+   {
+    "evidence": "쇼핑몰 서버 기능을 개발합니다",
+    "kind": "제품",
+    "name": "쇼핑몰",
+    "preferred": false
+   }
+  ]
+ },
+ "예시-02|f1cda7d889": {
+  "items": [
+   {
+    "evidence": "고객 데이터를 분석해 보고서를 만듭니다",
+    "kind": "업무",
+    "name": "데이터 분석",
+    "preferred": false
+   },
+   {
+    "evidence": "고객 데이터를 분석해 보고서를 만듭니다",
+    "kind": "업무",
+    "name": "보고서 작성",
+    "preferred": false
+   },
+   {
+    "evidence": "설문 결과를 통계로 검증합니다",
+    "kind": "업무",
+    "name": "통계 검증",
+    "preferred": false
+   },
+   {
+    "evidence": "통계학 기초를 배운 분",
+    "kind": "지식",
+    "name": "통계학",
+    "preferred": false
+   },
+   {
+    "evidence": "SQL로 자료를 꺼낼 수 있는 분",
+    "kind": "도구",
+    "name": "SQL",
+    "preferred": false
+   },
+   {
+    "evidence": "Python으로 데이터 분석을 해 본 분",
+    "kind": "도구",
+    "name": "Python",
+    "preferred": true
+   }
+  ]
+ },
+ "예시-03|8c349bee18": {
+  "items": [
+   {
+    "evidence": "상품 추천 모델을 학습시키고 평가합니다",
+    "kind": "업무",
+    "name": "추천 모델 학습",
+    "preferred": false
+   },
+   {
+    "evidence": "상품 추천 모델을 학습시키고 평가합니다",
+    "kind": "업무",
+    "name": "모델 평가",
+    "preferred": false
+   },
+   {
+    "evidence": "딥러닝으로 사진 속 상품을 구별합니다",
+    "kind": "업무",
+    "name": "이미지 분류",
+    "preferred": false
+   },
+   {
+    "evidence": "머신러닝 수업을 들은 분",
+    "kind": "지식",
+    "name": "머신러닝",
+    "preferred": false
+   },
+   {
+    "evidence": "Python 프로그래밍",
+    "kind": "도구",
+    "name": "Python",
+    "preferred": false
+   },
+   {
+    "evidence": "PyTorch 사용 경험",
+    "kind": "도구",
+    "name": "PyTorch",
+    "preferred": true
+   },
+   {
+    "evidence": "논문을 읽고 구현해 본 분",
+    "kind": "업무",
+    "name": "논문 구현",
+    "preferred": true
+   }
+  ]
+ },
+ "예시-04|dc7b30c67e": {
+  "items": [
+   {
+    "evidence": "회사 시스템의 취약점을 점검합니다",
+    "kind": "업무",
+    "name": "취약점 점검",
+    "preferred": false
+   },
+   {
+    "evidence": "보안 사고를 기록하고 대응합니다",
+    "kind": "업무",
+    "name": "보안 사고 대응",
+    "preferred": false
+   },
+   {
+    "evidence": "네트워크와 운영체제의 기본",
+    "kind": "지식",
+    "name": "네트워크",
+    "preferred": false
+   },
+   {
+    "evidence": "네트워크와 운영체제의 기본",
+    "kind": "지식",
+    "name": "운영체제",
+    "preferred": false
+   },
+   {
+    "evidence": "모의 해킹 대회에 나가 본 분",
+    "kind": "자격",
+    "name": "모의 해킹 대회 경험",
+    "preferred": true
+   }
+  ]
+ },
+ "예시-05|bb7a965fe4": {
+  "items": [
+   {
+    "evidence": "클라우드 서버를 운영하고",
+    "kind": "업무",
+    "name": "서버 운영",
+    "preferred": false
+   },
+   {
+    "evidence": "장애를 처리합니다",
+    "kind": "업무",
+    "name": "장애 처리",
+    "preferred": false
+   },
+   {
+    "evidence": "배포를 자동화하는 스크립트를 만듭니다",
+    "kind": "업무",
+    "name": "배포 자동화",
+    "preferred": false
+   },
+   {
+    "evidence": "Linux를 써 본 분",
+    "kind": "도구",
+    "name": "Linux",
+    "preferred": false
+   },
+   {
+    "evidence": "네트워크 기초",
+    "kind": "지식",
+    "name": "네트워크",
+    "preferred": false
+   },
+   {
+    "evidence": "Docker나 Kubernetes를 다뤄 본 분",
+    "kind": "도구",
+    "name": "Docker",
+    "preferred": true
+   },
+   {
+    "evidence": "Docker나 Kubernetes를 다뤄 본 분",
+    "kind": "도구",
+    "name": "Kubernetes",
+    "preferred": true
+   }
+  ]
+ },
+ "예시-06|14e8bd6207": {
+  "items": [
+   {
+    "evidence": "회로를 설계하고 시험합니다",
+    "kind": "업무",
+    "name": "회로 설계",
+    "preferred": false
+   },
+   {
+    "evidence": "회로를 설계하고 시험합니다",
+    "kind": "업무",
+    "name": "회로 시험",
+    "preferred": false
+   },
+   {
+    "evidence": "도면과 규격을 관리합니다",
+    "kind": "업무",
+    "name": "도면 관리",
+    "preferred": false
+   },
+   {
+    "evidence": "전자공학 전공",
+    "kind": "지식",
+    "name": "전자공학",
+    "preferred": false
+   },
+   {
+    "evidence": "회로이론을 배운 분",
+    "kind": "지식",
+    "name": "회로이론",
+    "preferred": false
+   },
+   {
+    "evidence": "MATLAB으로 신호 처리를 해 본 분",
+    "kind": "도구",
+    "name": "MATLAB",
+    "preferred": true
+   },
+   {
+    "evidence": "센서 기판의 회로",
+    "kind": "제품",
+    "name": "센서 기판",
+    "preferred": false
+   }
+  ]
+ },
+ "예시-07|2c3777fb1d": {
+  "items": [
+   {
+    "evidence": "반도체 제조 공정의 조건을 정하고",
+    "kind": "업무",
+    "name": "공정 조건 설정",
+    "preferred": false
+   },
+   {
+    "evidence": "불량을 줄입니다",
+    "kind": "업무",
+    "name": "불량 개선",
+    "preferred": false
+   },
+   {
+    "evidence": "장비 데이터를 분석합니다",
+    "kind": "업무",
+    "name": "데이터 분석",
+    "preferred": false
+   },
+   {
+    "evidence": "전자공학, 신소재공학, 화학공학",
+    "kind": "지식",
+    "name": "전자공학",
+    "preferred": false
+   },
+   {
+    "evidence": "전자공학, 신소재공학, 화학공학",
+    "kind": "지식",
+    "name": "신소재공학",
+    "preferred": false
+   },
+   {
+    "evidence": "전자공학, 신소재공학, 화학공학",
+    "kind": "지식",
+    "name": "화학공학",
+    "preferred": false
+   },
+   {
+    "evidence": "통계로 품질을 분석해 본 분",
+    "kind": "지식",
+    "name": "통계",
+    "preferred": true
+   },
+   {
+    "evidence": "반도체 공정 엔지니어",
+    "kind": "제품",
+    "name": "반도체",
+    "preferred": false
+   }
+  ]
+ },
+ "예시-08|2bed9625f7": {
+  "items": [
+   {
+    "evidence": "이동통신 기지국의 품질을 측정합니다",
+    "kind": "업무",
+    "name": "품질 측정",
+    "preferred": false
+   },
+   {
+    "evidence": "네트워크 장비를 설치하고 점검합니다",
+    "kind": "업무",
+    "name": "장비 설치",
+    "preferred": false
+   },
+   {
+    "evidence": "네트워크 장비를 설치하고 점검합니다",
+    "kind": "업무",
+    "name": "장비 점검",
+    "preferred": false
+   },
+   {
+    "evidence": "통신공학 또는 전자공학 전공",
+    "kind": "지식",
+    "name": "통신공학",
+    "preferred": false
+   },
+   {
+    "evidence": "통신공학 또는 전자공학 전공",
+    "kind": "지식",
+    "name": "전자공학",
+    "preferred": false
+   },
+   {
+    "evidence": "전파 측정 실습 경험",
+    "kind": "지식",
+    "name": "전파 측정",
+    "preferred": true
+   }
+  ]
+ },
+ "예시-09|35c6fd8d87": {
+  "items": [
+   {
+    "evidence": "물류 로봇의 움직임을 제어하는 프로그램을 만듭니다",
+    "kind": "업무",
+    "name": "로봇 제어",
+    "preferred": false
+   },
+   {
+    "evidence": "로봇을 현장에서 시험합니다",
+    "kind": "업무",
+    "name": "현장 시험",
+    "preferred": false
+   },
+   {
+    "evidence": "자동제어를 배운 분",
+    "kind": "지식",
+    "name": "자동제어",
+    "preferred": false
+   },
+   {
+    "evidence": "C++ 프로그래밍",
+    "kind": "도구",
+    "name": "C++",
+    "preferred": false
+   },
+   {
+    "evidence": "ROS를 써 본 분",
+    "kind": "도구",
+    "name": "ROS",
+    "preferred": true
+   },
+   {
+    "evidence": "물류 로봇의 움직임을 제어하는 프로그램을 만듭니다",
+    "kind": "제품",
+    "name": "물류 로봇",
+    "preferred": false
+   },
+   {
+    "evidence": "경력: 신입",
+    "kind": "자격",
+    "name": "신입",
+    "preferred": false
+   }
+  ]
+ },
+ "예시-10|7f691b9418": {
+  "items": [
+   {
+    "evidence": "부품을 설계하고 도면을 그립니다",
+    "kind": "업무",
+    "name": "부품 설계",
+    "preferred": false
+   },
+   {
+    "evidence": "도면을 그립니다",
+    "kind": "업무",
+    "name": "도면 작성",
+    "preferred": false
+   },
+   {
+    "evidence": "구조 해석으로 강도를 확인합니다",
+    "kind": "업무",
+    "name": "구조 해석",
+    "preferred": false
+   },
+   {
+    "evidence": "포장 기계의 부품",
+    "kind": "제품",
+    "name": "포장 기계",
+    "preferred": false
+   },
+   {
+    "evidence": "기계공학 전공",
+    "kind": "지식",
+    "name": "기계공학",
+    "preferred": false
+   },
+   {
+    "evidence": "열역학과 재료역학의 기초",
+    "kind": "지식",
+    "name": "열역학",
+    "preferred": false
+   },
+   {
+    "evidence": "열역학과 재료역학의 기초",
+    "kind": "지식",
+    "name": "재료역학",
+    "preferred": false
+   },
+   {
+    "evidence": "CATIA나 SolidWorks 사용 경험",
+    "kind": "도구",
+    "name": "CATIA",
+    "preferred": true
+   },
+   {
+    "evidence": "CATIA나 SolidWorks 사용 경험",
+    "kind": "도구",
+    "name": "SolidWorks",
+    "preferred": true
+   }
+  ]
+ },
+ "예시-11|f9bbb15994": {
+  "items": [
+   {
+    "evidence": "건물의 냉난방과 환기 설비를 설계합니다",
+    "kind": "업무",
+    "name": "설비 설계",
+    "preferred": false
+   },
+   {
+    "evidence": "현장의 냉동 설비를 점검합니다",
+    "kind": "업무",
+    "name": "설비 점검",
+    "preferred": false
+   },
+   {
+    "evidence": "기계공학 또는 건축설비 전공",
+    "kind": "지식",
+    "name": "기계공학",
+    "preferred": false
+   },
+   {
+    "evidence": "기계공학 또는 건축설비 전공",
+    "kind": "지식",
+    "name": "건축설비",
+    "preferred": false
+   },
+   {
+    "evidence": "AutoCAD로 도면을 그려 본 분",
+    "kind": "도구",
+    "name": "AutoCAD",
+    "preferred": true
+   }
+  ]
+ },
+ "예시-12|cfafff7cd1": {
+  "items": [
+   {
+    "evidence": "아파트 공사의 일정과 품질을 관리합니다",
+    "kind": "업무",
+    "name": "공사 일정 관리",
+    "preferred": false
+   },
+   {
+    "evidence": "아파트 공사의 일정과 품질을 관리합니다",
+    "kind": "업무",
+    "name": "품질관리",
+    "preferred": false
+   },
+   {
+    "evidence": "현장 안전관리를 돕습니다",
+    "kind": "업무",
+    "name": "안전관리",
+    "preferred": false
+   },
+   {
+    "evidence": "건축공학 또는 토목공학 전공",
+    "kind": "지식",
+    "name": "건축공학",
+    "preferred": false
+   },
+   {
+    "evidence": "건축공학 또는 토목공학 전공",
+    "kind": "지식",
+    "name": "토목공학",
+    "preferred": false
+   },
+   {
+    "evidence": "건축기사 자격증",
+    "kind": "자격",
+    "name": "건축기사",
+    "preferred": true
+   }
+  ]
+ },
+ "예시-13|0804a09bb4": {
+  "items": [
+   {
+    "evidence": "공장 설비를 정비하고",
+    "kind": "업무",
+    "name": "설비 보전",
+    "preferred": false
+   },
+   {
+    "evidence": "고장 원인을 찾습니다",
+    "kind": "업무",
+    "name": "고장 원인 분석",
+    "preferred": false
+   },
+   {
+    "evidence": "예방보전 계획을 세웁니다",
+    "kind": "업무",
+    "name": "예방보전 계획",
+    "preferred": false
+   },
+   {
+    "evidence": "기계 또는 전기 전공",
+    "kind": "지식",
+    "name": "기계공학",
+    "preferred": false
+   },
+   {
+    "evidence": "기계 또는 전기 전공",
+    "kind": "지식",
+    "name": "전기공학",
+    "preferred": false
+   },
+   {
+    "evidence": "PLC를 다뤄 본 분",
+    "kind": "도구",
+    "name": "PLC",
+    "preferred": true
+   }
+  ]
+ },
+ "예시-14|5f0cdab5ef": {
+  "items": [
+   {
+    "evidence": "접착제 생산 공정을 개선합니다",
+    "kind": "업무",
+    "name": "생산 공정 개선",
+    "preferred": false
+   },
+   {
+    "evidence": "반응 조건을 바꿔 가며 시험합니다",
+    "kind": "업무",
+    "name": "공정 시험",
+    "preferred": false
+   },
+   {
+    "evidence": "화학공학 전공",
+    "kind": "지식",
+    "name": "화학공학",
+    "preferred": false
+   },
+   {
+    "evidence": "공정 시뮬레이션을 해 본 분",
+    "kind": "업무",
+    "name": "공정 시뮬레이션",
+    "preferred": true
+   },
+   {
+    "evidence": "접착제 생산 공정을 개선합니다",
+    "kind": "제품",
+    "name": "접착제",
+    "preferred": false
+   }
+  ]
+ },
+ "예시-15|70af2c92c4": {
+  "items": [
+   {
+    "evidence": "전지 양극 소재를 만들고",
+    "kind": "업무",
+    "name": "양극 소재 제조",
+    "preferred": false
+   },
+   {
+    "evidence": "성능을 시험합니다",
+    "kind": "업무",
+    "name": "성능 시험",
+    "preferred": false
+   },
+   {
+    "evidence": "전기화학 실험 결과를 정리합니다",
+    "kind": "업무",
+    "name": "실험 결과 정리",
+    "preferred": false
+   },
+   {
+    "evidence": "화학 또는 신소재공학 전공",
+    "kind": "지식",
+    "name": "화학",
+    "preferred": false
+   },
+   {
+    "evidence": "화학 또는 신소재공학 전공",
+    "kind": "지식",
+    "name": "신소재공학",
+    "preferred": false
+   },
+   {
+    "evidence": "전기화학 실험 결과를 정리합니다",
+    "kind": "지식",
+    "name": "전기화학",
+    "preferred": false
+   },
+   {
+    "evidence": "전지 양극 소재",
+    "kind": "제품",
+    "name": "전지 양극 소재",
+    "preferred": false
+   },
+   {
+    "evidence": "SEM으로 재료를 관찰해 본 분",
+    "kind": "도구",
+    "name": "SEM",
+    "preferred": true
+   }
+  ]
+ },
+ "예시-16|de647f1aae": {
+  "items": [
+   {
+    "evidence": "고분자 소재를 개발합니다",
+    "kind": "업무",
+    "name": "소재 개발",
+    "preferred": false
+   },
+   {
+    "evidence": "소재의 강도와 투명도를 시험합니다",
+    "kind": "업무",
+    "name": "소재 시험",
+    "preferred": false
+   },
+   {
+    "evidence": "고분자공학, 화학, 신소재공학",
+    "kind": "지식",
+    "name": "고분자공학",
+    "preferred": false
+   },
+   {
+    "evidence": "고분자공학, 화학, 신소재공학",
+    "kind": "지식",
+    "name": "화학",
+    "preferred": false
+   },
+   {
+    "evidence": "고분자공학, 화학, 신소재공학",
+    "kind": "지식",
+    "name": "신소재공학",
+    "preferred": false
+   },
+   {
+    "evidence": "포장용 필름의 고분자 소재",
+    "kind": "제품",
+    "name": "포장용 필름",
+    "preferred": false
+   },
+   {
+    "evidence": "분석 장비 사용 경험",
+    "kind": "도구",
+    "name": "분석 장비",
+    "preferred": true
+   }
+  ]
+ },
+ "예시-17|18b7a8e972": {
+  "items": [
+   {
+    "evidence": "제품을 검사하고",
+    "kind": "업무",
+    "name": "제품 검사",
+    "preferred": false
+   },
+   {
+    "evidence": "불량 원인을 찾습니다",
+    "kind": "업무",
+    "name": "불량 원인 분석",
+    "preferred": false
+   },
+   {
+    "evidence": "품질 기준서를 관리합니다",
+    "kind": "업무",
+    "name": "품질 기준서 관리",
+    "preferred": false
+   },
+   {
+    "evidence": "산업공학 또는 공학 계열 전공",
+    "kind": "지식",
+    "name": "산업공학",
+    "preferred": false
+   },
+   {
+    "evidence": "산업공학 또는 공학 계열 전공",
+    "kind": "지식",
+    "name": "공학",
+    "preferred": false
+   },
+   {
+    "evidence": "통계적 품질관리를 배운 분",
+    "kind": "지식",
+    "name": "통계적 품질관리",
+    "preferred": true
+   }
+  ]
+ },
+ "예시-18|69d43c55c1": {
+  "items": [
+   {
+    "evidence": "창고의 재고와 입출고를 관리합니다",
+    "kind": "업무",
+    "name": "재고 관리",
+    "preferred": false
+   },
+   {
+    "evidence": "창고의 재고와 입출고를 관리합니다",
+    "kind": "업무",
+    "name": "입출고 관리",
+    "preferred": false
+   },
+   {
+    "evidence": "배송 경로를 개선합니다",
+    "kind": "업무",
+    "name": "배송 경로 개선",
+    "preferred": false
+   },
+   {
+    "evidence": "물류 또는 산업공학 전공",
+    "kind": "지식",
+    "name": "물류",
+    "preferred": false
+   },
+   {
+    "evidence": "물류 또는 산업공학 전공",
+    "kind": "지식",
+    "name": "산업공학",
+    "preferred": false
+   },
+   {
+    "evidence": "데이터 분석으로 문제를 풀어 본 분",
+    "kind": "지식",
+    "name": "데이터 분석",
+    "preferred": true
+   }
+  ]
+ },
+ "예시-19|67eaca9210": {
+  "items": [
+   {
+    "evidence": "산업안전 관리자",
+    "kind": "업무",
+    "name": "산업안전 관리",
+    "preferred": false
+   },
+   {
+    "evidence": "공장의 위험 요소를 찾아 고칩니다",
+    "kind": "업무",
+    "name": "위험 요소 개선",
+    "preferred": false
+   },
+   {
+    "evidence": "소방 시설을 점검하고",
+    "kind": "업무",
+    "name": "소방 시설 점검",
+    "preferred": false
+   },
+   {
+    "evidence": "안전 교육을 합니다",
+    "kind": "업무",
+    "name": "안전 교육",
+    "preferred": false
+   },
+   {
+    "evidence": "안전공학 또는 소방 관련 전공",
+    "kind": "지식",
+    "name": "안전공학",
+    "preferred": false
+   },
+   {
+    "evidence": "안전공학 또는 소방 관련 전공",
+    "kind": "지식",
+    "name": "소방",
+    "preferred": false
+   },
+   {
+    "evidence": "산업안전기사 자격증",
+    "kind": "자격",
+    "name": "산업안전기사",
+    "preferred": true
+   }
+  ]
+ },
+ "예시-20|f7ab77c89b": {
+  "items": [
+   {
+    "evidence": "신제품 캠페인을 기획합니다",
+    "kind": "업무",
+    "name": "캠페인 기획",
+    "preferred": false
+   },
+   {
+    "evidence": "시장 조사로 고객이 원하는 것을 찾습니다",
+    "kind": "업무",
+    "name": "시장 조사",
+    "preferred": false
+   },
+   {
+    "evidence": "마케팅 수업을 들은 분",
+    "kind": "지식",
+    "name": "마케팅",
+    "preferred": false
+   },
+   {
+    "evidence": "SNS 광고를 운영해 본 분",
+    "kind": "업무",
+    "name": "SNS 광고 운영",
+    "preferred": true
+   }
+  ]
+ },
+ "예시-21|1e284c248d": {
+  "items": [
+   {
+    "evidence": "매달 결산을 하고",
+    "kind": "업무",
+    "name": "월 결산",
+    "preferred": false
+   },
+   {
+    "evidence": "재무제표를 만듭니다",
+    "kind": "업무",
+    "name": "재무제표 작성",
+    "preferred": false
+   },
+   {
+    "evidence": "세금 신고 자료를 준비합니다",
+    "kind": "업무",
+    "name": "세금 신고 준비",
+    "preferred": false
+   },
+   {
+    "evidence": "회계학 또는 경영학 전공",
+    "kind": "지식",
+    "name": "회계학",
+    "preferred": false
+   },
+   {
+    "evidence": "회계학 또는 경영학 전공",
+    "kind": "지식",
+    "name": "경영학",
+    "preferred": false
+   },
+   {
+    "evidence": "전산회계 자격증",
+    "kind": "자격",
+    "name": "전산회계",
+    "preferred": true
+   }
+  ]
+ },
+ "예시-22|bdd032033f": {
+  "items": [
+   {
+    "evidence": "직원 채용을 준비합니다",
+    "kind": "업무",
+    "name": "채용",
+    "preferred": false
+   },
+   {
+    "evidence": "급여와 근무 시간을 관리합니다",
+    "kind": "업무",
+    "name": "급여 관리",
+    "preferred": false
+   },
+   {
+    "evidence": "급여와 근무 시간을 관리합니다",
+    "kind": "업무",
+    "name": "근무 시간 관리",
+    "preferred": false
+   },
+   {
+    "evidence": "경영학 또는 법학 전공",
+    "kind": "지식",
+    "name": "경영학",
+    "preferred": false
+   },
+   {
+    "evidence": "경영학 또는 법학 전공",
+    "kind": "지식",
+    "name": "법학",
+    "preferred": false
+   },
+   {
+    "evidence": "노동법을 배운 분",
+    "kind": "지식",
+    "name": "노동법",
+    "preferred": true
+   }
+  ]
+ },
+ "예시-23|7f31b6cb37": {
+  "items": [
+   {
+    "evidence": "무역 사무원",
+    "kind": "업무",
+    "name": "무역 사무",
+    "preferred": false
+   },
+   {
+    "evidence": "수출입 서류를 만들고",
+    "kind": "업무",
+    "name": "수출입 서류 작성",
+    "preferred": false
+   },
+   {
+    "evidence": "통관을 챙깁니다",
+    "kind": "업무",
+    "name": "통관 업무",
+    "preferred": false
+   },
+   {
+    "evidence": "해외 거래처와 가격을 협의합니다",
+    "kind": "업무",
+    "name": "가격 협상",
+    "preferred": false
+   },
+   {
+    "evidence": "무역 또는 국제통상 전공",
+    "kind": "지식",
+    "name": "무역",
+    "preferred": false
+   },
+   {
+    "evidence": "무역 또는 국제통상 전공",
+    "kind": "지식",
+    "name": "국제통상",
+    "preferred": false
+   },
+   {
+    "evidence": "영어 메일을 쓸 수 있는 분",
+    "kind": "자격",
+    "name": "영어",
+    "preferred": false
+   },
+   {
+    "evidence": "무역영어 자격증",
+    "kind": "자격",
+    "name": "무역영어",
+    "preferred": true
+   }
+  ]
+ },
+ "예시-24|5824700cd6": {
+  "items": [
+   {
+    "evidence": "계약서를 검토합니다",
+    "kind": "업무",
+    "name": "계약서 검토",
+    "preferred": false
+   },
+   {
+    "evidence": "회사 업무와 관련된 법규를 조사합니다",
+    "kind": "업무",
+    "name": "법규 조사",
+    "preferred": false
+   },
+   {
+    "evidence": "법학 전공",
+    "kind": "지식",
+    "name": "법학",
+    "preferred": false
+   },
+   {
+    "evidence": "행정법과 상법을 배운 분",
+    "kind": "지식",
+    "name": "행정법",
+    "preferred": true
+   },
+   {
+    "evidence": "행정법과 상법을 배운 분",
+    "kind": "지식",
+    "name": "상법",
+    "preferred": true
+   }
+  ]
+ },
+ "예시-25|4dce14e0e9": {
+  "items": [
+   {
+    "evidence": "의약품의 성분을 분석합니다",
+    "kind": "업무",
+    "name": "성분 분석",
+    "preferred": false
+   },
+   {
+    "evidence": "시험 기록을 정리하고",
+    "kind": "업무",
+    "name": "시험 기록 관리",
+    "preferred": false
+   },
+   {
+    "evidence": "품질 기준을 확인합니다",
+    "kind": "업무",
+    "name": "품질관리",
+    "preferred": false
+   },
+   {
+    "evidence": "의약품의 성분을 분석합니다",
+    "kind": "제품",
+    "name": "의약품",
+    "preferred": false
+   },
+   {
+    "evidence": "약학, 화학, 생명과학 중 하나를 전공한 분",
+    "kind": "지식",
+    "name": "약학",
+    "preferred": false
+   },
+   {
+    "evidence": "약학, 화학, 생명과학 중 하나를 전공한 분",
+    "kind": "지식",
+    "name": "화학",
+    "preferred": false
+   },
+   {
+    "evidence": "약학, 화학, 생명과학 중 하나를 전공한 분",
+    "kind": "지식",
+    "name": "생명과학",
+    "preferred": false
+   },
+   {
+    "evidence": "미생물 시험을 해 본 분",
+    "kind": "지식",
+    "name": "미생물 시험",
+    "preferred": true
+   }
+  ]
+ },
+ "예시-26|d2ece331ee": {
+  "items": [
+   {
+    "evidence": "세포를 배양하고",
+    "kind": "업무",
+    "name": "세포 배양",
+    "preferred": false
+   },
+   {
+    "evidence": "단백질을 분석합니다",
+    "kind": "업무",
+    "name": "단백질 분석",
+    "preferred": false
+   },
+   {
+    "evidence": "실험 결과를 정리합니다",
+    "kind": "업무",
+    "name": "실험 결과 정리",
+    "preferred": false
+   },
+   {
+    "evidence": "생명과학 또는 생명공학 전공",
+    "kind": "지식",
+    "name": "생명과학",
+    "preferred": false
+   },
+   {
+    "evidence": "생명과학 또는 생명공학 전공",
+    "kind": "지식",
+    "name": "생명공학",
+    "preferred": false
+   },
+   {
+    "evidence": "유전자 실험 경험",
+    "kind": "지식",
+    "name": "유전자 실험",
+    "preferred": true
+   }
+  ]
+ },
+ "예시-27|78ae3636b0": {
+  "items": [
+   {
+    "evidence": "식품 개발 연구원",
+    "kind": "업무",
+    "name": "식품 개발",
+    "preferred": false
+   },
+   {
+    "evidence": "간편식의 맛과 영양을 개선합니다",
+    "kind": "업무",
+    "name": "제품 개선",
+    "preferred": false
+   },
+   {
+    "evidence": "식품 위생 기준을 확인합니다",
+    "kind": "업무",
+    "name": "위생 관리",
+    "preferred": false
+   },
+   {
+    "evidence": "간편식의 맛과 영양을 개선합니다",
+    "kind": "제품",
+    "name": "간편식",
+    "preferred": false
+   },
+   {
+    "evidence": "식품공학 또는 식품영양학 전공",
+    "kind": "지식",
+    "name": "식품공학",
+    "preferred": false
+   },
+   {
+    "evidence": "식품공학 또는 식품영양학 전공",
+    "kind": "지식",
+    "name": "식품영양학",
+    "preferred": false
+   },
+   {
+    "evidence": "제과제빵 경험",
+    "kind": "지식",
+    "name": "제과제빵",
+    "preferred": true
+   }
+  ]
+ },
+ "예시-28|b3b0999414": {
+  "items": [
+   {
+    "evidence": "손님을 맞이하고",
+    "kind": "업무",
+    "name": "고객 응대",
+    "preferred": false
+   },
+   {
+    "evidence": "예약을 관리합니다",
+    "kind": "업무",
+    "name": "예약 관리",
+    "preferred": false
+   },
+   {
+    "evidence": "객실 불편 사항을 해결합니다",
+    "kind": "업무",
+    "name": "고객 불편 처리",
+    "preferred": false
+   },
+   {
+    "evidence": "관광 또는 호텔 관련 전공",
+    "kind": "지식",
+    "name": "관광학",
+    "preferred": false
+   },
+   {
+    "evidence": "관광 또는 호텔 관련 전공",
+    "kind": "지식",
+    "name": "호텔경영학",
+    "preferred": false
+   },
+   {
+    "evidence": "외국어로 응대할 수 있는 분",
+    "kind": "자격",
+    "name": "외국어",
+    "preferred": true
+   }
+  ]
+ },
+ "예시-29|0d35733ad5": {
+  "items": [
+   {
+    "evidence": "다음 계절에 팔 의류를 기획합니다",
+    "kind": "업무",
+    "name": "의류 기획",
+    "preferred": false
+   },
+   {
+    "evidence": "원단과 생산 일정을 확인합니다",
+    "kind": "업무",
+    "name": "생산 일정 관리",
+    "preferred": false
+   },
+   {
+    "evidence": "의류학 또는 패션디자인 전공",
+    "kind": "지식",
+    "name": "의류학",
+    "preferred": false
+   },
+   {
+    "evidence": "의류학 또는 패션디자인 전공",
+    "kind": "지식",
+    "name": "패션디자인",
+    "preferred": false
+   },
+   {
+    "evidence": "브랜드 매장에서 일해 본 분",
+    "kind": "자격",
+    "name": "매장 근무 경험",
+    "preferred": true
+   }
+  ]
+ },
+ "예시-30|7336c3e60f": {
+  "items": [
+   {
+    "evidence": "포스터와 포장의 그래픽을 디자인합니다",
+    "kind": "업무",
+    "name": "그래픽 디자인",
+    "preferred": false
+   },
+   {
+    "evidence": "브랜드 디자인 규칙을 만듭니다",
+    "kind": "업무",
+    "name": "브랜드 가이드 제작",
+    "preferred": false
+   },
+   {
+    "evidence": "시각디자인 전공",
+    "kind": "지식",
+    "name": "시각디자인",
+    "preferred": false
+   },
+   {
+    "evidence": "Illustrator",
+    "kind": "도구",
+    "name": "Illustrator",
+    "preferred": true
+   },
+   {
+    "evidence": "포토샵 사용",
+    "kind": "도구",
+    "name": "포토샵",
+    "preferred": true
+   },
+   {
+    "evidence": "포스터와 포장의 그래픽을 디자인합니다",
+    "kind": "제품",
+    "name": "포스터",
+    "preferred": false
+   },
+   {
+    "evidence": "포스터와 포장의 그래픽을 디자인합니다",
+    "kind": "제품",
+    "name": "포장",
+    "preferred": false
+   }
+  ]
+ },
+ "예시-31|6d81802343": {
+  "items": [
+   {
+    "evidence": "앱의 UI/UX를 설계합니다",
+    "kind": "업무",
+    "name": "UI/UX 설계",
+    "preferred": false
+   },
+   {
+    "evidence": "사용자를 관찰해 화면을 고칩니다",
+    "kind": "업무",
+    "name": "화면 개선",
+    "preferred": false
+   },
+   {
+    "evidence": "디자인 전공",
+    "kind": "지식",
+    "name": "디자인",
+    "preferred": false
+   },
+   {
+    "evidence": "Figma 사용 경험",
+    "kind": "도구",
+    "name": "Figma",
+    "preferred": true
+   }
+  ]
+ },
+ "예시-32|6bfeda26ad": {
+  "items": [
+   {
+    "evidence": "영상을 촬영하고 편집합니다",
+    "kind": "업무",
+    "name": "영상 촬영",
+    "preferred": false
+   },
+   {
+    "evidence": "영상을 촬영하고 편집합니다",
+    "kind": "업무",
+    "name": "영상 편집",
+    "preferred": false
+   },
+   {
+    "evidence": "홍보 콘텐츠를 기획합니다",
+    "kind": "업무",
+    "name": "홍보 콘텐츠 기획",
+    "preferred": false
+   },
+   {
+    "evidence": "미디어 또는 광고홍보 전공",
+    "kind": "지식",
+    "name": "미디어",
+    "preferred": false
+   },
+   {
+    "evidence": "미디어 또는 광고홍보 전공",
+    "kind": "지식",
+    "name": "광고홍보",
+    "preferred": false
+   },
+   {
+    "evidence": "편집 프로그램 사용 경험",
+    "kind": "도구",
+    "name": "편집 프로그램",
+    "preferred": true
+   }
+  ]
+ }
+}

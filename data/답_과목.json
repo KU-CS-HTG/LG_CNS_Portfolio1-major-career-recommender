@@ -919,5 +919,4335 @@
     ]
    }
   ]
+ },
+ "가정교육|0|45052733f5": {
+  "skills": []
+ },
+ "가정교육|1|ce4139e8f9": {
+  "skills": [
+   {
+    "skill": "Design",
+    "courses": [
+     "실내디자인"
+    ]
+   },
+   {
+    "skill": "Fashion",
+    "courses": [
+     "의복재료와관리",
+     "글로벌복식문화사"
+    ]
+   },
+   {
+    "skill": "Food Science",
+    "courses": [
+     "생애주기영양학",
+     "식이요법"
+    ]
+   }
+  ]
+ },
+ "가정교육|2|f598088983": {
+  "skills": [
+   {
+    "skill": "Food Science",
+    "courses": [
+     "식품학"
+    ]
+   },
+   {
+    "skill": "Design",
+    "courses": [
+     "의복디자인과구성"
+    ]
+   },
+   {
+    "skill": "Economics",
+    "courses": [
+     "가계경제학",
+     "가정경제학"
+    ]
+   }
+  ]
+ },
+ "가정교육|3|dc1c2a3c10": {
+  "skills": [
+   {
+    "skill": "Design",
+    "courses": [
+     "복식디자인"
+    ]
+   },
+   {
+    "skill": "Food Science",
+    "courses": [
+     "식품가공저장및실습",
+     "식품영양학실험"
+    ]
+   }
+  ]
+ },
+ "가정교육|4|0d7e960f07": {
+  "skills": [
+   {
+    "skill": "Fashion",
+    "courses": [
+     "의복재료학"
+    ]
+   },
+   {
+    "skill": "Food Science",
+    "courses": [
+     "조리과학실습"
+    ]
+   },
+   {
+    "skill": "Real Estate",
+    "courses": [
+     "주거관리"
+    ]
+   },
+   {
+    "skill": "Design",
+    "courses": [
+     "주거및실내디자인"
+    ]
+   }
+  ]
+ },
+ "건축공학|0|dbc54214a6": {
+  "skills": [
+   {
+    "skill": "Construction",
+    "courses": [
+     "건축시공",
+     "건축시공학"
+    ]
+   },
+   {
+    "skill": "Materials Engineering",
+    "courses": [
+     "건축재료"
+    ]
+   },
+   {
+    "skill": "Mechanical Engineering",
+    "courses": [
+     "재료역학"
+    ]
+   }
+  ]
+ },
+ "건축공학|1|f0be7ab188": {
+  "skills": [
+   {
+    "skill": "Construction",
+    "courses": [
+     "건축공학개론",
+     "건축공학설계"
+    ]
+   },
+   {
+    "skill": "Mechanical Engineering",
+    "courses": [
+     "구조역학"
+    ]
+   },
+   {
+    "skill": "Project Management",
+    "courses": [
+     "건설사업관리"
+    ]
+   },
+   {
+    "skill": "Materials Engineering",
+    "courses": [
+     "건축재료학",
+     "건축재료실험"
+    ]
+   }
+  ]
+ },
+ "건축학|0|2785dc0f08": {
+  "skills": [
+   {
+    "skill": "Construction",
+    "courses": [
+     "건축시공"
+    ]
+   }
+  ]
+ },
+ "건축학|1|15b3cac3ea": {
+  "skills": [
+   {
+    "skill": "Construction",
+    "courses": [
+     "단지계획",
+     "도시계획"
+    ]
+   },
+   {
+    "skill": "Materials Engineering",
+    "courses": [
+     "건축재료"
+    ]
+   },
+   {
+    "skill": "Mechanical Engineering",
+    "courses": [
+     "구조역학",
+     "건축구조시스템",
+     "건축구조의이해"
+    ]
+   },
+   {
+    "skill": "AutoCAD",
+    "courses": [
+     "건축CAD"
+    ]
+   }
+  ]
+ },
+ "건축학|2|24675991bd": {
+  "skills": []
+ },
+ "경제금융학|0|600c2a46a4": {
+  "skills": [
+   {
+    "skill": "Economics",
+    "courses": [
+     "미시경제학",
+     "거시경제학",
+     "재정학",
+     "국제경제학",
+     "노동경제학",
+     "화폐금융론",
+     "경제사",
+     "계량경제학",
+     "경제학개론",
+     "국제금융론",
+     "산업조직론",
+     "게임이론"
+    ]
+   },
+   {
+    "skill": "Finance",
+    "courses": [
+     "화폐금융론",
+     "국제금융론"
+    ]
+   },
+   {
+    "skill": "Statistics",
+    "courses": [
+     "계량경제학"
+    ]
+   }
+  ]
+ },
+ "경제금융학|1|e284a52b99": {
+  "skills": [
+   {
+    "skill": "International Trade",
+    "courses": [
+     "국제무역론"
+    ]
+   },
+   {
+    "skill": "Economics",
+    "courses": [
+     "경제금융수학",
+     "경제학사",
+     "국제무역론",
+     "금융기관론",
+     "금융시장론",
+     "정치경제학",
+     "지역경제학",
+     "한국경제론",
+     "한국경제사"
+    ]
+   }
+  ]
+ },
+ "경제학|0|40deaed98c": {
+  "skills": [
+   {
+    "skill": "Economics",
+    "courses": [
+     "노동경제학",
+     "거시경제학",
+     "계량경제학",
+     "미시경제학",
+     "산업조직론",
+     "화폐금융론",
+     "국제금융론",
+     "경제수학",
+     "재정학",
+     "경제발전론",
+     "경제학원론2",
+     "한국경제론"
+    ]
+   },
+   {
+    "skill": "Statistics",
+    "courses": [
+     "계량경제학"
+    ]
+   }
+  ]
+ },
+ "경제학|1|df12764cdb": {
+  "skills": [
+   {
+    "skill": "Statistics",
+    "courses": [
+     "경제통계학"
+    ]
+   },
+   {
+    "skill": "Economics",
+    "courses": [
+     "국제무역론",
+     "경제통계학",
+     "경제사",
+     "게임이론",
+     "법경제학",
+     "공공경제학",
+     "금융경제학",
+     "수리경제학",
+     "환경경제학",
+     "국제경제학",
+     "조세론",
+     "행동경제학"
+    ]
+   },
+   {
+    "skill": "International Trade",
+    "courses": [
+     "국제무역론"
+    ]
+   },
+   {
+    "skill": "Finance",
+    "courses": [
+     "금융경제학"
+    ]
+   }
+  ]
+ },
+ "경제학|2|b2260bebe5": {
+  "skills": [
+   {
+    "skill": "Economics",
+    "courses": [
+     "한국경제사",
+     "경제성장론",
+     "재무경제학",
+     "경제학사",
+     "경제학특강",
+     "경제원론1",
+     "후생경제학"
+    ]
+   }
+  ]
+ },
+ "경찰행정학|0|65e3669e26": {
+  "skills": [
+   {
+    "skill": "Law",
+    "courses": [
+     "형법총론",
+     "형사소송법",
+     "헌법",
+     "형법각론",
+     "경찰행정법"
+    ]
+   }
+  ]
+ },
+ "경찰행정학|1|ddeb026212": {
+  "skills": []
+ },
+ "경찰행정학|2|b8bcee16e0": {
+  "skills": []
+ },
+ "공연예술학|0|13b9469d51": {
+  "skills": []
+ },
+ "공연예술학|1|acde0441b8": {
+  "skills": []
+ },
+ "관광경영학|0|938f48b2bc": {
+  "skills": [
+   {
+    "skill": "Hospitality",
+    "courses": [
+     "호텔경영론"
+    ]
+   },
+   {
+    "skill": "Law",
+    "courses": [
+     "관광법규"
+    ]
+   },
+   {
+    "skill": "Marketing",
+    "courses": [
+     "관광마케팅"
+    ]
+   }
+  ]
+ },
+ "관광경영학|1|a8029289da": {
+  "skills": [
+   {
+    "skill": "Management",
+    "courses": [
+     "경영학원론"
+    ]
+   },
+   {
+    "skill": "Marketing",
+    "courses": [
+     "호텔관광마케팅"
+    ]
+   },
+   {
+    "skill": "Human Resources",
+    "courses": [
+     "호텔관광인적자원관리"
+    ]
+   }
+  ]
+ },
+ "관현악학|0|92c91f3036": {
+  "skills": []
+ },
+ "관현악학|1|2ec798ffdb": {
+  "skills": []
+ },
+ "광고홍보학|0|66cfd5f090": {
+  "skills": [
+   {
+    "skill": "Marketing",
+    "courses": [
+     "마케팅개론"
+    ]
+   }
+  ]
+ },
+ "교육학|0|7a8eccc5f7": {
+  "skills": []
+ },
+ "교육학|1|8aa9a7eda4": {
+  "skills": []
+ },
+ "교육학|2|40d78588d5": {
+  "skills": []
+ },
+ "국어교육|0|264edb1fcd": {
+  "skills": []
+ },
+ "국어교육|1|92221a0238": {
+  "skills": []
+ },
+ "국어교육|2|109c727376": {
+  "skills": []
+ },
+ "국제통상학|0|647f4a5512": {
+  "skills": [
+   {
+    "skill": "Economics",
+    "courses": [
+     "국제금융론",
+     "국제무역론",
+     "미시경제학",
+     "거시경제학",
+     "경제통합론"
+    ]
+   },
+   {
+    "skill": "International Trade",
+    "courses": [
+     "국제무역론",
+     "무역계약론",
+     "국제운송론"
+    ]
+   },
+   {
+    "skill": "Marketing",
+    "courses": [
+     "국제마케팅"
+    ]
+   },
+   {
+    "skill": "Business Strategy",
+    "courses": [
+     "국제경영전략"
+    ]
+   },
+   {
+    "skill": "Law",
+    "courses": [
+     "국제통상법"
+    ]
+   }
+  ]
+ },
+ "국제통상학|1|17248e9252": {
+  "skills": [
+   {
+    "skill": "International Trade",
+    "courses": [
+     "무역결제론",
+     "무역실무",
+     "해외시장조사론",
+     "국제물류론",
+     "국제통상원론",
+     "국제통상학개론"
+    ]
+   },
+   {
+    "skill": "Economics",
+    "courses": [
+     "중국경제론"
+    ]
+   }
+  ]
+ },
+ "국제학|0|150a68ec4b": {
+  "skills": [
+   {
+    "skill": "Law",
+    "courses": [
+     "국제법"
+    ]
+   },
+   {
+    "skill": "Management",
+    "courses": [
+     "조직행동론"
+    ]
+   },
+   {
+    "skill": "Machine Learning",
+    "courses": [
+     "인공지능"
+    ]
+   },
+   {
+    "skill": "Economics",
+    "courses": [
+     "경제학개론",
+     "International Political Economy",
+     "Introduction to Economics",
+     "국제정치경제"
+    ]
+   },
+   {
+    "skill": "International Trade",
+    "courses": [
+     "무역학원론"
+    ]
+   },
+   {
+    "skill": "Programming",
+    "courses": [
+     "웹 프로그래밍2"
+    ]
+   }
+  ]
+ },
+ "군사학|0|670e244792": {
+  "skills": []
+ },
+ "군사학|1|b86e713d06": {
+  "skills": []
+ },
+ "군사학|2|4f6f7ededa": {
+  "skills": []
+ },
+ "글로벌비즈니스학|0|2adcb0b075": {
+  "skills": [
+   {
+    "skill": "Marketing",
+    "courses": [
+     "글로벌마케팅",
+     "국제마케팅",
+     "마케팅원론"
+    ]
+   },
+   {
+    "skill": "Management",
+    "courses": [
+     "경영학원론"
+    ]
+   },
+   {
+    "skill": "International Trade",
+    "courses": [
+     "무역실무",
+     "무역영어2",
+     "무역결제론"
+    ]
+   },
+   {
+    "skill": "Business Strategy",
+    "courses": [
+     "경영전략",
+     "국제경영전략",
+     "글로벌경영전략"
+    ]
+   },
+   {
+    "skill": "Supply Chain Management",
+    "courses": [
+     "국제물류론"
+    ]
+   }
+  ]
+ },
+ "글로벌비즈니스학|1|9cfb634ef7": {
+  "skills": [
+   {
+    "skill": "Human Resources",
+    "courses": [
+     "인적자원관리"
+    ]
+   }
+  ]
+ },
+ "글로벌한국학|0|b38797db48": {
+  "skills": []
+ },
+ "글로벌한국학|1|40da1c08aa": {
+  "skills": []
+ },
+ "글로벌한국학|2|7d1fe56e0f": {
+  "skills": []
+ },
+ "데이터사이언스학|0|78443dc25d": {
+  "skills": [
+   {
+    "skill": "Database",
+    "courses": [
+     "데이터베이스"
+    ]
+   },
+   {
+    "skill": "Data Structure",
+    "courses": [
+     "자료구조"
+    ]
+   },
+   {
+    "skill": "Programming",
+    "courses": [
+     "객체지향프로그래밍"
+    ]
+   },
+   {
+    "skill": "Statistics",
+    "courses": [
+     "회귀분석"
+    ]
+   },
+   {
+    "skill": "Machine Learning",
+    "courses": [
+     "기계학습",
+     "머신러닝"
+    ]
+   },
+   {
+    "skill": "Deep Learning",
+    "courses": [
+     "딥러닝"
+    ]
+   },
+   {
+    "skill": "Algorithm",
+    "courses": [
+     "알고리즘"
+    ]
+   }
+  ]
+ },
+ "데이터사이언스학|1|979f03723c": {
+  "skills": [
+   {
+    "skill": "Operating Systems",
+    "courses": [
+     "운영체제"
+    ]
+   },
+   {
+    "skill": "Software Engineering",
+    "courses": [
+     "소프트웨어공학"
+    ]
+   },
+   {
+    "skill": "Statistics",
+    "courses": [
+     "시계열분석"
+    ]
+   },
+   {
+    "skill": "Python",
+    "courses": [
+     "파이썬프로그래밍"
+    ]
+   }
+  ]
+ },
+ "도시공학|0|f86e416910": {
+  "skills": [
+   {
+    "skill": "Data Analysis",
+    "courses": [
+     "도시계량분석",
+     "도시빅데이터분석"
+    ]
+   }
+  ]
+ },
+ "도시공학|1|3457ea66a9": {
+  "skills": [
+   {
+    "skill": "Economics",
+    "courses": [
+     "도시경제학"
+    ]
+   },
+   {
+    "skill": "Construction",
+    "courses": [
+     "도시설계론"
+    ]
+   }
+  ]
+ },
+ "독어독문학|0|3e07462308": {
+  "skills": []
+ },
+ "독어독문학|1|c2bbcedc29": {
+  "skills": []
+ },
+ "디자인학|0|47bca97587": {
+  "skills": [
+   {
+    "skill": "Design",
+    "courses": [
+     "타이포그래피",
+     "디자인리서치",
+     "편집디자인",
+     "디자인사",
+     "일러스트레이션",
+     "그래픽디자인",
+     "영상디자인",
+     "패키지디자인",
+     "기초디자인",
+     "광고디자인",
+     "디자인론",
+     "모션그래픽스"
+    ]
+   },
+   {
+    "skill": "Graphic Design",
+    "courses": [
+     "타이포그래피",
+     "편집디자인",
+     "그래픽디자인",
+     "패키지디자인",
+     "광고디자인"
+    ]
+   },
+   {
+    "skill": "Media Content",
+    "courses": [
+     "영상디자인",
+     "모션그래픽스"
+    ]
+   }
+  ]
+ },
+ "디자인학|1|f315701f00": {
+  "skills": [
+   {
+    "skill": "Design",
+    "courses": [
+     "시각디자인",
+     "캐릭터디자인",
+     "커뮤니케이션디자인",
+     "서비스디자인",
+     "아이덴티티디자인"
+    ]
+   },
+   {
+    "skill": "Graphic Design",
+    "courses": [
+     "시각디자인",
+     "컴퓨터그래픽스"
+    ]
+   }
+  ]
+ },
+ "만화애니메이션학|0|a07759ff33": {
+  "skills": [
+   {
+    "skill": "Design",
+    "courses": [
+     "캐릭터디자인"
+    ]
+   },
+   {
+    "skill": "Media Content",
+    "courses": [
+     "웹툰창작I",
+     "모션그래픽"
+    ]
+   }
+  ]
+ },
+ "메카트로닉스공학|0|9068df68bb": {
+  "skills": [
+   {
+    "skill": "Mechanical Design",
+    "courses": [
+     "기계요소설계"
+    ]
+   },
+   {
+    "skill": "Electrical Engineering",
+    "courses": [
+     "전자회로"
+    ]
+   },
+   {
+    "skill": "Mechanical Engineering",
+    "courses": [
+     "정역학",
+     "고체역학",
+     "기구학",
+     "동역학"
+    ]
+   },
+   {
+    "skill": "Control Engineering",
+    "courses": [
+     "제어공학"
+    ]
+   },
+   {
+    "skill": "AutoCAD",
+    "courses": [
+     "CAD/CAM"
+    ]
+   },
+   {
+    "skill": "Robotics",
+    "courses": [
+     "로봇공학"
+    ]
+   }
+  ]
+ },
+ "메카트로닉스공학|1|fa141895f3": {
+  "skills": [
+   {
+    "skill": "Mechanical Engineering",
+    "courses": [
+     "재료역학",
+     "기계공작법",
+     "열역학",
+     "유체역학",
+     "진동공학"
+    ]
+   },
+   {
+    "skill": "Electrical Engineering",
+    "courses": [
+     "디지털회로설계",
+     "전기기기",
+     "전자기학",
+     "전자회로실험",
+     "회로이론"
+    ]
+   },
+   {
+    "skill": "Programming",
+    "courses": [
+     "컴퓨터프로그래밍"
+    ]
+   }
+  ]
+ },
+ "메카트로닉스공학|2|e1a56def4f": {
+  "skills": [
+   {
+    "skill": "Control Engineering",
+    "courses": [
+     "AI로봇제어",
+     "PLC제어",
+     "디지털제어"
+    ]
+   },
+   {
+    "skill": "CAD",
+    "courses": [
+     "CAD및실습"
+    ]
+   },
+   {
+    "skill": "Mechanical Engineering",
+    "courses": [
+     "기계공학실험"
+    ]
+   },
+   {
+    "skill": "Signal Processing",
+    "courses": [
+     "디지털 신호와 시스템"
+    ]
+   },
+   {
+    "skill": "Electrical Engineering",
+    "courses": [
+     "디지털회로",
+     "디지털회로실험"
+    ]
+   },
+   {
+    "skill": "Robotics",
+    "courses": [
+     "AI로봇제어",
+     "로봇프로그래밍"
+    ]
+   },
+   {
+    "skill": "Programming",
+    "courses": [
+     "로봇프로그래밍"
+    ]
+   },
+   {
+    "skill": "Machine Learning",
+    "courses": [
+     "머신러닝"
+    ]
+   },
+   {
+    "skill": "Semiconductor",
+    "courses": [
+     "반도체공정개론"
+    ]
+   }
+  ]
+ },
+ "메카트로닉스공학|3|a5fae24c93": {
+  "skills": [
+   {
+    "skill": "Programming",
+    "courses": [
+     "비주얼프로그래밍"
+    ]
+   },
+   {
+    "skill": "Numerical Analysis",
+    "courses": [
+     "수치해석"
+    ]
+   },
+   {
+    "skill": "Signal Processing",
+    "courses": [
+     "신호및시스템"
+    ]
+   },
+   {
+    "skill": "Control Engineering",
+    "courses": [
+     "자동제어"
+    ]
+   },
+   {
+    "skill": "Electrical Engineering",
+    "courses": [
+     "전자회로설계",
+     "전자회로응용 및 실험"
+    ]
+   },
+   {
+    "skill": "Manufacturing",
+    "courses": [
+     "제조공학"
+    ]
+   },
+   {
+    "skill": "Robotics",
+    "courses": [
+     "지능로봇공학"
+    ]
+   }
+  ]
+ },
+ "메카트로닉스공학|4|de849efe13": {
+  "skills": [
+   {
+    "skill": "Computer Architecture",
+    "courses": [
+     "컴퓨터구조"
+    ]
+   },
+   {
+    "skill": "Computer Vision",
+    "courses": [
+     "컴퓨터비전"
+    ]
+   },
+   {
+    "skill": "Programming",
+    "courses": [
+     "프로그래밍언어"
+    ]
+   }
+  ]
+ },
+ "무역학|0|cb5175d762": {
+  "skills": [
+   {
+    "skill": "International Trade",
+    "courses": [
+     "국제무역론",
+     "무역학원론",
+     "무역결제론",
+     "국제운송론",
+     "무역보험론",
+     "무역실무",
+     "무역계약론"
+    ]
+   },
+   {
+    "skill": "Business Strategy",
+    "courses": [
+     "글로벌경영전략"
+    ]
+   },
+   {
+    "skill": "Finance",
+    "courses": [
+     "외환론",
+     "국제금융론"
+    ]
+   },
+   {
+    "skill": "Economics",
+    "courses": [
+     "경제학원론"
+    ]
+   }
+  ]
+ },
+ "무역학|1|be16364f77": {
+  "skills": [
+   {
+    "skill": "International Trade",
+    "courses": [
+     "국제통상론",
+     "무역정책론",
+     "한국무역론",
+     "전자무역론",
+     "관세론"
+    ]
+   },
+   {
+    "skill": "Economics",
+    "courses": [
+     "거시경제학",
+     "미시경제학"
+    ]
+   },
+   {
+    "skill": "Management",
+    "courses": [
+     "국제경영학",
+     "경영학원론",
+     "국제경영론"
+    ]
+   },
+   {
+    "skill": "Marketing",
+    "courses": [
+     "국제마케팅"
+    ]
+   },
+   {
+    "skill": "Supply Chain Management",
+    "courses": [
+     "국제물류론"
+    ]
+   }
+  ]
+ },
+ "무역학|2|39a27a1590": {
+  "skills": [
+   {
+    "skill": "International Trade",
+    "courses": [
+     "국제무역환경론"
+    ]
+   },
+   {
+    "skill": "Supply Chain Management",
+    "courses": [
+     "국제물류관리론"
+    ]
+   },
+   {
+    "skill": "Marketing",
+    "courses": [
+     "글로벌마케팅"
+    ]
+   },
+   {
+    "skill": "Accounting",
+    "courses": [
+     "회계원리"
+    ]
+   }
+  ]
+ },
+ "무용학|0|5c721ec3e6": {
+  "skills": []
+ },
+ "무용학|1|bde8effdf6": {
+  "skills": []
+ },
+ "무용학|2|6070b4915b": {
+  "skills": []
+ },
+ "문예창작학|0|1211147937": {
+  "skills": []
+ },
+ "문헌정보학|0|43ac874c16": {
+  "skills": [
+   {
+    "skill": "Database",
+    "courses": [
+     "메타데이터"
+    ]
+   }
+  ]
+ },
+ "문헌정보학|1|680aac9831": {
+  "skills": [
+   {
+    "skill": "Data Analysis",
+    "courses": [
+     "데이터사이언스",
+     "데이터시각화"
+    ]
+   }
+  ]
+ },
+ "문화콘텐츠학|0|3feb6ebd96": {
+  "skills": [
+   {
+    "skill": "Marketing",
+    "courses": [
+     "문화콘텐츠마케팅"
+    ]
+   },
+   {
+    "skill": "Media Content",
+    "courses": [
+     "문화콘텐츠마케팅",
+     "문화콘텐츠의 이해",
+     "문화콘텐츠학입문",
+     "게임기획스튜디오",
+     "디지털미디어의이해",
+     "디지털스토리텔링",
+     "문화콘텐츠 기획론I",
+     "문화콘텐츠 비즈니스",
+     "문화콘텐츠스토리텔링(1)",
+     "문화콘텐츠 프로젝트I"
+    ]
+   },
+   {
+    "skill": "Project Management",
+    "courses": [
+     "문화콘텐츠 프로젝트I"
+    ]
+   },
+   {
+    "skill": "Law",
+    "courses": [
+     "문화콘텐츠저작권"
+    ]
+   }
+  ]
+ },
+ "문화콘텐츠학|1|a620b8c6d3": {
+  "skills": [
+   {
+    "skill": "Media Content",
+    "courses": [
+     "영상콘텐츠개론",
+     "영상콘텐츠제작",
+     "지역문화콘텐츠 개발"
+    ]
+   }
+  ]
+ },
+ "물리교육|0|75693b6a3d": {
+  "skills": [
+   {
+    "skill": "Statistics",
+    "courses": [
+     "열및통계물리"
+    ]
+   }
+  ]
+ },
+ "물리교육|1|b54ae4fa2d": {
+  "skills": [
+   {
+    "skill": "Optics",
+    "courses": [
+     "파동 및 광학1"
+    ]
+   },
+   {
+    "skill": "Programming",
+    "courses": [
+     "전산물리"
+    ]
+   }
+  ]
+ },
+ "물리치료학|0|db03e24f10": {
+  "skills": []
+ },
+ "물리치료학|1|1822ec8caa": {
+  "skills": []
+ },
+ "물리치료학|2|f1a76a6eca": {
+  "skills": [
+   {
+    "skill": "Statistics",
+    "courses": [
+     "보건통계학"
+    ]
+   }
+  ]
+ },
+ "물리치료학|3|cd503e4b45": {
+  "skills": []
+ },
+ "미디어커뮤니케이션학|0|7c652895b4": {
+  "skills": []
+ },
+ "미디어커뮤니케이션학|1|deec28932f": {
+  "skills": []
+ },
+ "미술학|0|d7355d89e5": {
+  "skills": []
+ },
+ "미술학|1|627391453b": {
+  "skills": []
+ },
+ "반도체공학|0|17087331bb": {
+  "skills": [
+   {
+    "skill": "Semiconductor",
+    "courses": [
+     "반도체공학",
+     "반도체공정",
+     "물리전자"
+    ]
+   },
+   {
+    "skill": "Electrical Engineering",
+    "courses": [
+     "전자회로I",
+     "전자기학",
+     "회로이론",
+     "전자회로실험",
+     "마이크로프로세서",
+     "디지털논리회로"
+    ]
+   },
+   {
+    "skill": "Computer Architecture",
+    "courses": [
+     "컴퓨터구조"
+    ]
+   },
+   {
+    "skill": "Display",
+    "courses": [
+     "디스플레이공학"
+    ]
+   }
+  ]
+ },
+ "반도체공학|1|caa5fa3cc6": {
+  "skills": [
+   {
+    "skill": "Semiconductor",
+    "courses": [
+     "반도체공정실습",
+     "반도체소자"
+    ]
+   },
+   {
+    "skill": "Signal Processing",
+    "courses": [
+     "디지털신호처리"
+    ]
+   },
+   {
+    "skill": "Electrical Engineering",
+    "courses": [
+     "신호및시스템",
+     "기초회로실험"
+    ]
+   },
+   {
+    "skill": "Machine Learning",
+    "courses": [
+     "인공지능개론"
+    ]
+   }
+  ]
+ },
+ "반려동물산업학|0|37e653f265": {
+  "skills": []
+ },
+ "반려동물산업학|1|8cc74e01dc": {
+  "skills": []
+ },
+ "반려동물산업학|2|9da7938d3b": {
+  "skills": [
+   {
+    "skill": "Life Science",
+    "courses": [
+     "반려동물생식세포응용실습",
+     "반려동물유전학",
+     "반려동물육종학및실습",
+     "반려동물인공수정학및실습"
+    ]
+   },
+   {
+    "skill": "Food Science",
+    "courses": [
+     "동물사료영양학",
+     "반려동물사료학및실습"
+    ]
+   }
+  ]
+ },
+ "반려동물산업학|3|3179d5f372": {
+  "skills": [
+   {
+    "skill": "Life Science",
+    "courses": [
+     "일반생물학"
+    ]
+   },
+   {
+    "skill": "Food Science",
+    "courses": [
+     "반려동물펫푸드및실험"
+    ]
+   },
+   {
+    "skill": "Management",
+    "courses": [
+     "반려동물창업실무",
+     "창업발상과기술사업화"
+    ]
+   }
+  ]
+ },
+ "방사선학|0|a67e15f839": {
+  "skills": [
+   {
+    "skill": "Electrical Engineering",
+    "courses": [
+     "전기전자공학"
+    ]
+   }
+  ]
+ },
+ "방사선학|1|c087ccceff": {
+  "skills": []
+ },
+ "방사선학|2|fc0b7a21c9": {
+  "skills": [
+   {
+    "skill": "Chemical Engineering",
+    "courses": [
+     "방사화학"
+    ]
+   }
+  ]
+ },
+ "법학|0|15e8b2f41f": {
+  "skills": [
+   {
+    "skill": "Law",
+    "courses": [
+     "형법총론",
+     "형사소송법",
+     "행정법총론",
+     "물권법",
+     "민사소송법",
+     "민법총칙",
+     "형법각론",
+     "회사법",
+     "노동법",
+     "헌법1",
+     "경제법",
+     "법철학"
+    ]
+   }
+  ]
+ },
+ "법학|1|aa768024d9": {
+  "skills": [
+   {
+    "skill": "Law",
+    "courses": [
+     "행정법각론",
+     "국제법",
+     "상법총론",
+     "형사정책",
+     "채권법총론",
+     "친족상속법",
+     "채권법각론",
+     "행정구제법",
+     "국제거래법",
+     "민사집행법",
+     "법학개론",
+     "지적재산권법"
+    ]
+   }
+  ]
+ },
+ "법학|2|cf0bda90f7": {
+  "skills": [
+   {
+    "skill": "Law",
+    "courses": [
+     "채권총론",
+     "보험해상법",
+     "사회보장법",
+     "가족법",
+     "환경법",
+     "채권각론",
+     "헌법소송법",
+     "어음수표법",
+     "영미법",
+     "기본권론",
+     "세법",
+     "국제통상법"
+    ]
+   }
+  ]
+ },
+ "법학|3|ac84d1fc8f": {
+  "skills": []
+ },
+ "보건행정학|0|8d7cb0bd0f": {
+  "skills": [
+   {
+    "skill": "Statistics",
+    "courses": [
+     "보건통계학"
+    ]
+   },
+   {
+    "skill": "Quality Management",
+    "courses": [
+     "의료의질관리"
+    ]
+   }
+  ]
+ },
+ "보건행정학|1|b71fe2fdd4": {
+  "skills": [
+   {
+    "skill": "Law",
+    "courses": [
+     "보건의료법규"
+    ]
+   },
+   {
+    "skill": "Security",
+    "courses": [
+     "건강정보보호"
+    ]
+   },
+   {
+    "skill": "Management",
+    "courses": [
+     "보건의료조직관리"
+    ]
+   },
+   {
+    "skill": "Economics",
+    "courses": [
+     "보건경제학"
+    ]
+   },
+   {
+    "skill": "Data Analysis",
+    "courses": [
+     "의무기록정보분석실무"
+    ]
+   },
+   {
+    "skill": "Database",
+    "courses": [
+     "보건의료데이터관리"
+    ]
+   }
+  ]
+ },
+ "보건행정학|2|29065961ad": {
+  "skills": [
+   {
+    "skill": "Management",
+    "courses": [
+     "병원경영학",
+     "병원관리학"
+    ]
+   },
+   {
+    "skill": "Finance",
+    "courses": [
+     "병원재무관리"
+    ]
+   }
+  ]
+ },
+ "보건행정학|3|68c30415f5": {
+  "skills": [
+   {
+    "skill": "Law",
+    "courses": [
+     "의료관계법규"
+    ]
+   },
+   {
+    "skill": "Marketing",
+    "courses": [
+     "의료서비스마케팅"
+    ]
+   }
+  ]
+ },
+ "부동산학|0|9f5e2703fb": {
+  "skills": [
+   {
+    "skill": "Real Estate",
+    "courses": [
+     "부동산공법",
+     "부동산개발론",
+     "부동산사법",
+     "부동산조세론",
+     "부동산투자론",
+     "부동산학원론",
+     "부동산마케팅론",
+     "부동산금융론",
+     "부동산정책론",
+     "부동산중개론",
+     "부동산컨설팅"
+    ]
+   },
+   {
+    "skill": "Law",
+    "courses": [
+     "부동산공법",
+     "부동산사법"
+    ]
+   },
+   {
+    "skill": "Marketing",
+    "courses": [
+     "부동산마케팅론"
+    ]
+   },
+   {
+    "skill": "Finance",
+    "courses": [
+     "부동산금융론"
+    ]
+   },
+   {
+    "skill": "Economics",
+    "courses": [
+     "경제학원론"
+    ]
+   }
+  ]
+ },
+ "부동산학|1|103cb12b8e": {
+  "skills": [
+   {
+    "skill": "Real Estate",
+    "courses": [
+     "부동산감정평가론",
+     "부동산경제론",
+     "부동산공시론",
+     "부동산시장분석론",
+     "부동산경매실무",
+     "부동산 경제학",
+     "부동산공시법",
+     "부동산입지론"
+    ]
+   },
+   {
+    "skill": "Economics",
+    "courses": [
+     "부동산경제론",
+     "부동산 경제학"
+    ]
+   },
+   {
+    "skill": "Management",
+    "courses": [
+     "경영학원론"
+    ]
+   },
+   {
+    "skill": "Law",
+    "courses": [
+     "민법총칙",
+     "부동산공시법"
+    ]
+   }
+  ]
+ },
+ "부동산학|2|028dbb2244": {
+  "skills": [
+   {
+    "skill": "Real Estate",
+    "courses": [
+     "부동산자산관리",
+     "부동산자산관리론"
+    ]
+   }
+  ]
+ },
+ "불어불문학|0|249749ef3e": {
+  "skills": []
+ },
+ "불어불문학|1|9727f417e5": {
+  "skills": []
+ },
+ "사학|0|763a441309": {
+  "skills": []
+ },
+ "사학|1|56511ba5d1": {
+  "skills": []
+ },
+ "사회학|0|de9da8f81c": {
+  "skills": []
+ },
+ "사회학|1|3b37599b7c": {
+  "skills": [
+   {
+    "skill": "Statistics",
+    "courses": [
+     "사회통계",
+     "사회통계학"
+    ]
+   }
+  ]
+ },
+ "사회학|2|1267db972d": {
+  "skills": []
+ },
+ "산업디자인학|0|692e9518ea": {
+  "skills": [
+   {
+    "skill": "Design",
+    "courses": [
+     "기초제품디자인",
+     "공공디자인",
+     "제품디자인1",
+     "제품디자인스튜디오",
+     "디자인스케치",
+     "색채디자인"
+    ]
+   },
+   {
+    "skill": "UI/UX Design",
+    "courses": [
+     "UX디자인",
+     "사용자경험디자인"
+    ]
+   }
+  ]
+ },
+ "산업디자인학|1|962b31a2d9": {
+  "skills": [
+   {
+    "skill": "Design",
+    "courses": [
+     "인터페이스디자인1",
+     "입체디자인",
+     "제품시스템디자인",
+     "제품인터렉션디자인"
+    ]
+   },
+   {
+    "skill": "UI/UX Design",
+    "courses": [
+     "인터페이스디자인1",
+     "제품인터렉션디자인"
+    ]
+   }
+  ]
+ },
+ "상담심리학|0|3bbfc6eb8b": {
+  "skills": []
+ },
+ "상담심리학|1|b634ca065b": {
+  "skills": [
+   {
+    "skill": "Statistics",
+    "courses": [
+     "심리통계"
+    ]
+   }
+  ]
+ },
+ "상담심리학|2|56402eb043": {
+  "skills": []
+ },
+ "생명공학|0|4340f52d37": {
+  "skills": [
+   {
+    "skill": "Life Science",
+    "courses": [
+     "생화학",
+     "분자생물학",
+     "세포생물학",
+     "면역학",
+     "생명공학개론",
+     "미생물학",
+     "유전학",
+     "유전공학",
+     "산업미생물학",
+     "생물정보학",
+     "인체생리학"
+    ]
+   },
+   {
+    "skill": "Chemical Engineering",
+    "courses": [
+     "유기화학"
+    ]
+   }
+  ]
+ },
+ "생명공학|1|f3ad09353c": {
+  "skills": [
+   {
+    "skill": "Life Science",
+    "courses": [
+     "단백질공학",
+     "바이러스학",
+     "생리학",
+     "생명공학실험",
+     "식물생리학",
+     "효소학",
+     "분자생명공학",
+     "응용미생물학",
+     "일반미생물학",
+     "일반생물학1"
+    ]
+   },
+   {
+    "skill": "Chemical Engineering",
+    "courses": [
+     "생물공정공학"
+    ]
+   }
+  ]
+ },
+ "생명공학|2|d21b59b0af": {
+  "skills": [
+   {
+    "skill": "Life Science",
+    "courses": [
+     "줄기세포공학",
+     "합성생물학"
+    ]
+   },
+   {
+    "skill": "Chemical Engineering",
+    "courses": [
+     "천연물화학"
+    ]
+   }
+  ]
+ },
+ "생명과학|0|cc55f6e5bd": {
+  "skills": [
+   {
+    "skill": "Life Science",
+    "courses": [
+     "분자생물학",
+     "면역학",
+     "세포생물학",
+     "유전학",
+     "미생물학",
+     "생태학",
+     "생화학",
+     "식물생리학",
+     "동물생리학",
+     "신경생물학",
+     "바이러스학"
+    ]
+   }
+  ]
+ },
+ "생명과학|1|4b15e91a67": {
+  "skills": [
+   {
+    "skill": "Life Science",
+    "courses": [
+     "발생생물학",
+     "발생학",
+     "식물형태학",
+     "식물분류학및실험",
+     "암생물학",
+     "유전공학",
+     "진화생물학",
+     "환경생물학",
+     "유전체학",
+     "진화학"
+    ]
+   },
+   {
+    "skill": "Statistics",
+    "courses": [
+     "생물통계학"
+    ]
+   }
+  ]
+ },
+ "생명과학|2|8340042649": {
+  "skills": [
+   {
+    "skill": "Life Science",
+    "courses": [
+     "동물분류학",
+     "보전생물학",
+     "생리학",
+     "생명과학실험1"
+    ]
+   }
+  ]
+ },
+ "생물교육|0|0b3c63f1c4": {
+  "skills": [
+   {
+    "skill": "Life Science",
+    "courses": [
+     "동물생리학",
+     "식물생리학",
+     "유전학",
+     "분자생물학",
+     "생태학",
+     "미생물학",
+     "면역학",
+     "세포생물학",
+     "동물분류학",
+     "생물화학",
+     "생화학"
+    ]
+   }
+  ]
+ },
+ "생물교육|1|1eac6e682b": {
+  "skills": [
+   {
+    "skill": "Life Science",
+    "courses": [
+     "식물분류학",
+     "식물형태학",
+     "일반생물학 및 실험2",
+     "발생학",
+     "세포학",
+     "환경생물학",
+     "동물발생학",
+     "진화생물학",
+     "곤충학",
+     "동물생리학실험"
+    ]
+   },
+   {
+    "skill": "Statistics",
+    "courses": [
+     "생물통계학"
+    ]
+   }
+  ]
+ },
+ "생물교육|2|76861fe743": {
+  "skills": []
+ },
+ "서양화|0|933a7bf734": {
+  "skills": []
+ },
+ "서양화|1|7cb7766f78": {
+  "skills": []
+ },
+ "소방방재학|0|9a6d0ae525": {
+  "skills": []
+ },
+ "소방방재학|1|57c50f9398": {
+  "skills": [
+   {
+    "skill": "Electrical Engineering",
+    "courses": [
+     "소방전기공학"
+    ]
+   },
+   {
+    "skill": "Chemical Engineering",
+    "courses": [
+     "소방화학",
+     "소화약제학"
+    ]
+   },
+   {
+    "skill": "Occupational Safety",
+    "courses": [
+     "안전관리론"
+    ]
+   },
+   {
+    "skill": "Construction",
+    "courses": [
+     "건축소방학"
+    ]
+   },
+   {
+    "skill": "Numerical Analysis",
+    "courses": [
+     "공업수학"
+    ]
+   },
+   {
+    "skill": "Law",
+    "courses": [
+     "소방법규 II",
+     "소방법규해설1"
+    ]
+   }
+  ]
+ },
+ "소방방재학|2|6d051260d4": {
+  "skills": [
+   {
+    "skill": "Electrical Engineering",
+    "courses": [
+     "소방전기설비공학"
+    ]
+   },
+   {
+    "skill": "Chemical Engineering",
+    "courses": [
+     "연소공학"
+    ]
+   },
+   {
+    "skill": "Mechanical Design",
+    "courses": [
+     "피난및내화설계"
+    ]
+   }
+  ]
+ },
+ "소프트웨어학|0|c94c8af8ae": {
+  "skills": [
+   {
+    "skill": "Operating Systems",
+    "courses": [
+     "운영체제"
+    ]
+   },
+   {
+    "skill": "Machine Learning",
+    "courses": [
+     "인공지능"
+    ]
+   },
+   {
+    "skill": "Computer Architecture",
+    "courses": [
+     "컴퓨터구조"
+    ]
+   },
+   {
+    "skill": "Software Engineering",
+    "courses": [
+     "소프트웨어공학"
+    ]
+   },
+   {
+    "skill": "Data Structure",
+    "courses": [
+     "자료구조"
+    ]
+   },
+   {
+    "skill": "Algorithm",
+    "courses": [
+     "알고리즘"
+    ]
+   },
+   {
+    "skill": "Programming",
+    "courses": [
+     "웹프로그래밍",
+     "모바일프로그래밍"
+    ]
+   },
+   {
+    "skill": "Database",
+    "courses": [
+     "데이터베이스"
+    ]
+   },
+   {
+    "skill": "Network",
+    "courses": [
+     "컴퓨터네트워크"
+    ]
+   },
+   {
+    "skill": "Computer Vision",
+    "courses": [
+     "컴퓨터비전"
+    ]
+   }
+  ]
+ },
+ "소프트웨어학|1|7fbaa60cc5": {
+  "skills": [
+   {
+    "skill": "Cloud",
+    "courses": [
+     "클라우드컴퓨팅"
+    ]
+   },
+   {
+    "skill": "Programming",
+    "courses": [
+     "객체지향프로그래밍",
+     "자바프로그래밍",
+     "시스템프로그래밍"
+    ]
+   },
+   {
+    "skill": "Java",
+    "courses": [
+     "자바프로그래밍"
+    ]
+   },
+   {
+    "skill": "Computer Architecture",
+    "courses": [
+     "임베디드시스템"
+    ]
+   },
+   {
+    "skill": "Network",
+    "courses": [
+     "데이터통신"
+    ]
+   },
+   {
+    "skill": "Machine Learning",
+    "courses": [
+     "머신러닝"
+    ]
+   },
+   {
+    "skill": "Numerical Analysis",
+    "courses": [
+     "수치해석"
+    ]
+   },
+   {
+    "skill": "Software Engineering",
+    "courses": [
+     "소프트웨어개론"
+    ]
+   }
+  ]
+ },
+ "소프트웨어학|2|f2e7168ce6": {
+  "skills": []
+ },
+ "수산생명의학|0|57e2ad0df1": {
+  "skills": [
+   {
+    "skill": "Life Science",
+    "courses": [
+     "분자생물학및실험",
+     "생화학",
+     "바이러스학및실험",
+     "수산동물생리학및실험",
+     "면역학",
+     "무척추동물질병학",
+     "세포생물학"
+    ]
+   },
+   {
+    "skill": "Pharmaceutical Science",
+    "courses": [
+     "수산약리학"
+    ]
+   },
+   {
+    "skill": "Law",
+    "courses": [
+     "수산법규"
+    ]
+   }
+  ]
+ },
+ "수산생명의학|1|1f4f2cd6ec": {
+  "skills": [
+   {
+    "skill": "Life Science",
+    "courses": [
+     "수계독성학",
+     "수산동물병리학",
+     "어류면역학",
+     "어병세균학및실험",
+     "해조류질병학",
+     "기생충학및실험",
+     "세균학",
+     "수산동물학및실습",
+     "수산생물양식학",
+     "수산식품위생학",
+     "약리학",
+     "어병진단학"
+    ]
+   },
+   {
+    "skill": "Food Science",
+    "courses": [
+     "수산식품위생학"
+    ]
+   },
+   {
+    "skill": "Pharmaceutical Science",
+    "courses": [
+     "약리학"
+    ]
+   }
+  ]
+ },
+ "수산생명의학|2|2c3b42176b": {
+  "skills": [
+   {
+    "skill": "Life Science",
+    "courses": [
+     "해양생물학",
+     "미생물학및실험",
+     "병원미생물학",
+     "수산동물양식학",
+     "수산동물조직학및실습1",
+     "수산동물해부학및실습",
+     "수산생명기초의학",
+     "수산생명임상의학",
+     "수산생물기생충학"
+    ]
+   },
+   {
+    "skill": "Statistics",
+    "courses": [
+     "생물통계학"
+    ]
+   },
+   {
+    "skill": "Food Science",
+    "courses": [
+     "기능성식품학"
+    ]
+   },
+   {
+    "skill": "Chemical Engineering",
+    "courses": [
+     "유기화학"
+    ]
+   }
+  ]
+ },
+ "수산생명의학|3|0a736fbf87": {
+  "skills": [
+   {
+    "skill": "Life Science",
+    "courses": [
+     "수산생물병리학",
+     "수산생물의 영양과 질병",
+     "수산생물조직학및실습",
+     "수산양식학",
+     "수산질병학개론",
+     "수산환경과질병",
+     "수질분석학및실험",
+     "양식장환경학"
+    ]
+   }
+  ]
+ },
+ "수산생명의학|4|5edd2aeebf": {
+  "skills": [
+   {
+    "skill": "Life Science",
+    "courses": [
+     "어류생리학",
+     "어류영양학",
+     "어병학 및 실험 (Fish Diseases & Lab)",
+     "일반미생물학 및 실험 (General Microbiology & Lab)",
+     "조직학 및 실험 (Histology & Lab(1))"
+    ]
+   },
+   {
+    "skill": "Food Science",
+    "courses": [
+     "어류영양학"
+    ]
+   }
+  ]
+ },
+ "수의학|0|5409c90c11": {
+  "skills": []
+ },
+ "수의학|1|6c55044e27": {
+  "skills": []
+ },
+ "수의학|2|8da76576d7": {
+  "skills": [
+   {
+    "skill": "Life Science",
+    "courses": [
+     "수의바이러스학"
+    ]
+   },
+   {
+    "skill": "Hospitality",
+    "courses": []
+   }
+  ]
+ },
+ "수의학|3|e8553c3919": {
+  "skills": [
+   {
+    "skill": "Life Science",
+    "courses": [
+     "수의세균학",
+     "수의역학",
+     "수의피부과학",
+     "조류질병학실습",
+     "가금질병학",
+     "대동물내과학",
+     "대동물임상학1",
+     "동물사양학"
+    ]
+   }
+  ]
+ },
+ "수의학|4|d5787ddaef": {
+  "skills": []
+ },
+ "수학|0|ce8c04b9c8": {
+  "skills": [
+   {
+    "skill": "Finance",
+    "courses": [
+     "금융수학"
+    ]
+   }
+  ]
+ },
+ "수학|1|e39790886e": {
+  "skills": [
+   {
+    "skill": "Numerical Analysis",
+    "courses": [
+     "수치해석",
+     "수치해석학"
+    ]
+   },
+   {
+    "skill": "Statistics",
+    "courses": [
+     "수리통계학"
+    ]
+   }
+  ]
+ },
+ "수학|2|ae2317830e": {
+  "skills": [
+   {
+    "skill": "Statistics",
+    "courses": [
+     "확률및통계"
+    ]
+   }
+  ]
+ },
+ "수학교육|0|371b9c5b14": {
+  "skills": [
+   {
+    "skill": "Statistics",
+    "courses": [
+     "확률및통계"
+    ]
+   }
+  ]
+ },
+ "수학교육|1|bc42e89bb4": {
+  "skills": []
+ },
+ "스포츠과학|0|5d0325ecb5": {
+  "skills": [
+   {
+    "skill": "Marketing",
+    "courses": [
+     "스포츠마케팅"
+    ]
+   }
+  ]
+ },
+ "스포츠과학|1|3229271f1b": {
+  "skills": []
+ },
+ "스포츠과학|2|e08d9aa20a": {
+  "skills": [
+   {
+    "skill": "Management",
+    "courses": [
+     "스포츠경영학"
+    ]
+   }
+  ]
+ },
+ "스포츠과학|3|0e2d819256": {
+  "skills": []
+ },
+ "스포츠재활학|0|6a566faec1": {
+  "skills": [
+   {
+    "skill": "Marketing",
+    "courses": [
+     "스포츠마케팅"
+    ]
+   }
+  ]
+ },
+ "스포츠재활학|1|5e29f9d636": {
+  "skills": []
+ },
+ "스포츠재활학|2|baf6b017b3": {
+  "skills": []
+ },
+ "스포츠재활학|3|d18284a0b2": {
+  "skills": []
+ },
+ "식품공학|0|472d378f67": {
+  "skills": [
+   {
+    "skill": "Food Science",
+    "courses": [
+     "식품미생물학",
+     "식품화학",
+     "식품공학",
+     "식품가공학",
+     "기능성식품학",
+     "식품위생학",
+     "식품저장학",
+     "식품생화학",
+     "식품분석학",
+     "식품재료학",
+     "식품포장학"
+    ]
+   },
+   {
+    "skill": "Chemical Engineering",
+    "courses": [
+     "식품공학",
+     "식품가공학"
+    ]
+   },
+   {
+    "skill": "Life Science",
+    "courses": [
+     "식품미생물학",
+     "식품생화학"
+    ]
+   }
+  ]
+ },
+ "식품공학|1|2dcce5aefd": {
+  "skills": [
+   {
+    "skill": "Food Science",
+    "courses": [
+     "발효식품학",
+     "식품첨가물학",
+     "식품학개론"
+    ]
+   },
+   {
+    "skill": "Chemical Engineering",
+    "courses": [
+     "발효공학",
+     "식품가공학실험"
+    ]
+   },
+   {
+    "skill": "Life Science",
+    "courses": [
+     "생화학",
+     "식품미생물학실험",
+     "식품생명공학",
+     "식품면역학",
+     "식품생물공학",
+     "식품독성학"
+    ]
+   }
+  ]
+ },
+ "식품공학|2|59e3ae2350": {
+  "skills": [
+   {
+    "skill": "Food Science",
+    "courses": [
+     "식품물리화학",
+     "식품물성학",
+     "식품유기화학",
+     "식품효소학"
+    ]
+   },
+   {
+    "skill": "Law",
+    "courses": [
+     "식품법규"
+    ]
+   }
+  ]
+ },
+ "식품영양학|0|71eeeec1c9": {
+  "skills": [
+   {
+    "skill": "Food Science",
+    "courses": [
+     "식품미생물학",
+     "식품화학",
+     "조리원리",
+     "식품학",
+     "식품위생학"
+    ]
+   }
+  ]
+ },
+ "식품영양학|1|9395ba605e": {
+  "skills": [
+   {
+    "skill": "Food Science",
+    "courses": [
+     "식품가공및저장학"
+    ]
+   },
+   {
+    "skill": "Life Science",
+    "courses": [
+     "생화학",
+     "영양생화학",
+     "기초영양학",
+     "영양학",
+     "인체생리학",
+     "영양생리학"
+    ]
+   }
+  ]
+ },
+ "식품영양학|2|2d09d083f0": {
+  "skills": [
+   {
+    "skill": "Food Science",
+    "courses": [
+     "식품분석및실험",
+     "식품미생물학실험",
+     "실험조리",
+     "식품재료학",
+     "발효식품학"
+    ]
+   }
+  ]
+ },
+ "식품영양학|3|1e27fb46ff": {
+  "skills": []
+ },
+ "신학|0|907f9e5d87": {
+  "skills": []
+ },
+ "신학|1|4a8f6f89d9": {
+  "skills": []
+ },
+ "신학|2|6afa63255f": {
+  "skills": []
+ },
+ "실용음악학|0|05cbdb14c9": {
+  "skills": []
+ },
+ "실용음악학|1|dbbd167319": {
+  "skills": []
+ },
+ "심리학|0|28a3d0fd4a": {
+  "skills": [
+   {
+    "skill": "Statistics",
+    "courses": [
+     "심리통계"
+    ]
+   }
+  ]
+ },
+ "심리학|1|9c19fa2f8f": {
+  "skills": []
+ },
+ "심리학|2|eb5c8e8c4e": {
+  "skills": []
+ },
+ "아동학|0|48b1b682cb": {
+  "skills": []
+ },
+ "아동학|1|0926fbbd92": {
+  "skills": []
+ },
+ "아동학|2|51c542519c": {
+  "skills": []
+ },
+ "아동학|3|1e99dbb9f3": {
+  "skills": []
+ },
+ "안경광학|0|27e0fb4892": {
+  "skills": [
+   {
+    "skill": "Optics",
+    "courses": [
+     "안경광학(1)",
+     "기하광학(1)",
+     "물리광학"
+    ]
+   }
+  ]
+ },
+ "안경광학|1|311bd17a7c": {
+  "skills": [
+   {
+    "skill": "Optics",
+    "courses": [
+     "광학실험",
+     "안광학기기"
+    ]
+   }
+  ]
+ },
+ "약학|0|1eae2519b8": {
+  "skills": [
+   {
+    "skill": "Pharmaceutical Science",
+    "courses": [
+     "약학개론",
+     "예방약학2",
+     "의약화학1",
+     "약물치료학1",
+     "약품미생물학",
+     "약품생화학1",
+     "약제학1",
+     "독성학",
+     "물리약학1"
+    ]
+   },
+   {
+    "skill": "Life Science",
+    "courses": [
+     "생약학1",
+     "약품미생물학",
+     "약품생화학1",
+     "병태생리학1",
+     "면역학"
+    ]
+   }
+  ]
+ },
+ "약학|1|2bf1428a45": {
+  "skills": [
+   {
+    "skill": "Pharmaceutical Science",
+    "courses": [
+     "한약제제학",
+     "약물학1",
+     "의약품합성학1",
+     "유기약화학1",
+     "바이오의약품학",
+     "약품분석학1",
+     "약물유전체학",
+     "약리학1",
+     "임상약동학"
+    ]
+   },
+   {
+    "skill": "Life Science",
+    "courses": [
+     "해부생리학",
+     "분자생물학",
+     "약물유전체학"
+    ]
+   }
+  ]
+ },
+ "약학|2|6a962fc22e": {
+  "skills": [
+   {
+    "skill": "Pharmaceutical Science",
+    "courses": [
+     "생물약제학",
+     "제약산업학",
+     "약물송달학",
+     "의약품제조관리학",
+     "조제학",
+     "약용식물학",
+     "의약품정보학",
+     "기초약무실습",
+     "동물의약품학",
+     "지역약국실무실습"
+    ]
+   },
+   {
+    "skill": "Food Science",
+    "courses": [
+     "건강기능식품학"
+    ]
+   },
+   {
+    "skill": "Statistics",
+    "courses": [
+     "약학통계학"
+    ]
+   }
+  ]
+ },
+ "약학|3|791411f73e": {
+  "skills": [
+   {
+    "skill": "Pharmaceutical Science",
+    "courses": [
+     "천연물약품학",
+     "임상약학개론",
+     "약화학",
+     "의약품분석학 I",
+     "항생물질학"
+    ]
+   },
+   {
+    "skill": "Chemical Engineering",
+    "courses": [
+     "천연물화학"
+    ]
+   }
+  ]
+ },
+ "약학|4|ff56fcb79c": {
+  "skills": [
+   {
+    "skill": "Pharmaceutical Science",
+    "courses": [
+     "약동학",
+     "약학실험(1)",
+     "의약품품질관리학",
+     "생물의약품학",
+     "약품합성학1",
+     "제약공학",
+     "제제공학",
+     "천연물의약품학"
+    ]
+   },
+   {
+    "skill": "Economics",
+    "courses": [
+     "약물경제학"
+    ]
+   },
+   {
+    "skill": "Quality Management",
+    "courses": [
+     "의약품품질관리학"
+    ]
+   },
+   {
+    "skill": "Chemical Engineering",
+    "courses": [
+     "약품합성학1",
+     "제약공학",
+     "제제공학"
+    ]
+   }
+  ]
+ },
+ "역사교육|0|8de69ad349": {
+  "skills": []
+ },
+ "역사교육|1|6cc8e5c7c0": {
+  "skills": []
+ },
+ "역사교육|2|4480c7489e": {
+  "skills": []
+ },
+ "영어교육|0|7afac04af4": {
+  "skills": []
+ },
+ "영어교육|1|b3055196dc": {
+  "skills": []
+ },
+ "영어학|0|f917a53d9b": {
+  "skills": []
+ },
+ "영어학|1|122d4a379b": {
+  "skills": []
+ },
+ "영화영상학|0|2e4880aa91": {
+  "skills": []
+ },
+ "영화영상학|1|19ea0d79eb": {
+  "skills": [
+   {
+    "skill": "Media Content",
+    "courses": [
+     "영화기획",
+     "영화사운드",
+     "영화연기연출",
+     "영화연출",
+     "영화제작실기",
+     "영화제작워크숍",
+     "영화촬영",
+     "영화편집",
+     "촬영조명기초"
+    ]
+   }
+  ]
+ },
+ "영화영상학|2|2148380b96": {
+  "skills": []
+ },
+ "유아교육학|0|e79ed46b76": {
+  "skills": []
+ },
+ "유아교육학|1|5676906f72": {
+  "skills": []
+ },
+ "유아교육학|2|9c95378ce5": {
+  "skills": []
+ },
+ "유아교육학|3|5ae03fbc20": {
+  "skills": []
+ },
+ "유아교육학|4|5f18b4bed5": {
+  "skills": []
+ },
+ "윤리교육|0|a54a62b441": {
+  "skills": []
+ },
+ "윤리교육|1|c7278c4803": {
+  "skills": []
+ },
+ "윤리교육|2|adeade867b": {
+  "skills": []
+ },
+ "음악교육|0|1625cbd2ec": {
+  "skills": []
+ },
+ "음악교육|1|3430f21cdc": {
+  "skills": []
+ },
+ "음악교육|2|b5cf0f7eae": {
+  "skills": []
+ },
+ "음악학|0|67c3712912": {
+  "skills": []
+ },
+ "음악학|1|755f53bcb7": {
+  "skills": []
+ },
+ "음악학|2|7c789a23f5": {
+  "skills": []
+ },
+ "음악학|3|818fdd81b6": {
+  "skills": []
+ },
+ "응급구조학|0|8125c3cb0d": {
+  "skills": []
+ },
+ "응급구조학|1|6226a6f6f0": {
+  "skills": []
+ },
+ "응급구조학|2|c7fcc9a030": {
+  "skills": [
+   {
+    "skill": "Statistics",
+    "courses": [
+     "보건통계학"
+    ]
+   }
+  ]
+ },
+ "의류학|0|89fa5bb6b2": {
+  "skills": [
+   {
+    "skill": "Fashion",
+    "courses": [
+     "테일러링",
+     "패션일러스트레이션",
+     "테크니컬디자인",
+     "드레이핑",
+     "서양복식사",
+     "의복구성실습",
+     "패션드레이핑",
+     "패션디자인CAD"
+    ]
+   },
+   {
+    "skill": "Marketing",
+    "courses": [
+     "패션마케팅"
+    ]
+   },
+   {
+    "skill": "International Trade",
+    "courses": [
+     "글로벌패션비즈니스"
+    ]
+   }
+  ]
+ },
+ "의류학|1|96b7ecfd1b": {
+  "skills": [
+   {
+    "skill": "Fashion",
+    "courses": [
+     "패션리테일링",
+     "글로벌패션산업",
+     "기초의복구성",
+     "의류소재의 이해",
+     "의복구성",
+     "의복환경학",
+     "인체와의복",
+     "패션과소비자행동"
+    ]
+   },
+   {
+    "skill": "Design",
+    "courses": [
+     "텍스타일디자인",
+     "패션디자인",
+     "패션디자인발상"
+    ]
+   },
+   {
+    "skill": "Data Analysis",
+    "courses": [
+     "패션정보분석"
+    ]
+   },
+   {
+    "skill": "Marketing",
+    "courses": [
+     "패션리테일링",
+     "패션과소비자행동"
+    ]
+   }
+  ]
+ },
+ "의류학|2|51e1518597": {
+  "skills": [
+   {
+    "skill": "Fashion",
+    "courses": [
+     "패션소재기획",
+     "패션포트폴리오 (Fashion Portfolio)",
+     "한국복식사",
+     "한국의복구성"
+    ]
+   },
+   {
+    "skill": "Marketing",
+    "courses": [
+     "패션마케팅커뮤니케이션"
+    ]
+   }
+  ]
+ },
+ "의학|0|a4517573d8": {
+  "skills": []
+ },
+ "의학|1|df7c72ec9a": {
+  "skills": []
+ },
+ "의학|2|8852759930": {
+  "skills": [
+   {
+    "skill": "Statistics",
+    "courses": [
+     "의학통계학"
+    ]
+   },
+   {
+    "skill": "Law",
+    "courses": [
+     "의료법규"
+    ]
+   }
+  ]
+ },
+ "의학|3|a6c6732235": {
+  "skills": []
+ },
+ "의학|4|18c5e7ffa4": {
+  "skills": [
+   {
+    "skill": "Life Science",
+    "courses": [
+     "면역학",
+     "세포생물학",
+     "의학유전학",
+     "혈액학",
+     "기초신경과학"
+    ]
+   },
+   {
+    "skill": "Pharmaceutical Science",
+    "courses": [
+     "약리학"
+    ]
+   }
+  ]
+ },
+ "인공지능학|0|3707fceba8": {
+  "skills": [
+   {
+    "skill": "Computer Vision",
+    "courses": [
+     "컴퓨터비전"
+    ]
+   },
+   {
+    "skill": "NLP",
+    "courses": [
+     "자연어처리"
+    ]
+   },
+   {
+    "skill": "Machine Learning",
+    "courses": [
+     "강화학습",
+     "머신러닝",
+     "기계학습"
+    ]
+   },
+   {
+    "skill": "Database",
+    "courses": [
+     "데이터베이스"
+    ]
+   },
+   {
+    "skill": "Data Structure",
+    "courses": [
+     "자료구조"
+    ]
+   },
+   {
+    "skill": "Deep Learning",
+    "courses": [
+     "딥러닝"
+    ]
+   },
+   {
+    "skill": "Algorithm",
+    "courses": [
+     "알고리즘"
+    ]
+   },
+   {
+    "skill": "Operating Systems",
+    "courses": [
+     "운영체제"
+    ]
+   },
+   {
+    "skill": "Computer Architecture",
+    "courses": [
+     "컴퓨터구조"
+    ]
+   }
+  ]
+ },
+ "인공지능학|1|7b2c52cd23": {
+  "skills": [
+   {
+    "skill": "Programming",
+    "courses": [
+     "객체지향프로그래밍",
+     "모바일프로그래밍",
+     "웹프로그래밍"
+    ]
+   },
+   {
+    "skill": "Data Analysis",
+    "courses": [
+     "데이터마이닝"
+    ]
+   },
+   {
+    "skill": "Network",
+    "courses": [
+     "컴퓨터네트워크"
+    ]
+   },
+   {
+    "skill": "Software Engineering",
+    "courses": [
+     "소프트웨어공학"
+    ]
+   }
+  ]
+ },
+ "일본학|0|8441d5ca02": {
+  "skills": []
+ },
+ "일본학|1|5283d59a2d": {
+  "skills": []
+ },
+ "일어일문학|0|15d0d81dd9": {
+  "skills": []
+ },
+ "일어일문학|1|148d1b3092": {
+  "skills": []
+ },
+ "임상병리학|0|7046a3e662": {
+  "skills": [
+   {
+    "skill": "Life Science",
+    "courses": [
+     "임상미생물학",
+     "조직학",
+     "생화학",
+     "진단세포학",
+     "병리학",
+     "면역학",
+     "면역혈청학및실험"
+    ]
+   }
+  ]
+ },
+ "임상병리학|1|a63d0e454e": {
+  "skills": [
+   {
+    "skill": "Life Science",
+    "courses": [
+     "기생충학",
+     "분자생물학",
+     "세포생물학"
+    ]
+   },
+   {
+    "skill": "Chemical Engineering",
+    "courses": [
+     "유기화학"
+    ]
+   }
+  ]
+ },
+ "임상병리학|2|53b8309ab8": {
+  "skills": [
+   {
+    "skill": "Life Science",
+    "courses": [
+     "임상분자생물학",
+     "임상진균학",
+     "혈액학",
+     "미생물학",
+     "실험동물학",
+     "임상바이러스학",
+     "바이러스학"
+    ]
+   },
+   {
+    "skill": "Quality Management",
+    "courses": [
+     "정도관리학"
+    ]
+   },
+   {
+    "skill": "Law",
+    "courses": [
+     "의료관계법규",
+     "보건의료법규"
+    ]
+   }
+  ]
+ },
+ "임상병리학|3|7eef7c8917": {
+  "skills": [
+   {
+    "skill": "Statistics",
+    "courses": [
+     "보건통계학"
+    ]
+   },
+   {
+    "skill": "Life Science",
+    "courses": [
+     "일반미생물학"
+    ]
+   }
+  ]
+ },
+ "작곡|0|30ce8f7cf8": {
+  "skills": []
+ },
+ "작곡|1|982660cd43": {
+  "skills": []
+ },
+ "작업치료학|0|2420cc46d5": {
+  "skills": []
+ },
+ "작업치료학|1|6de74beff1": {
+  "skills": []
+ },
+ "작업치료학|2|d7ecb50da5": {
+  "skills": []
+ },
+ "작업치료학|3|a446479e62": {
+  "skills": []
+ },
+ "전기전자공학|0|88fa50697c": {
+  "skills": [
+   {
+    "skill": "Control Engineering",
+    "courses": [
+     "제어공학"
+    ]
+   },
+   {
+    "skill": "Semiconductor",
+    "courses": [
+     "반도체공학"
+    ]
+   },
+   {
+    "skill": "Power Systems",
+    "courses": [
+     "전력공학"
+    ]
+   },
+   {
+    "skill": "Signal Processing",
+    "courses": [
+     "신호및시스템"
+    ]
+   },
+   {
+    "skill": "Electrical Engineering",
+    "courses": [
+     "전자회로",
+     "회로이론",
+     "전기기기",
+     "전자기학",
+     "전력전자공학",
+     "전기자기학",
+     "디지털논리회로"
+    ]
+   }
+  ]
+ },
+ "전기전자공학|1|8f545320fc": {
+  "skills": [
+   {
+    "skill": "Signal Processing",
+    "courses": [
+     "디지털신호처리"
+    ]
+   },
+   {
+    "skill": "Telecommunications",
+    "courses": [
+     "통신이론",
+     "데이터통신"
+    ]
+   },
+   {
+    "skill": "Robotics",
+    "courses": [
+     "로봇공학"
+    ]
+   },
+   {
+    "skill": "Power Systems",
+    "courses": [
+     "전력전자"
+    ]
+   },
+   {
+    "skill": "Computer Architecture",
+    "courses": [
+     "컴퓨터구조"
+    ]
+   },
+   {
+    "skill": "Network",
+    "courses": [
+     "컴퓨터네트워크",
+     "데이터통신"
+    ]
+   }
+  ]
+ },
+ "전기전자공학|2|94cd2f70a1": {
+  "skills": [
+   {
+    "skill": "Electrical Engineering",
+    "courses": [
+     "물리전자공학",
+     "안테나공학",
+     "전자회로실험"
+    ]
+   }
+  ]
+ },
+ "전자공학|0|54cb782e4a": {
+  "skills": [
+   {
+    "skill": "Signal Processing",
+    "courses": [
+     "신호및시스템",
+     "디지털신호처리"
+    ]
+   },
+   {
+    "skill": "Computer Architecture",
+    "courses": [
+     "컴퓨터구조"
+    ]
+   },
+   {
+    "skill": "Telecommunications",
+    "courses": [
+     "디지털통신",
+     "통신이론"
+    ]
+   },
+   {
+    "skill": "Semiconductor",
+    "courses": [
+     "반도체공학"
+    ]
+   }
+  ]
+ },
+ "전자공학|1|8cdb442f68": {
+  "skills": [
+   {
+    "skill": "Control Engineering",
+    "courses": [
+     "자동제어",
+     "제어공학"
+    ]
+   },
+   {
+    "skill": "Semiconductor",
+    "courses": [
+     "반도체소자"
+    ]
+   },
+   {
+    "skill": "Robotics",
+    "courses": [
+     "로봇공학"
+    ]
+   },
+   {
+    "skill": "Network",
+    "courses": [
+     "컴퓨터네트워크"
+    ]
+   },
+   {
+    "skill": "Telecommunications",
+    "courses": [
+     "마이크로파공학"
+    ]
+   }
+  ]
+ },
+ "전자공학|2|8502411354": {
+  "skills": [
+   {
+    "skill": "Semiconductor",
+    "courses": [
+     "반도체공정"
+    ]
+   },
+   {
+    "skill": "Display",
+    "courses": [
+     "디스플레이공학"
+    ]
+   },
+   {
+    "skill": "Electrical Engineering",
+    "courses": [
+     "논리회로",
+     "마이크로프로세서응용",
+     "안테나공학",
+     "전기자기학",
+     "전자공학개론"
+    ]
+   },
+   {
+    "skill": "Telecommunications",
+    "courses": [
+     "안테나공학"
+    ]
+   },
+   {
+    "skill": "Control Engineering",
+    "courses": [
+     "제어시스템설계"
+    ]
+   }
+  ]
+ },
+ "정보통신공학|0|8481b98bcd": {
+  "skills": [
+   {
+    "skill": "Computer Architecture",
+    "courses": [
+     "컴퓨터구조"
+    ]
+   },
+   {
+    "skill": "Network",
+    "courses": [
+     "데이터통신",
+     "컴퓨터네트워크"
+    ]
+   },
+   {
+    "skill": "Electrical Engineering",
+    "courses": [
+     "회로이론",
+     "전자회로",
+     "전자기학"
+    ]
+   },
+   {
+    "skill": "Telecommunications",
+    "courses": [
+     "디지털통신",
+     "통신이론"
+    ]
+   },
+   {
+    "skill": "Programming",
+    "courses": [
+     "모바일프로그래밍"
+    ]
+   },
+   {
+    "skill": "Signal Processing",
+    "courses": [
+     "신호및시스템",
+     "디지털신호처리"
+    ]
+   },
+   {
+    "skill": "Operating Systems",
+    "courses": [
+     "운영체제"
+    ]
+   }
+  ]
+ },
+ "정보통신공학|1|24a4f6c245": {
+  "skills": [
+   {
+    "skill": "Machine Learning",
+    "courses": [
+     "인공지능"
+    ]
+   },
+   {
+    "skill": "Numerical Analysis",
+    "courses": [
+     "공업수학"
+    ]
+   },
+   {
+    "skill": "Computer Architecture",
+    "courses": [
+     "임베디드시스템"
+    ]
+   },
+   {
+    "skill": "Data Structure",
+    "courses": [
+     "자료구조",
+     "데이터구조"
+    ]
+   },
+   {
+    "skill": "Electrical Engineering",
+    "courses": [
+     "논리회로",
+     "디지털논리회로"
+    ]
+   },
+   {
+    "skill": "Telecommunications",
+    "courses": [
+     "이동통신"
+    ]
+   },
+   {
+    "skill": "Java",
+    "courses": [
+     "자바프로그래밍"
+    ]
+   },
+   {
+    "skill": "Database",
+    "courses": [
+     "데이터베이스"
+    ]
+   },
+   {
+    "skill": "Deep Learning",
+    "courses": [
+     "딥러닝"
+    ]
+   },
+   {
+    "skill": "Signal Processing",
+    "courses": [
+     "영상처리"
+    ]
+   }
+  ]
+ },
+ "정보통신공학|2|69961ff422": {
+  "skills": [
+   {
+    "skill": "Security",
+    "courses": [
+     "정보보안",
+     "네트워크보안"
+    ]
+   },
+   {
+    "skill": "Machine Learning",
+    "courses": [
+     "머신러닝"
+    ]
+   },
+   {
+    "skill": "Programming",
+    "courses": [
+     "시스템프로그래밍",
+     "웹프로그래밍"
+    ]
+   },
+   {
+    "skill": "Telecommunications",
+    "courses": [
+     "초고주파공학"
+    ]
+   },
+   {
+    "skill": "Statistics",
+    "courses": [
+     "확률및랜덤프로세스"
+    ]
+   }
+  ]
+ },
+ "정치외교학|0|33e1203c64": {
+  "skills": []
+ },
+ "정치외교학|1|6757cb1569": {
+  "skills": []
+ },
+ "제약공학|0|baa763d77d": {
+  "skills": [
+   {
+    "skill": "Chemical Engineering",
+    "courses": [
+     "제제공학",
+     "제약공학개론"
+    ]
+   },
+   {
+    "skill": "Life Science",
+    "courses": [
+     "생화학I",
+     "약리학",
+     "독성학",
+     "바이오의약품학",
+     "면역학",
+     "미생물학",
+     "생리학",
+     "생약학"
+    ]
+   },
+   {
+    "skill": "Pharmaceutical Science",
+    "courses": [
+     "제제공학",
+     "약리학",
+     "제약공학개론",
+     "독성학",
+     "바이오의약품학",
+     "생약학"
+    ]
+   }
+  ]
+ },
+ "제약공학|1|ec47183c2f": {
+  "skills": [
+   {
+    "skill": "Pharmaceutical Science",
+    "courses": [
+     "약품미생물학및실험",
+     "제제공학실험",
+     "약물전달공학"
+    ]
+   },
+   {
+    "skill": "Food Science",
+    "courses": [
+     "기능성식품학"
+    ]
+   },
+   {
+    "skill": "Marketing",
+    "courses": [
+     "제약마케팅"
+    ]
+   },
+   {
+    "skill": "Life Science",
+    "courses": [
+     "분자생물학",
+     "일반생물학",
+     "제약유전공학"
+    ]
+   }
+  ]
+ },
+ "조경학|0|a2f2a6d2f7": {
+  "skills": []
+ },
+ "조경학|1|aca0d7e39c": {
+  "skills": []
+ },
+ "조소|0|2a568e7962": {
+  "skills": []
+ },
+ "중국학|0|e22ea96bfe": {
+  "skills": []
+ },
+ "중국학|1|1f3c96de4d": {
+  "skills": []
+ },
+ "중어중문학|0|fd689caf12": {
+  "skills": []
+ },
+ "중어중문학|1|b1141f77c8": {
+  "skills": []
+ },
+ "지구과학교육|0|7d0bb6dbd2": {
+  "skills": []
+ },
+ "지구과학교육|1|9843ab01d5": {
+  "skills": []
+ },
+ "지구과학교육|2|d0b58adb00": {
+  "skills": []
+ },
+ "지리교육|0|00ead96dcf": {
+  "skills": []
+ },
+ "지리교육|1|a21516dc6c": {
+  "skills": []
+ },
+ "철학|0|a9a7fb2b71": {
+  "skills": []
+ },
+ "철학|1|b850aab314": {
+  "skills": []
+ },
+ "철학|2|dd52b8d36d": {
+  "skills": []
+ },
+ "철학|3|fd18e884a7": {
+  "skills": []
+ },
+ "체육교육학|0|918e1a0d27": {
+  "skills": []
+ },
+ "체육교육학|1|41efeb44ad": {
+  "skills": []
+ },
+ "체육교육학|2|9d3685ff05": {
+  "skills": []
+ },
+ "체육교육학|3|37207239c5": {
+  "skills": []
+ },
+ "초등교육학|0|87e5ea46b0": {
+  "skills": []
+ },
+ "초등교육학|1|0237cd77c9": {
+  "skills": []
+ },
+ "초등교육학|2|6695ae4f62": {
+  "skills": []
+ },
+ "초등교육학|3|0a0d67e3bc": {
+  "skills": []
+ },
+ "치위생학|0|81fdc6b714": {
+  "skills": []
+ },
+ "치위생학|1|1bc5e8b7d8": {
+  "skills": [
+   {
+    "skill": "Statistics",
+    "courses": [
+     "구강보건통계학"
+    ]
+   },
+   {
+    "skill": "Law",
+    "courses": [
+     "보건의료법규",
+     "보건의료관계법규"
+    ]
+   }
+  ]
+ },
+ "치위생학|2|6bae61e560": {
+  "skills": [
+   {
+    "skill": "Statistics",
+    "courses": [
+     "보건통계학및실습"
+    ]
+   }
+  ]
+ },
+ "컴퓨터교육|0|6d3b6d3b96": {
+  "skills": [
+   {
+    "skill": "Network",
+    "courses": [
+     "컴퓨터네트워크"
+    ]
+   },
+   {
+    "skill": "Algorithm",
+    "courses": [
+     "알고리즘"
+    ]
+   },
+   {
+    "skill": "Database",
+    "courses": [
+     "데이터베이스"
+    ]
+   },
+   {
+    "skill": "Software Engineering",
+    "courses": [
+     "소프트웨어공학"
+    ]
+   },
+   {
+    "skill": "Operating Systems",
+    "courses": [
+     "운영체제"
+    ]
+   },
+   {
+    "skill": "Computer Architecture",
+    "courses": [
+     "컴퓨터구조"
+    ]
+   },
+   {
+    "skill": "Data Structure",
+    "courses": [
+     "자료구조"
+    ]
+   },
+   {
+    "skill": "Machine Learning",
+    "courses": [
+     "머신러닝"
+    ]
+   }
+  ]
+ },
+ "컴퓨터교육|1|7a1871df17": {
+  "skills": [
+   {
+    "skill": "Programming",
+    "courses": [
+     "웹프로그래밍",
+     "프로그래밍I",
+     "C프로그래밍",
+     "모바일 프로그래밍"
+    ]
+   },
+   {
+    "skill": "C",
+    "courses": [
+     "C프로그래밍"
+    ]
+   },
+   {
+    "skill": "Network",
+    "courses": [
+     "데이터통신"
+    ]
+   },
+   {
+    "skill": "Operating Systems",
+    "courses": [
+     "리눅스시스템"
+    ]
+   },
+   {
+    "skill": "Security",
+    "courses": [
+     "정보보안"
+    ]
+   }
+  ]
+ },
+ "컴퓨터교육|2|7629f98d0d": {
+  "skills": [
+   {
+    "skill": "Telecommunications",
+    "courses": [
+     "정보통신"
+    ]
+   }
+  ]
+ },
+ "태권도학|0|751280c54e": {
+  "skills": []
+ },
+ "태권도학|1|29f83915f6": {
+  "skills": []
+ },
+ "토목공학|0|7a42289ae5": {
+  "skills": [
+   {
+    "skill": "Construction",
+    "courses": [
+     "토목시공학"
+    ]
+   }
+  ]
+ },
+ "토목공학|1|7ff0773c2a": {
+  "skills": [
+   {
+    "skill": "Construction",
+    "courses": [
+     "도로공학",
+     "수자원공학",
+     "교량공학"
+    ]
+   },
+   {
+    "skill": "Mechanical Engineering",
+    "courses": [
+     "응용역학",
+     "정역학",
+     "공업역학"
+    ]
+   },
+   {
+    "skill": "Materials Engineering",
+    "courses": [
+     "건설재료학",
+     "건설재료및실험"
+    ]
+   },
+   {
+    "skill": "Simulation",
+    "courses": [
+     "전산구조해석"
+    ]
+   }
+  ]
+ },
+ "토목공학|2|bf070b0bda": {
+  "skills": [
+   {
+    "skill": "Construction",
+    "courses": [
+     "상수도공학",
+     "지반공학",
+     "토질실험"
+    ]
+   },
+   {
+    "skill": "Numerical Analysis",
+    "courses": [
+     "공업수학"
+    ]
+   }
+  ]
+ },
+ "특수교육학|0|dcc7d2121f": {
+  "skills": []
+ },
+ "특수교육학|1|cf0d2e2298": {
+  "skills": []
+ },
+ "패션디자인학|0|36f328d596": {
+  "skills": [
+   {
+    "skill": "Fashion",
+    "courses": [
+     "테일러링",
+     "패션디자인",
+     "드레이핑",
+     "패션드레이핑",
+     "패턴메이킹",
+     "패션머천다이징",
+     "서양복식사",
+     "어패럴메이킹",
+     "테크니컬디자인"
+    ]
+   },
+   {
+    "skill": "Marketing",
+    "courses": [
+     "패션마케팅"
+    ]
+   },
+   {
+    "skill": "Design",
+    "courses": [
+     "패션디자인",
+     "테크니컬디자인"
+    ]
+   },
+   {
+    "skill": "Graphic Design",
+    "courses": [
+     "패션일러스트레이션"
+    ]
+   }
+  ]
+ },
+ "패션디자인학|1|4ac9101951": {
+  "skills": [
+   {
+    "skill": "Fashion",
+    "courses": [
+     "패션드로잉",
+     "패션리테일링"
+    ]
+   }
+  ]
+ },
+ "피아노학|0|4336e72e94": {
+  "skills": []
+ },
+ "피아노학|1|edb5455717": {
+  "skills": []
+ },
+ "한국어학|0|58c332c408": {
+  "skills": []
+ },
+ "한국어학|1|5b46662b56": {
+  "skills": []
+ },
+ "한의학|0|23ecb04f80": {
+  "skills": [
+   {
+    "skill": "Life Science",
+    "courses": [
+     "면역학",
+     "생화학",
+     "병리학1",
+     "미생물학",
+     "생리학1"
+    ]
+   },
+   {
+    "skill": "Pharmaceutical Science",
+    "courses": [
+     "약리학1"
+    ]
+   }
+  ]
+ },
+ "한의학|1|5093fb86e4": {
+  "skills": []
+ },
+ "한의학|2|8433ae0957": {
+  "skills": []
+ },
+ "한의학|3|e857a37ba2": {
+  "skills": [
+   {
+    "skill": "Statistics",
+    "courses": [
+     "의학통계학"
+    ]
+   }
+  ]
+ },
+ "한의학|4|216ae087c8": {
+  "skills": [
+   {
+    "skill": "Life Science",
+    "courses": [
+     "분자생물학"
+    ]
+   },
+   {
+    "skill": "Statistics",
+    "courses": [
+     "의학통계"
+    ]
+   },
+   {
+    "skill": "Chemical Engineering",
+    "courses": [
+     "일반화학"
+    ]
+   },
+   {
+    "skill": "Law",
+    "courses": [
+     "보건의료법규"
+    ]
+   }
+  ]
+ },
+ "항공서비스학|0|5059edeff8": {
+  "skills": []
+ },
+ "항공서비스학|1|75da1b6799": {
+  "skills": []
+ },
+ "항공운항학|0|5548c1f288": {
+  "skills": []
+ },
+ "항공운항학|1|beabe191e1": {
+  "skills": []
+ },
+ "항공운항학|2|100022beb8": {
+  "skills": []
+ },
+ "항공정비학|0|28d771c4b8": {
+  "skills": [
+   {
+    "skill": "Mechanical Engineering",
+    "courses": [
+     "항공역학",
+     "항공기체",
+     "왕복엔진",
+     "가스터빈엔진",
+     "열역학",
+     "유체역학"
+    ]
+   },
+   {
+    "skill": "Mechanical Design",
+    "courses": [
+     "항공기체"
+    ]
+   },
+   {
+    "skill": "Facility Maintenance",
+    "courses": [
+     "항공정비일반",
+     "항공정비관리",
+     "왕복엔진실습",
+     "가스터빈엔진실습"
+    ]
+   },
+   {
+    "skill": "Law",
+    "courses": [
+     "항공법규"
+    ]
+   }
+  ]
+ },
+ "항공정비학|1|b9726a56fb": {
+  "skills": [
+   {
+    "skill": "Mechanical Engineering",
+    "courses": [
+     "재료역학",
+     "공업역학"
+    ]
+   },
+   {
+    "skill": "Electrical Engineering",
+    "courses": [
+     "항공기전기계통"
+    ]
+   },
+   {
+    "skill": "Control Engineering",
+    "courses": [
+     "항공제어공학"
+    ]
+   },
+   {
+    "skill": "Telecommunications",
+    "courses": [
+     "항공통신항법2"
+    ]
+   }
+  ]
+ },
+ "항공정비학|2|9a666b9291": {
+  "skills": [
+   {
+    "skill": "Mechanical Engineering",
+    "courses": [
+     "항공기구조역학"
+    ]
+   },
+   {
+    "skill": "Electrical Engineering",
+    "courses": [
+     "항공기계기및전기장비"
+    ]
+   },
+   {
+    "skill": "Materials Engineering",
+    "courses": [
+     "첨단복합소재",
+     "첨단복합소재실습"
+    ]
+   },
+   {
+    "skill": "Mechanical Design",
+    "courses": [
+     "항공기설계제도"
+    ]
+   }
+  ]
+ },
+ "항공정비학|3|0fc448c424": {
+  "skills": [
+   {
+    "skill": "Control Engineering",
+    "courses": [
+     "항공기자동제어"
+    ]
+   },
+   {
+    "skill": "Law",
+    "courses": [
+     "항공법"
+    ]
+   },
+   {
+    "skill": "Electrical Engineering",
+    "courses": [
+     "항공전기전자기초",
+     "항공전자기초",
+     "항공전자기초실습",
+     "항공전자전기계기1"
+    ]
+   },
+   {
+    "skill": "Facility Maintenance",
+    "courses": [
+     "항공정비기초실습1"
+    ]
+   }
+  ]
+ },
+ "항공정비학|4|3dbfde7103": {
+  "skills": []
+ },
+ "행정학|0|f29f2d8018": {
+  "skills": []
+ },
+ "행정학|1|85f635961a": {
+  "skills": [
+   {
+    "skill": "Statistics",
+    "courses": [
+     "행정계량분석"
+    ]
+   }
+  ]
+ },
+ "행정학|2|1f7c926d53": {
+  "skills": []
+ },
+ "화학|0|0aa07c0408": {
+  "skills": [
+   {
+    "skill": "Chemical Engineering",
+    "courses": [
+     "무기화학2",
+     "유기화학2",
+     "분석화학",
+     "물리화학2",
+     "무기화학실험",
+     "물리화학실험",
+     "유기화학실험",
+     "기기분석",
+     "분석화학실험"
+    ]
+   },
+   {
+    "skill": "Polymer Engineering",
+    "courses": [
+     "고분자화학"
+    ]
+   },
+   {
+    "skill": "Life Science",
+    "courses": [
+     "생화학2",
+     "생화학실험"
+    ]
+   }
+  ]
+ },
+ "화학|1|27e5ab7d1f": {
+  "skills": [
+   {
+    "skill": "Chemical Engineering",
+    "courses": [
+     "유기합성",
+     "유기합성화학"
+    ]
+   },
+   {
+    "skill": "Materials Engineering",
+    "courses": [
+     "나노화학",
+     "고체화학"
+    ]
+   }
+  ]
+ },
+ "화학|2|cfa1889c09": {
+  "skills": [
+   {
+    "skill": "Electrochemistry",
+    "courses": [
+     "전기화학"
+    ]
+   }
+  ]
+ },
+ "화학교육|0|bcca5f32db": {
+  "skills": [
+   {
+    "skill": "Chemical Engineering",
+    "courses": [
+     "무기화학1",
+     "물리화학1",
+     "분석화학1",
+     "유기화학1",
+     "무기화학실험",
+     "물리화학실험",
+     "분석화학실험",
+     "유기화학실험",
+     "기기분석",
+     "분자분광학"
+    ]
+   }
+  ]
+ },
+ "화학교육|1|0bf1e10fbc": {
+  "skills": [
+   {
+    "skill": "Chemical Engineering",
+    "courses": [
+     "유기분광학",
+     "일반화학 및 실험2",
+     "고급무기화학",
+     "양자화학",
+     "화학반응속도론",
+     "고급유기화학",
+     "고분자화학",
+     "물리화학연습",
+     "배위화학"
+    ]
+   },
+   {
+    "skill": "Life Science",
+    "courses": [
+     "생화학"
+    ]
+   }
+  ]
+ },
+ "화학교육|2|621b0af7b4": {
+  "skills": [
+   {
+    "skill": "Chemical Engineering",
+    "courses": [
+     "전기화학"
+    ]
+   }
+  ]
+ },
+ "회계학|0|257d1d9878": {
+  "skills": [
+   {
+    "skill": "Accounting",
+    "courses": [
+     "원가회계",
+     "관리회계",
+     "회계감사",
+     "고급회계",
+     "중급회계1",
+     "회계원리",
+     "재무제표분석",
+     "재무회계",
+     "전산회계"
+    ]
+   },
+   {
+    "skill": "Finance",
+    "courses": [
+     "재무관리"
+    ]
+   },
+   {
+    "skill": "Management",
+    "courses": [
+     "경영학원론"
+    ]
+   }
+  ]
+ },
+ "회계학|1|40b197f518": {
+  "skills": [
+   {
+    "skill": "Accounting",
+    "courses": [
+     "회계이론",
+     "세무회계",
+     "정부회계",
+     "법인세회계",
+     "소득세회계",
+     "재무회계연습"
+    ]
+   },
+   {
+    "skill": "ERP",
+    "courses": [
+     "회계정보시스템"
+    ]
+   },
+   {
+    "skill": "Economics",
+    "courses": [
+     "경제학원론",
+     "재정학"
+    ]
+   },
+   {
+    "skill": "Law",
+    "courses": [
+     "기업법",
+     "회사법"
+    ]
+   },
+   {
+    "skill": "Marketing",
+    "courses": [
+     "마케팅원론"
+    ]
+   }
+  ]
+ },
+ "회계학|2|bc1c94afa3": {
+  "skills": [
+   {
+    "skill": "Accounting",
+    "courses": [
+     "비영리회계",
+     "세무회계연습",
+     "원가관리회계연습",
+     "전산세무",
+     "회계학연습"
+    ]
+   },
+   {
+    "skill": "Law",
+    "courses": [
+     "소득세법",
+     "부가가치세법"
+    ]
+   },
+   {
+    "skill": "Production Management",
+    "courses": [
+     "생산운영관리"
+    ]
+   },
+   {
+    "skill": "Finance",
+    "courses": [
+     "투자론"
+    ]
+   }
+  ]
+ },
+ "회화학|0|147c3e7c4e": {
+  "skills": []
+ },
+ "회화학|1|1e33b75655": {
+  "skills": []
  }
 }
