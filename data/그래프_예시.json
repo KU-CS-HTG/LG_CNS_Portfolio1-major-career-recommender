@@ -41,9 +41,6 @@
     "Economics": [
      "가계경제학",
      "가정경제학"
-    ],
-    "Real Estate": [
-     "주거관리"
     ]
    }
   },
@@ -821,9 +818,6 @@
    "name": "문헌정보학과",
    "schools": 30,
    "develops": {
-    "Database": [
-     "메타데이터"
-    ],
     "Data Analysis": [
      "데이터사이언스",
      "데이터시각화"
@@ -962,11 +956,6 @@
      "반려동물인공수정학및실습",
      "일반생물학"
     ],
-    "Food Science": [
-     "동물사료영양학",
-     "반려동물사료학및실습",
-     "반려동물펫푸드및실험"
-    ],
     "Pharmaceutical Science": [
      "의약품관리학및실습"
     ]
@@ -1022,9 +1011,6 @@
      "세법",
      "국제통상법"
     ],
-    "Economics": [
-     "경제법"
-    ],
     "International Trade": [
      "국제거래법",
      "국제통상법"
@@ -1040,9 +1026,6 @@
     ],
     "Quality Management": [
      "의료의질관리"
-    ],
-    "Security": [
-     "건강정보보호"
     ],
     "Management": [
      "병원경영학"
@@ -1137,9 +1120,6 @@
     "Statistics": [
      "사회통계",
      "사회통계학"
-    ],
-    "Economics": [
-     "경제사회학"
     ],
     "Media Content": [
      "영상사회학"
@@ -1396,12 +1376,6 @@
     "Construction": [
      "건축소방학"
     ],
-    "Numerical Analysis": [
-     "공업수학"
-    ],
-    "Mechanical Design": [
-     "피난및내화설계"
-    ],
     "Facility Maintenance": [
      "제연설비론",
      "소방전기설비공학",
@@ -1519,7 +1493,6 @@
     "Food Science": [
      "수산식품위생학",
      "기능성식품학",
-     "어류영양학",
      "수산생물의 영양과 질병"
     ],
     "Statistics": [
@@ -1892,9 +1865,6 @@
     "Chemical Engineering": [
      "천연물화학",
      "제제공학"
-    ],
-    "Economics": [
-     "약물경제학"
     ],
     "Quality Management": [
      "의약품품질관리학"
@@ -2353,9 +2323,6 @@
      "인공지능",
      "머신러닝"
     ],
-    "Numerical Analysis": [
-     "공업수학"
-    ],
     "Data Structure": [
      "자료구조",
      "데이터구조"
@@ -2628,9 +2595,6 @@
      "철근콘크리트공학",
      "건설재료학",
      "건설재료및실험"
-    ],
-    "Numerical Analysis": [
-     "공업수학"
     ]
    }
   },
@@ -3036,12 +3000,12 @@
    "url": "",
    "seen": "",
    "requires": {
+    "Software Engineering": "쇼핑몰 서버 기능을 개발합니다",
     "Database": "데이터베이스를 설계하고",
     "Java": "Java 또는 Python으로 프로그램을 만들어 본 분",
     "Python": "Java 또는 Python으로 프로그램을 만들어 본 분",
     "Data Structure": "자료구조와 알고리즘의 기초를 아는 분",
-    "Algorithm": "자료구조와 알고리즘의 기초를 아는 분",
-    "Software Engineering": "백엔드 개발자"
+    "Algorithm": "자료구조와 알고리즘의 기초를 아는 분"
    },
    "prefers": {
     "AWS": "AWS에 서비스를 올려 본 경험"
@@ -3161,7 +3125,6 @@
    "seen": "",
    "requires": {
     "Quality Management": "이동통신 기지국의 품질을 측정합니다",
-    "Facility Maintenance": "네트워크 장비를 설치하고 점검합니다",
     "Telecommunications": "통신공학 또는 전자공학 전공",
     "Electrical Engineering": "통신공학 또는 전자공학 전공"
    },
@@ -3194,8 +3157,7 @@
    "seen": "",
    "requires": {
     "Mechanical Design": "부품을 설계하고 도면을 그립니다",
-    "Mechanical Engineering": "구조 해석으로 강도를 확인합니다",
-    "Materials Engineering": "열역학과 재료역학의 기초"
+    "Mechanical Engineering": "구조 해석으로 강도를 확인합니다"
    },
    "prefers": {
     "CATIA": "CATIA나 SolidWorks 사용 경험",
@@ -3444,7 +3406,7 @@
    "url": "",
    "seen": "",
    "requires": {
-    "Life Science": "생명과학 또는 생명공학 전공"
+    "Life Science": "세포를 배양하고"
    },
    "prefers": {}
   },
