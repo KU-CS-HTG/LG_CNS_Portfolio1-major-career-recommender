@@ -20,19 +20,22 @@ def table(total, courses):
     return pd.DataFrame(rows, columns=["학교명", "과목"]).assign(key=lambda d: d["과목"])
 
 
-def test_every_course_over_a_fifth_is_kept():
-    got = common(table(20, {f"과목{c:02d}": 4 for c in range(80)} | {"드문 과목": 3}))["과목명"]
-    assert len(got) == 81 and "드문 과목" not in set(got)               # 과목이 많아도 자르지 않는다
+def test_courses_in_ten_schools_are_all_kept():
+    got = common(table(50, {f"과목{c:02d}": 10 for c in range(30)} | {"아홉 곳": 9}))["과목명"]
+    assert len(got) == 31 and "아홉 곳" not in set(got)                  # 20개를 넘어도 자르지 않는다
 
 
-def test_two_schools_are_never_enough():
-    got = common(table(10, {"두 곳": 2, "세 곳": 3}))["과목명"]            # 두 곳은 20%이지만, 20개를 채울 때도 넣지 않는다
-    assert list(got) == ["모두 개설", "세 곳"]
+def test_two_schools_are_not_enough():
+    assert list(common(table(10, {"두 곳": 2, "세 곳": 3}))["과목명"]) == ["모두 개설", "세 곳"]
 
 
-def test_filling_stops_at_twenty_in_name_order():
-    got = common(table(30, {f"과목{c:02d}": 5 for c in range(15)} | {f"같은{c}": 3 for c in range(9)}))["과목명"].tolist()
-    assert len(got) == 20 and got[-4:] == ["같은0", "같은1", "같은2", "같은3"]
+def test_ties_at_the_twentieth_place_are_all_dropped():
+    got = common(table(30, {f"과목{c:02d}": 5 for c in range(15)} | {f"같은{c}": 3 for c in range(9)}))["과목명"]
+    assert len(got) == 16 and not got.str.startswith("같은").any()        # 20개를 못 채워도 뺀다
+
+
+def test_ties_that_fit_are_kept():
+    assert len(common(table(30, {f"과목{c:02d}": 3 for c in range(19)}))) == 20
 
 
 def test_build_keeps_only_majors_in_ten_schools():
@@ -48,9 +51,7 @@ def test_saved_table():
     assert t["표준학과"].nunique() == 128
     assert (t["전체대학"] >= 10).all() and (t["대학수"] <= t["전체대학"]).all()
     assert (t["대학수"] >= 3).all()
-    filled = t[t["대학수"] < 0.2 * t["전체대학"]]["표준학과"].unique()
-    assert (t[t["표준학과"].isin(filled)].groupby("표준학과").size() <= 20).all()
-    assert (DATA / "비슷한_학과.csv").exists()
+    assert (t[t["대학수"] < 10]["표준학과"].map(t.groupby("표준학과").size()) <= 20).all()      # 채운 학과는 20개까지
 
 
 def test_standard_majors_are_reproduced_from_the_department_list():

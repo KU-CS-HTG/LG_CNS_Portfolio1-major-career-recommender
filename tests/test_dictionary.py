@@ -60,7 +60,8 @@ def test_accepted(skill, courses, ok):
 
 
 def test_every_skill_can_be_reached_from_a_major():
-    assert unreachable(taught()) == []
+    # 프로젝트관리는 산업경영공학과 35곳 중 8곳만 개설해 공통 과목에 들지 못했다 (docs/한계.md)
+    assert unreachable(taught()) == ["Project Management"]
 
 
 def test_mistakes_in_dictionary_are_reported():
