@@ -142,7 +142,7 @@ def test_weak_result_is_told(graph):
 
 
 def test_no_job_is_told(graph):
-    r = recommend(graph, ["Optics"])                          # 안경광학과: 이어지는 공고가 없다
+    r = recommend(Graph({**graph.data, "jobs": []}), ["Optics"])
     assert not r["jobs"] and any("공고가 없습니다" in c for c in explain.cautions(r))
 
 
