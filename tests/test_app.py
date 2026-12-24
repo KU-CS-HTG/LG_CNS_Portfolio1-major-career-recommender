@@ -88,7 +88,8 @@ def test_one_phrase_is_shown_once(graph):
     phrase = "Python, JAVA, Vue.JS"
     job = {"id": "x", "company": "", "role": "", "career": "신입", "url": "", "seen": "20261222", "prefers": {},
            "requires": {"C++": phrase, "Java": phrase, "Programming": phrase}}
-    r = recommend(Graph({**graph.data, "jobs": [job]}), ["Programming"])
+    major = {"name": "가상학과", "schools": 10, "develops": {"Programming": ["웹프로그래밍"], "Java": ["자바프로그래밍"]}}
+    r = recommend(Graph({**graph.data, "majors": [major], "jobs": [job]}), ["Programming"])
     [group] = r["jobs"][0]["learn"]
     assert group["posting"] == phrase and len(group["skills"]) == 3 and group["skills"][-1]["from"] == "프로그래밍"
     assert "따로 익힐 것: C++" in explain.facts(r) and r["jobs"][0]["seen"] == "2026-12-22"
@@ -136,8 +137,13 @@ def test_list_of_majors_is_not_something_to_prepare(graph):
 
 
 def test_weak_result_is_told(graph):
-    r = recommend(graph, ["Optics"])
+    r = recommend(graph, ["Economics"])                       # 경제학과: 이어지는 공고가 있지만 점수가 낮다
     assert r["jobs"][0]["weak"] and any("부족" in c for c in explain.cautions(r))
+
+
+def test_no_job_is_told(graph):
+    r = recommend(graph, ["Optics"])                          # 안경광학과: 이어지는 공고가 없다
+    assert not r["jobs"] and any("공고가 없습니다" in c for c in explain.cautions(r))
 
 
 def test_web(graph, monkeypatch):
