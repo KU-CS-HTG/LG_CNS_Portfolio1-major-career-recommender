@@ -14,13 +14,16 @@ def test_same_course_has_same_key(name):
     assert course_key(name) == "회계원리"
 
 
-def test_common_courses_at_the_cutoff_are_all_or_nothing():
-    # 5곳이 개설한 과목 19개와 2곳만 개설한 과목 3개. 20번째 자리를 3개가 다투므로 모두 뺀다
-    rows = [(f"대학{s}", f"과목{c:02d}") for c in range(19) for s in range(5)]
-    rows += [(f"대학{s}", f"드문과목{c}") for c in range(3) for s in range(2)]
-    rows += [(f"대학{s}", "교양") for s in range(5, 20)]
+@pytest.mark.parametrize("total, opened, kept", [
+    (10, 2, False),      # 20%이지만 2곳뿐이다
+    (10, 3, True),
+    (20, 3, False),      # 3곳이지만 15%이다
+    (20, 4, True),
+])
+def test_common_course_needs_a_fifth_and_three_schools(total, opened, kept):
+    rows = [(f"대학{s}", "모두 개설") for s in range(total)] + [(f"대학{s}", "일부 개설") for s in range(opened)]
     g = pd.DataFrame(rows, columns=["학교명", "과목"]).assign(key=lambda d: d["과목"])
-    assert not common(g)["과목명"].str.startswith("드문").any()
+    assert ("일부 개설" in set(common(g)["과목명"])) == kept
 
 
 def test_build_keeps_only_majors_in_ten_schools():
@@ -33,9 +36,9 @@ def test_build_keeps_only_majors_in_ten_schools():
 
 def test_saved_table():
     t = pd.read_csv(OUTPUT)
-    size = t.groupby("표준학과").size()
-    assert len(size) == 128 and size.max() <= 60
+    assert t["표준학과"].nunique() == 127
     assert (t["전체대학"] >= 10).all() and (t["대학수"] <= t["전체대학"]).all()
+    assert (t["대학수"] >= 3).all() and (t["대학수"] >= 0.2 * t["전체대학"]).all()
     assert (DATA / "비슷한_학과.csv").exists()
 
 
@@ -49,4 +52,5 @@ def test_standard_majors_are_reproduced_from_the_department_list():
     schools = d.groupby("name")["학교명"].nunique()
     schools = schools[schools >= c.MIN_SCHOOLS]
     merged = c.merged_names(pd.read_csv(c.DATA / "비슷한_학과.csv"), schools)
-    assert {merged.get(x, x) for x in schools.index} == set(pd.read_csv(c.OUTPUT)["표준학과"])
+    without_common = {"국제학"}                               # 20% 이상의 대학이 개설한 과목이 하나도 없다
+    assert {merged.get(x, x) for x in schools.index} - without_common == set(pd.read_csv(c.OUTPUT)["표준학과"])
