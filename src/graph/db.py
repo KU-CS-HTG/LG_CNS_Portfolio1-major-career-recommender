@@ -97,7 +97,8 @@ def driver():
     from neo4j.exceptions import AuthError, DriverError, Neo4jError
     uri = os.environ["NEO4J_URI"].strip()
     try:
-        d = GraphDatabase.driver(uri, auth=(os.getenv("NEO4J_USER", "").strip() or "neo4j", os.getenv("NEO4J_PASSWORD", "")))
+        d = GraphDatabase.driver(uri, auth=(os.getenv("NEO4J_USER", "").strip() or "neo4j", os.getenv("NEO4J_PASSWORD", "")),
+                                 notifications_disabled_classifications=["UNRECOGNIZED"])      # 빈 Neo4j에 처음 넣을 때 "아직 없는 이름" 이라는 경고
         d.verify_connectivity()
     except AuthError:
         raise SystemExit("Neo4j의 사용자 이름이나 비밀번호가 맞지 않습니다. .env 의 NEO4J_USER, NEO4J_PASSWORD 를 확인하세요.") from None
