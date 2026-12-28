@@ -1,4 +1,5 @@
 flask
+neo4j>=5
 openai
 openpyxl
 pandas

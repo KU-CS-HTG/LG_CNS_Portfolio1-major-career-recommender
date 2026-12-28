@@ -36,7 +36,7 @@
 
 ## 과정을 따라가 보기
 
-[재현과_설명.ipynb](notebooks/재현과_설명.ipynb)에서 표준학과를 정하는 것부터 역량 사전, 그래프, 점수 계산, 추천, 채점 결과까지 예시와 함께 순서대로 다시 만들며 설명합니다. 저장된 LLM의 답을 쓰므로 **API 키 없이 실행됩니다.** 실행 결과도 들어 있어 GitHub에서 바로 읽을 수 있습니다.
+[재현과_설명.ipynb](notebooks/재현과_설명.ipynb)에서 표준학과를 정하는 것부터 역량 사전, 그래프, 점수 계산, 추천, 채점 결과까지 예시와 함께 순서대로 다시 만들며 설명합니다. 저장된 LLM의 답을 쓰므로 **API 키 없이 실행됩니다.** Neo4j가 없으면 Neo4j 그림만 건너뜁니다. 실행 결과도 들어 있어 GitHub에서 바로 읽을 수 있습니다.
 
 ## 지금 있는 것
 
@@ -45,7 +45,7 @@
 - **`data/예시공고.json`**: 직접 쓴 가상의 신입 공고 32개. 실제 회사나 공고가 아닙니다.
 - **`src/collect/`**: 교육부 자료에서 공통 과목을 뽑고, 고용24 공고를 날짜별로 모으는 코드
 - **`src/extract/`**: 과목과 공고에서 LLM으로 역량을 뽑고, 근거가 없는 것을 코드로 버립니다.
-- **`src/graph/`**: 전공과 직무를 잇는 그래프를 만들고 점수를 계산합니다. 여기서는 LLM을 쓰지 않습니다.
+- **`src/graph/`**: 전공과 직무를 잇는 그래프를 만들어 Neo4j에 넣고, Cypher로 점수를 계산합니다 (`db.py`). 여기서는 LLM을 쓰지 않습니다.
 - **`src/app/`**: 질문 3개를 받아 추천하는 앱. 명령줄과 웹 화면이 같은 코드를 씁니다.
 - **`src/evaluate/human.py`**: 앱의 1위 직무와 무작위 직무를 섞은 채점표를 만들고, 여러 사람의 채점을 모읍니다.
 - **`evaluation/과목역량_정답표.json`**: 16개 학과의 정답표. AI가 만들었고 사람의 검토는 아직 받지 않았습니다.
@@ -69,6 +69,40 @@ python -m src.app.web example    # 웹 화면 http://127.0.0.1:5000
 python -m src.app.cli example    # 명령줄
 python -m src.app.check example  # 점검용 학생 13명
 ```
+
+### Neo4j로 실행하기
+
+그래프를 Neo4j에 넣고 추천 순위를 Neo4j에서 계산합니다. `.env`에 Neo4j를 적지 않으면 파일의 그래프로 계산하고, **두 방법의 추천 결과는 같습니다** (`tests/test_db.py`).
+
+1. Neo4j를 켭니다. Docker를 쓰면 아래 한 줄입니다. 비밀번호는 8자 이상으로 정합니다. [Neo4j Desktop](https://neo4j.com/download/)에서 만든 데이터베이스도 됩니다.
+
+   ```
+   docker run -d --name recommender-neo4j -p 127.0.0.1:7474:7474 -p 127.0.0.1:7687:7687 -e NEO4J_AUTH=neo4j/정한비밀번호 neo4j:5-community
+   ```
+
+2. `.env`에 적습니다. 사용자 이름이 `neo4j`가 아니면 `NEO4J_USER`도 적습니다.
+
+   ```
+   NEO4J_URI=bolt://localhost:7687
+   NEO4J_PASSWORD=정한비밀번호
+   ```
+
+3. 그래프를 넣고 개수를 확인합니다. 앱과 노트북도 실행할 때 그래프가 없거나 바뀌었으면 알아서 넣습니다.
+
+   ```
+   python -m src.graph.db
+   ```
+
+http://localhost:7474 에 접속하면 그래프를 직접 볼 수 있습니다. 통계학과에서 직무까지 가는 길은 이렇게 찾습니다.
+
+```cypher
+MATCH path = (:Major {graph: '예시', name: '통계학과'})-[:TEACHES]->(:Skill)<-[:PART_OF*0..1]-(:Skill)<-[:REQUIRES|PREFERS]-(:Job)
+RETURN path
+```
+
+고용24 공고로 만든 그래프는 공개하지 않는 자료이므로, 내 컴퓨터의 Neo4j에만 넣습니다.
+
+### 그래프 직접 만들기
 
 그래프를 직접 만들려면 `.env`에 `OPENAI_API_KEY`가 필요합니다. 받은 답은 저장되어, 다시 실행하면 새로 물어야 할 것만 묻습니다.
 

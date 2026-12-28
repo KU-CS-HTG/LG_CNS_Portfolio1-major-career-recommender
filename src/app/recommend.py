@@ -4,6 +4,7 @@ from __future__ import annotations
 import re
 
 from src.app.student import LEANS
+from src.graph import db
 from src.graph.build import OUTPUT
 from src.graph.score import ENOUGH, WEAK, Graph
 from src.skills.dictionary import korean, load
@@ -14,9 +15,12 @@ MAJOR = re.compile("전공|공학|학과|계열")   # 공고가 전공을 적은
 
 
 def load_graph(example: bool = False) -> Graph:
-    """내 컴퓨터에서 만든 고용24 그래프가 있으면 그것을, 없으면 저장소에 있는 예시 그래프를 쓴다."""
+    """내 컴퓨터에서 만든 고용24 그래프가 있으면 그것을, 없으면 저장소에 있는 예시 그래프를 쓴다.
+
+    .env 에 Neo4j를 설정했으면 그래프를 Neo4j에 넣고 거기서 계산한다.
+    """
     path = OUTPUT["고용24"]
-    return Graph.read(OUTPUT["예시"] if example or not path.exists() else path)
+    return db.read(OUTPUT["예시"] if example or not path.exists() else path)
 
 
 def fits_lean(graph: Graph, major: str, leans: list[int]) -> bool:

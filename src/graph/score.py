@@ -72,6 +72,10 @@ class Graph:
                 score = sum(weights[s] * share(s, by) * strength(develops[by]) for s, by in found.items()) / sum(weights.values())
                 ranked.append({"name": name, "score": score, "matched": found,
                                "courses": {by: develops[by] for by in dict.fromkeys(found.values())}})
+        return self.sort_majors(ranked)
+
+    @staticmethod
+    def sort_majors(ranked: list[dict]) -> list[dict]:
         return sorted(ranked, key=lambda m: (-round(m["score"], 6), -sum(map(len, m["courses"].values())), m["name"]))
 
     def rank_jobs(self, major: str, career: str | None = "신입") -> list[dict]:
@@ -90,4 +94,8 @@ class Graph:
                 ranked.append({"job": job, "score": score, "matched": found,
                                "to_prepare": [s for s in job["requires"] if s not in found],
                                "depth": sum(len(develops[by]) for by in set(found.values()))})
+        return self.sort_jobs(ranked)
+
+    @staticmethod
+    def sort_jobs(ranked: list[dict]) -> list[dict]:
         return sorted(ranked, key=lambda j: (-round(j["score"], 6), -j["depth"], j["job"]["id"]))

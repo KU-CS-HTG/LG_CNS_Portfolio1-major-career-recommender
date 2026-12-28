@@ -4,6 +4,7 @@
        python -m src.graph.build why 통계학과 법학과     # 1위 직무가 나온 이유를 과목과 공고 구절로 보기
 출력:  data/그래프_예시.json      예시 공고로 만든 공개용 그래프
        private/그래프.json        고용24 공고로 만든 그래프 (받아 둔 공고가 있을 때만)
+       .env 에 Neo4j를 설정했으면 같은 그래프를 Neo4j에도 넣는다 (src/graph/db.py)
 과목과 공고의 역량을 아직 뽑지 않았으면 여기서 뽑는다.
 """
 from __future__ import annotations
@@ -15,6 +16,7 @@ from pathlib import Path
 
 from src.extract import jobs as job_extract
 from src.extract import majors as major_extract
+from src.graph import db
 from src.graph.score import WEAK, Graph
 from src.llm import ROOT
 from src.skills.dictionary import load
@@ -68,7 +70,7 @@ def why(names: list[str]) -> None:
     path = next((p for p in (OUTPUT["고용24"], OUTPUT["예시"]) if p.exists()), None)
     if path is None:
         raise SystemExit("그래프가 없습니다. python -m src.graph.build 를 먼저 실행하세요.")
-    graph = Graph.read(path)
+    graph = db.read(path)
     for name in names:
         best = graph.rank_jobs(name)[:1] if name in graph.majors else []
         if not best:
@@ -95,7 +97,7 @@ def main() -> None:
         graph = build(majors, job_extract.extract(source, postings), source)
         save(graph, OUTPUT[source])
         print(f"\n━━ {source} 공고로 만든 그래프 → {OUTPUT[source].relative_to(ROOT)}")
-        report(Graph(graph))
+        report(db.open_graph(graph))
 
 
 if __name__ == "__main__":
