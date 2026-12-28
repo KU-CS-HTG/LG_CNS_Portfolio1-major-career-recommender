@@ -2,6 +2,7 @@
 
 실행:  python -m src.extract.jobs            # 예시 공고와 고용24 공고(받아 둔 것이 있으면)
        python -m src.extract.jobs sample     # 고용24 공고 8개만 뽑아 답을 자세히 출력
+       python -m src.extract.jobs dropped    # 근거 구절과 이름이 이어지지 않아 버린 답 보기
 출력:  data/답_예시공고.json, private/답_고용24.json      LLM의 답 그대로
        private/사전에_없는_표현.csv                    사전에 넣을지 사람이 볼 목록
 
@@ -130,12 +131,31 @@ def is_written(phrase: str, job: dict) -> bool:
     return bool(words) and all(w in text for w in words)
 
 
+# 어느 일에나 붙는 말. 이것만 같아서는 '영업 관리' 와 '재고를 관리합니다' 처럼 다른 일일 수 있다
+COMMON = re.compile("관리|업무|운영|담당|지원|개발|분석|작성|제작|전공|관련|경험|지식|능력|활용|사용|기술")
+
+
+def pieces(text: str) -> set[str]:
+    """비교할 글자 조각. 한글은 두 글자씩('위생 기준' → 위생, 기준), 영어는 단어 그대로."""
+    words = re.findall(r"[a-z0-9+#]+|[가-힣]+", COMMON.sub(" ", text.lower()))
+    return {x for w in words for x in ([w] if w[0].isascii() else [w[i:i + 2] for i in range(len(w) - 1)])}
+
+
+def supports(evidence: str, name: str) -> bool:
+    """근거 구절이 이 이름을 뒷받침하는가: 같은 역량을 가리키거나, 겹치는 글자가 있다."""
+    return bool(set(from_posting(evidence)) & set(from_posting(name)) or pieces(evidence) & pieces(name))
+
+
 def names(item: dict, job: dict) -> list[str]:
-    """쓸 수 있는 이름. '전기, 전자' 는 나누고, 이름도 근거도 공고에 없으면 LLM이 짐작한 것이므로 버린다."""
+    """쓸 수 있는 이름. '전기, 전자' 는 나눈다.
+
+    이름이 공고에 있으면 남긴다. 없으면 LLM이 줄여 쓴 것일 수 있으므로, 공고에 있는 근거 구절이 뒷받침할 때만 남긴다.
+    """
     if item["kind"] not in KEEP:
         return []
     parts = [x.strip() for x in item["name"].split(",") if x.strip()]
-    return parts if is_written(item["evidence"], job) else [x for x in parts if is_written(x, job)]
+    real = is_written(item["evidence"], job)
+    return [x for x in parts if is_written(x, job) or real and supports(item["evidence"], x)]
 
 
 def read_directly(job: dict) -> list[tuple[str, str, bool]]:
@@ -210,6 +230,19 @@ def sample() -> None:
         print(f"  → 필수 {list(required)} / 우대 {list(preferred)}")
 
 
+def dropped() -> None:
+    """근거 구절은 공고에 있지만 이름과 이어지지 않아 버린 답. 맞는 답까지 버리지 않는지 눈으로 확인한다."""
+    for source, jobs in sources().items():
+        answers = ask_all({j["id"]: question(j) for j in jobs}, SYSTEM, Answer, ANSWERS[source])
+        rows = [(job["직무"], name, item["evidence"], from_posting(name)) for job in jobs
+                for item in answers.get(job["id"], {"items": []})["items"] if item["kind"] in KEEP and is_written(item["evidence"], job)
+                for name in map(str.strip, item["name"].split(",")) if name and name not in names(item, job)]
+        used = [r for r in rows if r[3]]
+        print(f"\n■ {source}: 버린 이름 {len(rows)}개, 그중 역량으로 이어지던 것 {len(used)}개")
+        for role, name, evidence, skills_ in used:
+            print(f"  {role} | {name} ({', '.join(skills_)}) ← {evidence}")
+
+
 def main() -> None:
     for source, jobs in sources().items():
         done = extract(source, jobs)
@@ -219,7 +252,7 @@ def main() -> None:
 
 
 if __name__ == "__main__":
-    commands = {(): main, ("sample",): sample}
+    commands = {(): main, ("sample",): sample, ("dropped",): dropped}
     if tuple(sys.argv[1:]) not in commands:
         raise SystemExit(__doc__)
     commands[tuple(sys.argv[1:])]()

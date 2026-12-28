@@ -24,6 +24,22 @@ def test_guess_of_llm_is_thrown_away():
     assert jobs.names(item("지식", "전기, 기계", "전기·기계 전공"), JOB) == ["전기", "기계"]
 
 
+@pytest.mark.parametrize("name, evidence, kept", [
+    ("Python", "공장 설비를 정비합니다", False),            # 구절은 진짜지만 이름과 상관이 없다
+    ("인사 관리", "공장 설비를 정비합니다", False),
+    ("설비 유지보수", "공장 설비를 정비합니다", True),      # 줄이거나 바꿔 쓴 이름
+    ("전기공학", "전기, 기계 전공", True),
+])
+def test_real_evidence_must_support_the_name(name, evidence, kept):
+    assert jobs.names(item("업무", name, evidence), JOB) == ([name] if kept else [])
+
+
+def test_common_words_do_not_support_a_name():
+    assert not jobs.supports("재고를 관리합니다", "영업 관리")
+    assert not jobs.supports("신제품을 개발합니다", "소프트웨어 개발")
+    assert jobs.supports("파이썬으로 자료를 분석합니다", "Python")         # 글자는 달라도 같은 역량
+
+
 def test_skills_with_evidence():
     answer = {"items": [item("지식", "전기, 기계", "전기, 기계 전공"), item("도구", "AutoCAD", "AutoCAD", True)]}
     required, preferred = jobs.skills(answer, JOB)

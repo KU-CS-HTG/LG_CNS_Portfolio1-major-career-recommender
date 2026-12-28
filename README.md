@@ -75,6 +75,7 @@ python -m src.app.check example  # 점검용 학생 13명
 ```
 python -m src.extract.majors sample   # 5개 학과만 먼저 확인
 python -m src.extract.majors score    # 정답표와 비교
+python -m src.extract.jobs dropped    # 근거와 이어지지 않아 버린 LLM의 답 보기
 python -m src.graph.build             # 전체를 뽑고 그래프 만들기
 python -m src.graph.build why 통계학과  # 추천 이유를 과목과 공고 구절로 보기
 ```
