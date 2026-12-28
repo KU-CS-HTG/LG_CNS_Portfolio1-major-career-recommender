@@ -40,6 +40,12 @@ def test_common_words_do_not_support_a_name():
     assert jobs.supports("파이썬으로 자료를 분석합니다", "Python")         # 글자는 달라도 같은 역량
 
 
+def test_job_title_can_support_the_name():
+    casino = {**JOB, "직무": "[CASINO] 신입 G·M", "업무": [], "필수": [], "우대": []}
+    assert jobs.names(item("업무", "카지노 게임 운영", "신입 G·M"), casino) == ["카지노 게임 운영"]
+    assert jobs.names(item("도구", "Python", "신입 G·M"), casino) == []
+
+
 def test_skills_with_evidence():
     answer = {"items": [item("지식", "전기, 기계", "전기, 기계 전공"), item("도구", "AutoCAD", "AutoCAD", True)]}
     required, preferred = jobs.skills(answer, JOB)

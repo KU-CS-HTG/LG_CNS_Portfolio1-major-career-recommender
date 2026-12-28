@@ -146,21 +146,26 @@ def supports(evidence: str, name: str) -> bool:
     return bool(set(from_posting(evidence)) & set(from_posting(name)) or pieces(evidence) & pieces(name))
 
 
+def role(job: dict) -> str:
+    """직무명. 끝의 '직원 채용' 은 하는 일이 아니라 모집한다는 말이므로 뗀다. 두면 인사 역량으로 읽힌다."""
+    return re.sub(r"(직원)? *(채용|모집) *$", " ", job["직무"]).strip()
+
+
 def names(item: dict, job: dict) -> list[str]:
     """쓸 수 있는 이름. '전기, 전자' 는 나눈다.
 
-    이름이 공고에 있으면 남긴다. 없으면 LLM이 줄여 쓴 것일 수 있으므로, 공고에 있는 근거 구절이 뒷받침할 때만 남긴다.
+    이름이 공고에 있으면 남긴다. 없으면 LLM이 줄여 쓴 것일 수 있으므로, 공고에 있는 근거 구절이나 직무명이 뒷받침할 때만 남긴다.
     """
     if item["kind"] not in KEEP:
         return []
     parts = [x.strip() for x in item["name"].split(",") if x.strip()]
     real = is_written(item["evidence"], job)
-    return [x for x in parts if is_written(x, job) or real and supports(item["evidence"], x)]
+    return [x for x in parts if is_written(x, job) or real and (supports(item["evidence"], x) or supports(role(job), x))]
 
 
 def read_directly(job: dict) -> list[tuple[str, str, bool]]:
     """LLM 없이 공고에서 바로 읽는 (역량, 근거, 우대인가): 직무명에 적힌 것과 도구 이름."""
-    title = re.sub(r"\[.*?\]|(직원)? *(채용|모집) *$", " ", job["직무"]).strip()      # [부서 이름] 은 하는 일이 아니다
+    title = re.sub(r"\[.*?\]", " ", role(job)).strip()      # [부서 이름] 은 하는 일이 아니다
     found = [(s, title, False) for s in from_posting(title)]
     for part in ("업무", "필수", "우대"):
         found += [(t, line, part == "우대") for line in job[part] for t in TOOLS if load()[t].posting.search(line)]

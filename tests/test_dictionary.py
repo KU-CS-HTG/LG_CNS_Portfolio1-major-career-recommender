@@ -17,6 +17,13 @@ from src.skills.dictionary import accepted, from_courses, from_posting, from_stu
     ("산업안전기사", ["Occupational Safety"]),          # '안전기사' 안의 '전기' 를 전기공학으로 보지 않는다
     ("유전자 실험", ["Life Science"]),                               # '유전자' 안의 '전자' 를 전자공학으로 보지 않는다
     ("성실한 분", []),
+    ("R, Python", ["Python", "R"]),
+    ("R/F 회로 설계", ["Electrical Engineering"]),      # 무선 주파수(RF)를 R 언어로 보지 않는다
+    ("Equivalent Circuit", ["Electrical Engineering"]),
+    ("Maintenance 유경험자", ["Facility Maintenance"]),
+    ("Software Maintenance", []),
+    ("트렌드 분석", ["Marketing"]),
+    ("기술 트렌드 분석", []),
 ])
 def test_from_posting(term, skills):
     assert from_posting(term) == skills
