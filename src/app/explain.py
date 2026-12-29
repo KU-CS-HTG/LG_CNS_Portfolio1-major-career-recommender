@@ -31,7 +31,7 @@ def cautions(r: dict) -> list[str]:
         elif not r["entry"]:
             out.append("이어지는 신입 공고가 없어 경력 공고를 보여 줍니다.")
         elif r["jobs"][0]["weak"]:
-            out.append("이 전공에 잘 맞는 신입 공고가 부족합니다. 직무는 참고만 하세요.")
+            out.append("이 전공에 알맞은 신입 공고가 없습니다. 직무는 참고만 하세요.")
         if r["no_jobs"]:
             out.append(f"관심사 중 {', '.join(r['no_jobs'])} 역량을 요구하는 신입 공고는 지금 자료에 없습니다.")
     return out

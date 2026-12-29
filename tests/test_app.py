@@ -138,7 +138,7 @@ def test_list_of_majors_is_not_something_to_prepare(graph):
 
 def test_weak_result_is_told(graph):
     r = recommend(graph, ["Economics"])                       # 경제학과: 이어지는 공고가 있지만 점수가 낮다
-    assert r["jobs"][0]["weak"] and any("부족" in c for c in explain.cautions(r))
+    assert r["jobs"][0]["weak"] and any("알맞은 신입 공고가 없습니다" in c for c in explain.cautions(r))
 
 
 def test_no_job_is_told(graph):

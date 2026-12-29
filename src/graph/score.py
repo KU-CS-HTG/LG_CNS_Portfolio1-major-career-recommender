@@ -14,7 +14,7 @@ from src.skills.dictionary import load as dictionary
 
 ENOUGH = 3            # 근거 과목이 이만큼이면 그 역량을 충분히 기른다고 본다
 PARENT_SHARE = 0.5    # 상위 역량으로만 맞으면 절반만 센다
-WEAK = 0.4            # 1위 직무의 점수가 이보다 낮으면 "맞는 신입 공고가 부족하다" 고 알린다
+WEAK = 0.4            # 1위 직무의 점수가 이보다 낮으면 "알맞은 신입 공고가 없다" 고 알린다
 MIN_LENGTH = 1.5      # 역량이 1개뿐인 직무가 만점을 쉽게 받지 않도록 1.5개로 친다
 
 
