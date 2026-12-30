@@ -9,3 +9,6 @@ private/
 
 # 교육부 원본 엑셀 (약 64MB)
 *.xlsx
+
+# 개인 공부용으로 주석을 다는 노트북
+notebooks/재현과_설명_주석달기.ipynb
