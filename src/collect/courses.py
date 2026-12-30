@@ -6,7 +6,7 @@
 
 한두 대학의 특징이 아니라 그 전공이면 대체로 배우는 것을 뽑는다.
   1. 학과 이름의 표기를 통일하고, 10곳 이상의 대학에 있는 학과만 남긴다. 이것을 표준학과라고 부른다.
-  2. 과목이 거의 같은 학과는 합친다. 합칠지는 과목이 겹치는 정도를 재서 정했다 (data/비슷한_학과.csv).
+  2. 과목이 거의 같은 학과는 합친다. 합칠지는 과목이 겹치는 정도를 재서 정했다 (similar.py → data/비슷한_학과.csv).
   3. 3곳 이상이 개설한 과목 중 그 학과가 있는 대학의 20% 이상이 개설한 것을 고른다. 20개가 안 되면 20개까지 채운다.
 """
 from __future__ import annotations
@@ -80,7 +80,8 @@ def common(g: pd.DataFrame) -> pd.DataFrame:
     return t[keep].assign(전체대학=total)
 
 
-def build(raw: pd.DataFrame, pairs: pd.DataFrame) -> pd.DataFrame:
+def clean(raw: pd.DataFrame) -> pd.DataFrame:
+    """10곳 이상의 대학에 있는 학과의 과목만 남긴다. name 은 통일한 학과 이름, key 는 과목을 비교할 이름."""
     raw = raw.rename(columns={"학부·과(전공)명": "학과", "교육과정": "과목"})[["학교명", "학과", "과목"]].dropna(subset=["과목"])
     raw = raw[raw.groupby(["학교명", "학과"])["과목"].transform("nunique") >= MIN_COURSES]
     raw = raw.assign(name=major_names(raw["학과"]), 과목=raw["과목"].map(course_name))
@@ -89,7 +90,12 @@ def build(raw: pd.DataFrame, pairs: pd.DataFrame) -> pd.DataFrame:
 
     schools = raw.groupby("name")["학교명"].nunique()
     schools = schools[schools >= MIN_SCHOOLS]
-    raw = raw[raw["name"].isin(schools.index)]
+    return raw[raw["name"].isin(schools.index)]
+
+
+def build(raw: pd.DataFrame, pairs: pd.DataFrame) -> pd.DataFrame:
+    raw = clean(raw)
+    schools = raw.groupby("name")["학교명"].nunique()
     raw = raw.assign(표준학과=raw["name"].replace(merged_names(pairs, schools)))
     out = [common(g).assign(표준학과=major) for major, g in raw.groupby("표준학과")]
     return pd.concat(out)[["표준학과", "과목명", "대학수", "전체대학"]]
